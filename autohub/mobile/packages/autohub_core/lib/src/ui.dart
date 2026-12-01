@@ -9,6 +9,8 @@ ThemeData autohubTheme({required Color seed, Brightness brightness = Brightness.
   return ThemeData(
     colorScheme: scheme,
     useMaterial3: true,
+    // Android always ships Devanagari, but naming it keeps Hindi/Marathi crisp on any ROM.
+    fontFamilyFallback: const ['NotoSansDevanagari', 'Noto Sans Devanagari'],
     visualDensity: VisualDensity.standard,
     inputDecorationTheme: const InputDecorationTheme(border: OutlineInputBorder()),
     cardTheme: CardThemeData(
@@ -18,6 +20,27 @@ ThemeData autohubTheme({required Color seed, Brightness brightness = Brightness.
     ),
   );
 }
+
+/// "★ 4.7 (128)", or "New" for shops/products without reviews yet.
+class RatingLabel extends StatelessWidget {
+  const RatingLabel({super.key, required this.avg, this.count, this.style});
+  final num avg;
+  final num? count;  // null when the API only sends the average
+  final TextStyle? style;
+  @override
+  Widget build(BuildContext context) {
+    final s = style ?? Theme.of(context).textTheme.bodySmall;
+    if (count == 0 || (count == null && avg == 0)) return Text('New', style: s?.copyWith(fontWeight: FontWeight.w600));
+    return Row(mainAxisSize: MainAxisSize.min, children: [
+      Icon(Icons.star_rounded, size: (s?.fontSize ?? 12) + 3, color: Colors.amber.shade700),
+      const SizedBox(width: 2),
+      Text(count == null ? avg.toStringAsFixed(1) : '${avg.toStringAsFixed(1)} ($count)', style: s),
+    ]);
+  }
+}
+
+/// 1800 bps → "18%", 1250 → "12.5%".
+String gstPercent(num bps) => bps % 100 == 0 ? '${bps ~/ 100}%' : '${bps / 100}%';
 
 const supportedLanguages = {'en': 'English', 'hi': 'हिन्दी', 'mr': 'मराठी'};
 

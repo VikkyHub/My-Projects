@@ -97,5 +97,7 @@
   "addLine": "ओळ जोडा",
   "description": "वर्णन",
   "amountRupees": "रक्कम (₹, GST शिवाय)",
-  "notVendor": "हा नंबर कोणत्याही दुकानाशी जोडलेला नाही."
+  "notVendor": "हा नंबर कोणत्याही दुकानाशी जोडलेला नाही.",
+  "acceptingBookings": "बुकिंग घेत आहोत",
+  "bookingsPaused": "बुकिंग थांबवले आहे"
 }

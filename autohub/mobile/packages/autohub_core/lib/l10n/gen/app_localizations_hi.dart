@@ -318,4 +318,10 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get notVendor => 'यह नंबर किसी दुकान से जुड़ा नहीं है।';
+
+  @override
+  String get acceptingBookings => 'बुकिंग ले रहे हैं';
+
+  @override
+  String get bookingsPaused => 'बुकिंग रुकी है';
 }

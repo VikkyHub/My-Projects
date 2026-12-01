@@ -105,55 +105,7 @@ class _BookingDetailScreenState extends ConsumerState<BookingDetailScreen> {
           title: Text(s['name'] as String),
           trailing: Text(s['pricePaise'] == null ? t.priceOnInspection : formatPaise(s['pricePaise'] as num)),
         ),
-      if (estimate != null) ...[
-        const Divider(height: 32),
-        Text('${t.estimate} v${estimate['version']}', style: theme.textTheme.titleMedium),
-        if (estimate['vendorNote'] != null) Padding(padding: const EdgeInsets.only(top: 4), child: Text(estimate['vendorNote'] as String)),
-        for (final i in (estimate['items'] as List).cast<Map<String, dynamic>>())
-          i['isOptional'] == true && estimate['status'] == 'pending'
-              ? CheckboxListTile(
-                  contentPadding: EdgeInsets.zero,
-                  dense: true,
-                  value: !_declined.contains(i['id']),
-                  onChanged: (v) => setState(() => v == true ? _declined.remove(i['id']) : _declined.add(i['id'] as String)),
-                  title: Text(i['description'] as String),
-                  subtitle: Text(t.optionalItem),
-                  secondary: Text(formatPaise((i['unitPricePaise'] as num) * (num.parse('${i['quantity']}')))),
-                )
-              : ListTile(
-                  contentPadding: EdgeInsets.zero,
-                  dense: true,
-                  title: Text(i['description'] as String,
-                      style: i['isAccepted'] == false ? const TextStyle(decoration: TextDecoration.lineThrough) : null),
-                  trailing: Text(formatPaise((i['unitPricePaise'] as num) * (num.parse('${i['quantity']}')))),
-                ),
-        _totalRow(t.subtotal, estimate['subtotalPaise'] as num),
-        _totalRow(t.gst, estimate['taxPaise'] as num),
-        _totalRow(t.total, estimate['totalPaise'] as num, bold: true),
-        if (actions['canApproveEstimate'] == true)
-          Padding(
-            padding: const EdgeInsets.only(top: 12),
-            child: Row(children: [
-              OutlinedButton(
-                onPressed: _busy
-                    ? null
-                    : () => _act((api) => api.post('/bookings/${b['id']}/estimates/${estimate['id']}/reject', {})),
-                child: Text(t.rejectEstimate),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: FilledButton(
-                  key: const Key('approve-estimate'),
-                  onPressed: _busy
-                      ? null
-                      : () => _act((api) => api.post('/bookings/${b['id']}/estimates/${estimate['id']}/approve',
-                          {'declinedItemIds': _declined.toList()})),
-                  child: Text(t.approveEstimate),
-                ),
-              ),
-            ]),
-          ),
-      ],
+      if (estimate != null) ..._estimateSection(context, t, b, estimate, actions),
       const Divider(height: 32),
       if (payments['finalTotalPaise'] != null) _totalRow(t.total, payments['finalTotalPaise'] as num),
       _totalRow('Paid', payments['amountPaidPaise'] as num),
@@ -177,6 +129,72 @@ class _BookingDetailScreenState extends ConsumerState<BookingDetailScreen> {
           trailing: Text(_hhmm(DateTime.parse(e['at'] as String).toLocal())),
         ),
     ]);
+  }
+
+  /// Estimate lines are tax-exclusive. Totals follow the customer's ticks live, using the same
+  /// per-line rounding as the server, so the amount shown is exactly what gets approved.
+  List<Widget> _estimateSection(BuildContext context, AppLocalizations t, Map<String, dynamic> b,
+      Map<String, dynamic> estimate, Map<String, dynamic> actions) {
+    final theme = Theme.of(context);
+    final pending = estimate['status'] == 'pending';
+    final items = (estimate['items'] as List).cast<Map<String, dynamic>>();
+    int line(Map<String, dynamic> i) => ((i['unitPricePaise'] as num) * num.parse('${i['quantity']}')).round();
+    bool counts(Map<String, dynamic> i) => pending ? !_declined.contains(i['id']) : i['isAccepted'] != false;
+    var subtotal = 0, tax = 0;
+    for (final i in items.where(counts)) {
+      final l = line(i);
+      subtotal += l;
+      final lineTax = (l.abs() * (i['gstRateBps'] as num) / 10000).round();
+      tax += l < 0 ? -lineTax : lineTax;
+    }
+    return [
+      const Divider(height: 32),
+      Text('${t.estimate} v${estimate['version']}', style: theme.textTheme.titleMedium),
+      Text('Prices before GST', style: theme.textTheme.bodySmall),
+      if (estimate['vendorNote'] != null) Padding(padding: const EdgeInsets.only(top: 8), child: Text(estimate['vendorNote'] as String)),
+      const SizedBox(height: 4),
+      for (final i in items)
+        i['isOptional'] == true && pending
+            ? CheckboxListTile(
+                contentPadding: EdgeInsets.zero,
+                dense: true,
+                value: !_declined.contains(i['id']),
+                onChanged: (v) => setState(() => v == true ? _declined.remove(i['id']) : _declined.add(i['id'] as String)),
+                title: Text(i['description'] as String),
+                subtitle: Text('${t.optionalItem} · ${formatPaise(line(i))}'),
+              )
+            : ListTile(
+                contentPadding: EdgeInsets.zero,
+                dense: true,
+                title: Text(i['description'] as String,
+                    style: counts(i) ? null : const TextStyle(decoration: TextDecoration.lineThrough)),
+                trailing: Text(formatPaise(line(i))),
+              ),
+      _totalRow(t.subtotal, subtotal),
+      _totalRow(t.gst, tax),
+      _totalRow(t.total, subtotal + tax, bold: true),
+      if (actions['canApproveEstimate'] == true)
+        Padding(
+          padding: const EdgeInsets.only(top: 12),
+          child: Row(children: [
+            OutlinedButton(
+              onPressed: _busy ? null : () => _act((api) => api.post('/bookings/${b['id']}/estimates/${estimate['id']}/reject', {})),
+              child: Text(t.rejectEstimate),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: FilledButton(
+                key: const Key('approve-estimate'),
+                onPressed: _busy
+                    ? null
+                    : () => _act((api) => api.post('/bookings/${b['id']}/estimates/${estimate['id']}/approve',
+                        {'declinedItemIds': _declined.toList()})),
+                child: Text(t.approveEstimate),
+              ),
+            ),
+          ]),
+        ),
+    ];
   }
 
   Widget _totalRow(String label, num paise, {bool bold = false}) => Padding(

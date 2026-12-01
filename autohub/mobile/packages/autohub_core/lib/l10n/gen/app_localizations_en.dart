@@ -318,4 +318,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get notVendor => 'This number is not linked to any shop.';
+
+  @override
+  String get acceptingBookings => 'Accepting bookings';
+
+  @override
+  String get bookingsPaused => 'Bookings paused';
 }

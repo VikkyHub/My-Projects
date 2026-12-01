@@ -687,6 +687,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This number is not linked to any shop.'**
   String get notVendor;
+
+  /// No description provided for @acceptingBookings.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepting bookings'**
+  String get acceptingBookings;
+
+  /// No description provided for @bookingsPaused.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookings paused'**
+  String get bookingsPaused;
 }
 
 class _AppLocalizationsDelegate

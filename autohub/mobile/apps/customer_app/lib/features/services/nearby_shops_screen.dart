@@ -6,7 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 /// Search centre. MVP uses Pune city centre; Phase 2 swaps in the device location (geolocator)
 /// or the default saved address, and adds the Google Maps view.
-const _defaultLat = 18.5204, _defaultLng = 73.8567;
+const defaultLat = 18.5204, defaultLng = 73.8567;
 
 final domainProvider = NotifierProvider<_Domain, String>(_Domain.new);
 
@@ -19,7 +19,7 @@ class _Domain extends Notifier<String> {
 final nearbyProvider = FutureProvider<CachedResult<dynamic>>((ref) {
   final domain = ref.watch(domainProvider);
   return ref.watch(apiProvider).getCached('/vendors/nearby',
-      query: {'lat': _defaultLat, 'lng': _defaultLng, 'radiusKm': 25, 'domain': domain});
+      query: {'lat': defaultLat, 'lng': defaultLng, 'radiusKm': 25, 'domain': domain});
 });
 
 class NearbyShopsScreen extends ConsumerWidget {
@@ -90,7 +90,10 @@ class _ShopCard extends StatelessWidget {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(shop['businessName'] as String, style: theme.textTheme.titleMedium),
-                Text('★ ${rating['avg']} (${rating['count']}) · ${t.kmAway('${shop['distanceKm']}')}', style: theme.textTheme.bodySmall),
+                Row(children: [
+                  RatingLabel(avg: rating['avg'] as num, count: rating['count'] as num),
+                  Text(' · ${t.kmAway('${shop['distanceKm']}')}', style: theme.textTheme.bodySmall),
+                ]),
               ]),
             ),
             Text(open ? t.openNow : t.closed,

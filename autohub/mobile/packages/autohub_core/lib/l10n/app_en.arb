@@ -7,13 +7,31 @@
   "sendOtp": "Send code",
   "otpLabel": "Enter the 6-digit code",
   "otpSentTo": "Code sent to {phone}",
-  "@otpSentTo": { "placeholders": { "phone": { "type": "String" } } },
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
   "verify": "Verify & continue",
   "resendIn": "Resend in {seconds}s",
-  "@resendIn": { "placeholders": { "seconds": { "type": "int" } } },
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
   "resend": "Resend code",
   "devCodeHint": "Test mode code: {code}",
-  "@devCodeHint": { "placeholders": { "code": { "type": "String" } } },
+  "@devCodeHint": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
   "serverAddress": "Server address",
   "save": "Save",
   "cancel": "Cancel",
@@ -33,14 +51,26 @@
   "deliveryToday": "Delivery today",
   "deliveryTomorrow": "Delivery tomorrow",
   "kmAway": "{km} km away",
-  "@kmAway": { "placeholders": { "km": { "type": "String" } } },
+  "@kmAway": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
   "noResults": "No parts found. Try another search.",
   "sortRelevance": "Relevance",
   "sortPriceLow": "Price: low to high",
   "sortPriceHigh": "Price: high to low",
   "sortRating": "Top rated",
   "forVehicle": "For {vehicle}",
-  "@forVehicle": { "placeholders": { "vehicle": { "type": "String" } } },
+  "@forVehicle": {
+    "placeholders": {
+      "vehicle": {
+        "type": "String"
+      }
+    }
+  },
   "allVehicles": "All cars",
   "nearbyShops": "Service centres near you",
   "openNow": "Open now",
@@ -52,11 +82,23 @@
   "notes": "Describe the problem (optional)",
   "priceOnInspection": "Price after inspection",
   "startsFrom": "From {price}",
-  "@startsFrom": { "placeholders": { "price": { "type": "String" } } },
+  "@startsFrom": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
   "advanceToPay": "Advance to pay now",
   "confirmBooking": "Confirm booking",
   "payNow": "Pay {amount}",
-  "@payNow": { "placeholders": { "amount": { "type": "String" } } },
+  "@payNow": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "testPaymentTitle": "Test payment",
   "testPaymentBody": "The server is in test mode, so no real money moves. Tap to simulate a successful UPI payment.",
   "paymentSuccess": "Payment successful",
@@ -104,5 +146,7 @@
   "addLine": "Add line",
   "description": "Description",
   "amountRupees": "Amount (₹, excl. GST)",
-  "notVendor": "This number is not linked to any shop."
+  "notVendor": "This number is not linked to any shop.",
+  "acceptingBookings": "Accepting bookings",
+  "bookingsPaused": "Bookings paused"
 }

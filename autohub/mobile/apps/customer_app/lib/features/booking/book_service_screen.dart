@@ -143,7 +143,7 @@ class _BookServiceScreenState extends ConsumerState<BookServiceScreen> {
               Text(t.pickSlot, style: theme.textTheme.titleMedium),
               const SizedBox(height: 8),
               SizedBox(
-                height: 64,
+                height: 52,
                 child: ListView.separated(
                   scrollDirection: Axis.horizontal,
                   itemCount: 7,
@@ -151,8 +151,8 @@ class _BookServiceScreenState extends ConsumerState<BookServiceScreen> {
                   itemBuilder: (_, i) {
                     final d = _todayIst().add(Duration(days: i));
                     return ChoiceChip(
-                      label: Text('${const ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][d.weekday - 1]}\n${d.day}',
-                          textAlign: TextAlign.center),
+                      // One line: two-line chips got clipped on small screens.
+                      label: Text('${const ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][d.weekday - 1]} ${d.day}'),
                       selected: d == _day,
                       onSelected: (_) {
                         _day = d;

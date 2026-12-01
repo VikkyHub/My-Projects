@@ -97,5 +97,7 @@
   "addLine": "लाइन जोड़ें",
   "description": "विवरण",
   "amountRupees": "रकम (₹, GST के बिना)",
-  "notVendor": "यह नंबर किसी दुकान से जुड़ा नहीं है।"
+  "notVendor": "यह नंबर किसी दुकान से जुड़ा नहीं है।",
+  "acceptingBookings": "बुकिंग ले रहे हैं",
+  "bookingsPaused": "बुकिंग रुकी है"
 }

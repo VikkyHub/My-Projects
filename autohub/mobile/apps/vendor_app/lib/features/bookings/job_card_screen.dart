@@ -183,17 +183,25 @@ class _EstimateBuilderState extends State<EstimateBuilder> {
             child: Padding(
               padding: const EdgeInsets.all(12),
               child: Column(children: [
+                // Fits a 360dp phone: dropdown takes the free width, "optional" is one compact chip.
                 Row(children: [
-                  DropdownButton<String>(
-                    value: l.kind,
-                    items: const ['service', 'part', 'labour', 'consumable', 'discount']
-                        .map((k) => DropdownMenuItem(value: k, child: Text(k)))
-                        .toList(),
-                    onChanged: (v) => setState(() => l.kind = v!),
+                  Expanded(
+                    child: DropdownButton<String>(
+                      isExpanded: true,
+                      value: l.kind,
+                      items: const ['service', 'part', 'labour', 'consumable', 'discount']
+                          .map((k) => DropdownMenuItem(value: k, child: Text(k[0].toUpperCase() + k.substring(1))))
+                          .toList(),
+                      onChanged: (v) => setState(() => l.kind = v!),
+                    ),
                   ),
-                  const Spacer(),
-                  Text(t.optionalItem, style: Theme.of(context).textTheme.bodySmall),
-                  Switch(value: l.optional, onChanged: (v) => setState(() => l.optional = v)),
+                  const SizedBox(width: 8),
+                  FilterChip(
+                    label: const Text('Optional'),
+                    tooltip: t.optionalItem,
+                    selected: l.optional,
+                    onSelected: (v) => setState(() => l.optional = v),
+                  ),
                 ]),
                 TextField(controller: l.desc, decoration: InputDecoration(labelText: t.description)),
                 const SizedBox(height: 8),

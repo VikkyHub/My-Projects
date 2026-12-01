@@ -76,9 +76,12 @@ class DashboardBody extends StatelessWidget {
           ),
         ),
       Row(children: [
-        Text('★ ${vendor['ratingAvg']} (${vendor['ratingCount']})', style: theme.textTheme.titleSmall),
-        const Spacer(),
-        Text(vendor['isAcceptingOrders'] == true ? t.openNow : t.closed),
+        RatingLabel(avg: vendor['ratingAvg'] as num, count: vendor['ratingCount'] as num, style: theme.textTheme.titleSmall),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Text(vendor['isAcceptingOrders'] == true ? t.acceptingBookings : t.bookingsPaused,
+              textAlign: TextAlign.end, maxLines: 1, overflow: TextOverflow.ellipsis),
+        ),
       ]),
       const SizedBox(height: 12),
       // Two columns that grow with their content (survives large system font sizes).

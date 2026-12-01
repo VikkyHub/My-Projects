@@ -52,7 +52,7 @@ class ProductDetailScreen extends ConsumerWidget {
                   const SizedBox(width: 8),
                   Text('MRP ${formatPaise(p['mrpPaise'] as num)}', style: const TextStyle(decoration: TextDecoration.lineThrough)),
                 ]),
-                Text('Incl. ${(p['gstRateBps'] as num) / 100}% GST · HSN ${p['hsnCode']}', style: theme.textTheme.bodySmall),
+                Text('Incl. ${gstPercent(p['gstRateBps'] as num)} GST · HSN ${p['hsnCode']}', style: theme.textTheme.bodySmall),
                 const SizedBox(height: 12),
                 if (fit != null)
                   Card(
@@ -73,7 +73,7 @@ class ProductDetailScreen extends ConsumerWidget {
                 Wrap(spacing: 8, runSpacing: 8, children: [
                   Chip(label: Text('${p['warrantyMonths']} mo warranty')),
                   Chip(label: Text('${p['returnWindowDays']}-day returns')),
-                  Chip(label: Text('★ ${rating['avg']} (${rating['count']})')),
+                  Chip(label: RatingLabel(avg: rating['avg'] as num, count: rating['count'] as num)),
                 ]),
                 const SizedBox(height: 16),
                 Text('Fits', style: theme.textTheme.titleSmall),
@@ -85,7 +85,7 @@ class ProductDetailScreen extends ConsumerWidget {
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.storefront),
                   title: Text(vendor['businessName'] as String),
-                  subtitle: Text('★ ${vendor['rating']}'),
+                  subtitle: RatingLabel(avg: vendor['rating'] as num),
                   trailing: IconButton(
                     icon: const Icon(Icons.call),
                     onPressed: () => launchUrl(Uri.parse('tel:${vendor['phone']}')),

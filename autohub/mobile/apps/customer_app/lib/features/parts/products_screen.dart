@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../services/nearby_shops_screen.dart' show defaultLat, defaultLng;
+
 /// The customer's saved cars (cached for offline use).
 final vehiclesProvider = FutureProvider<List<Map<String, dynamic>>>((ref) async {
   final r = await ref.watch(apiProvider).getCached('/me/vehicles');
@@ -74,17 +76,22 @@ class _ProductsScreenState extends ConsumerState<ProductsScreen> {
         'q': _search.text.trim().isEmpty ? null : _search.text.trim(),
         'vehicleId': ref.read(selectedVehicleProvider),
         'sort': _sort,
+        'lat': defaultLat,
+        'lng': defaultLng,
         'limit': 20,
         'cursor': _cursor,
       };
 
   Future<void> _reload() async {
+    // A newer search supersedes any request still in flight: its result is dropped (generation check)
+    // and it must not keep this one from starting.
     _generation++;
     setState(() {
       _items.clear();
       _cursor = null;
       _hasMore = true;
       _error = null;
+      _loading = false;
     });
     await _loadMore();
   }
