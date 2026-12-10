@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "spoken-home",
+      "title": "At Home",
+      "titleTe": "ఇంట్లో",
+      "items": [
+        {"id": "sp-001", "level": 1, "tense": "present_continuous", "te": "నేను ఇంటికి వెళ్తున్నాను.", "en": "I am going home.", "pron": "ఐ యామ్ గోయింగ్ హోమ్.", "alt": ["I'm going home.", "I am going to my house."], "usage": "Bye, I am going home now. See you tomorrow!"},
+        {"id": "sp-002", "level": 1, "tense": "present_continuous", "te": "మీరు ఏమి చేస్తున్నారు?", "en": "What are you doing?", "pron": "వాట్ ఆర్ యూ డూయింగ్?", "usage": "Hi Ravi, what are you doing this evening?"},
+        {"id": "sp-003", "level": 1, "tense": "present_continuous", "te": "నేను భోజనం చేస్తున్నాను.", "en": "I am having food.", "pron": "ఐ యామ్ హ్యావింగ్ ఫుడ్.", "alt": ["I am eating.", "I'm eating.", "I am having my meal.", "I am having lunch.", "I am having dinner.", "I'm having food."], "usage": "Can I call you later? I am having food."},
+        {"id": "sp-004", "level": 1, "tense": "present_continuous", "te": "మీరు ఎక్కడికి వెళ్తున్నారు?", "en": "Where are you going?", "pron": "వేర్ ఆర్ యూ గోయింగ్?", "usage": "You are dressed up! Where are you going?"},
+        {"id": "sp-005", "level": 1, "tense": "simple_present", "te": "నాకు ఇంగ్లీష్ నేర్చుకోవాలని ఉంది.", "en": "I want to learn English.", "pron": "ఐ వాంట్ టు లెర్న్ ఇంగ్లీష్.", "alt": ["I would like to learn English.", "I wish to learn English."], "usage": "I want to learn English to get a better job."},
+        {"id": "sp-006", "level": 1, "tense": "imperative", "te": "లైట్ ఆపేయ్.", "en": "Switch off the light.", "pron": "స్విచ్ ఆఫ్ ద లైట్.", "alt": ["Turn off the light.", "Please switch off the light.", "Please turn off the light."], "usage": "It's late. Please switch off the light."},
+        {"id": "sp-007", "level": 1, "tense": "simple_present", "te": "నాకు ఆకలిగా ఉంది.", "en": "I am hungry.", "pron": "ఐ యామ్ హంగ్రీ.", "alt": ["I'm hungry.", "I feel hungry."], "usage": "Mom, I am hungry. What's for dinner?"},
+        {"id": "sp-008", "level": 2, "tense": "present_perfect", "te": "నేను ఇప్పుడే నిద్ర లేచాను.", "en": "I have just woken up.", "pron": "ఐ హావ్ జస్ట్ వోకెన్ అప్.", "alt": ["I just woke up.", "I've just woken up.", "I have just got up.", "I just got up."], "usage": "Sorry, I have just woken up. I'll call you in ten minutes."},
+        {"id": "sp-009", "level": 2, "tense": "simple_future", "te": "నేను రేపు మార్కెట్‌కి వెళ్తాను.", "en": "I will go to the market tomorrow.", "pron": "ఐ విల్ గో టు ద మార్కెట్ టుమారో.", "alt": ["I'll go to the market tomorrow.", "Tomorrow I will go to the market.", "I am going to the market tomorrow.", "I am going to go to the market tomorrow."], "usage": "I will go to the market tomorrow and buy vegetables."}
+      ]
+    },
+    {
+      "id": "spoken-friends",
+      "title": "With Friends",
+      "titleTe": "స్నేహితులతో",
+      "items": [
+        {"id": "sp-020", "level": 1, "tense": "simple_past", "te": "నేను నిన్న సినిమా చూశాను.", "en": "I watched a movie yesterday.", "pron": "ఐ వాచ్డ్ అ మూవీ యెస్టర్‌డే.", "alt": ["I saw a movie yesterday.", "Yesterday I watched a movie.", "Yesterday I saw a movie.", "I watched a film yesterday.", "I saw a film yesterday."], "usage": "I watched a movie yesterday. It was really good!"},
+        {"id": "sp-021", "level": 1, "tense": "simple_present", "te": "నువ్వు ఎక్కడ ఉంటావు?", "en": "Where do you live?", "pron": "వేర్ డూ యూ లివ్?", "usage": "Nice to meet you. Where do you live?"},
+        {"id": "sp-022", "level": 1, "tense": "simple_present", "te": "నీకు క్రికెట్ ఇష్టమా?", "en": "Do you like cricket?", "pron": "డూ యూ లైక్ క్రికెట్?", "usage": "Do you like cricket? Let's watch the match together."},
+        {"id": "sp-023", "level": 2, "tense": "simple_past", "te": "నువ్వు నిన్న ఎందుకు రాలేదు?", "en": "Why didn't you come yesterday?", "pron": "వై డిడ్‌న్ట్ యూ కమ్ యెస్టర్‌డే?", "alt": ["Why did you not come yesterday?"], "usage": "We waited for you. Why didn't you come yesterday?"},
+        {"id": "sp-024", "level": 2, "tense": "simple_future", "te": "మనం ఆదివారం కలుద్దాం.", "en": "Let's meet on Sunday.", "pron": "లెట్స్ మీట్ ఆన్ సండే.", "alt": ["Let us meet on Sunday.", "We will meet on Sunday.", "We'll meet on Sunday."], "usage": "I'm busy this week. Let's meet on Sunday."},
+        {"id": "sp-025", "level": 2, "tense": "present_perfect", "te": "నేను నిన్ను చాలా రోజులుగా చూడలేదు.", "en": "I haven't seen you for many days.", "pron": "ఐ హావెన్ట్ సీన్ యూ ఫర్ మెనీ డేస్.", "alt": ["I have not seen you for many days.", "I haven't seen you in a long time.", "Long time no see."], "usage": "Hey! I haven't seen you for many days. How are you?"},
+        {"id": "sp-026", "level": 2, "tense": "simple_future", "te": "నేను నీకు తర్వాత ఫోన్ చేస్తాను.", "en": "I will call you later.", "pron": "ఐ విల్ కాల్ యూ లేటర్.", "alt": ["I'll call you later.", "I will phone you later."], "usage": "I'm driving now. I will call you later."}
+      ]
+    },
+    {
+      "id": "spoken-office",
+      "title": "At the Office",
+      "titleTe": "ఆఫీసులో",
+      "items": [
+        {"id": "sp-040", "level": 2, "tense": "present_perfect", "te": "నేను పని పూర్తి చేశాను.", "en": "I have completed the work.", "pron": "ఐ హావ్ కంప్లీటెడ్ ద వర్క్.", "alt": ["I completed the work.", "I have finished the work.", "I finished the work.", "I've finished the work.", "I've completed the work."], "usage": "Sir, I have completed the work. Please check it."},
+        {"id": "sp-041", "level": 2, "tense": "simple_present", "te": "నాకు రేపు సెలవు కావాలి.", "en": "I need leave tomorrow.", "pron": "ఐ నీడ్ లీవ్ టుమారో.", "alt": ["I need a leave tomorrow.", "I want leave tomorrow.", "I need a day off tomorrow.", "I would like to take leave tomorrow."], "usage": "Sir, I need leave tomorrow for a family function."},
+        {"id": "sp-042", "level": 2, "tense": "simple_present", "te": "మీటింగ్ పది గంటలకు మొదలవుతుంది.", "en": "The meeting starts at ten o'clock.", "pron": "ద మీటింగ్ స్టార్ట్స్ యాట్ టెన్ ఓ క్లాక్.", "alt": ["The meeting starts at ten.", "The meeting will start at ten o'clock.", "The meeting will start at ten.", "The meeting starts at 10 o'clock.", "The meeting starts at 10."], "usage": "Don't be late. The meeting starts at ten o'clock."},
+        {"id": "sp-043", "level": 3, "tense": "simple_future", "te": "నేను సాయంత్రంలోగా రిపోర్ట్ పంపిస్తాను.", "en": "I will send the report by evening.", "pron": "ఐ విల్ సెండ్ ద రిపోర్ట్ బై ఈవ్నింగ్.", "alt": ["I'll send the report by evening.", "I will send the report before evening.", "I will send you the report by evening."], "usage": "Don't worry, I will send the report by evening."},
+        {"id": "sp-044", "level": 3, "tense": "present_perfect_continuous", "te": "నేను ఇక్కడ మూడు సంవత్సరాలుగా పనిచేస్తున్నాను.", "en": "I have been working here for three years.", "pron": "ఐ హావ్ బీన్ వర్కింగ్ హియర్ ఫర్ త్రీ ఇయర్స్.", "alt": ["I've been working here for three years.", "I have worked here for three years.", "I have been working here for 3 years."], "usage": "I have been working here for three years in the testing team."},
+        {"id": "sp-045", "level": 3, "tense": "modal", "te": "దయచేసి మీరు దీన్ని ఒకసారి చూడగలరా?", "en": "Could you please check this once?", "pron": "కుడ్ యూ ప్లీజ్ చెక్ దిస్ వన్స్?", "alt": ["Can you please check this once?", "Could you please look at this once?", "Can you please look at this?", "Could you check this, please?"], "usage": "I made some changes. Could you please check this once?"}
+      ]
+    },
+    {
+      "id": "spoken-outside",
+      "title": "Shopping & Travel",
+      "titleTe": "షాపింగ్ & ప్రయాణం",
+      "items": [
+        {"id": "sp-060", "level": 1, "tense": "simple_present", "te": "దీని ధర ఎంత?", "en": "How much is this?", "pron": "హౌ మచ్ ఈజ్ దిస్?", "alt": ["What is the price of this?", "How much does this cost?", "What is the cost of this?", "What's the price of this?"], "usage": "Excuse me, how much is this?"},
+        {"id": "sp-061", "level": 1, "tense": "modal", "te": "కొంచెం తగ్గించగలరా?", "en": "Can you reduce the price a little?", "pron": "క్యాన్ యూ రెడ్యూస్ ద ప్రైస్ అ లిటిల్?", "alt": ["Can you give me a discount?", "Could you reduce the price a little?", "Can you lower the price a little?"], "usage": "It's too expensive. Can you reduce the price a little?"},
+        {"id": "sp-062", "level": 1, "tense": "simple_present", "te": "బస్ స్టాప్ ఎక్కడ ఉంది?", "en": "Where is the bus stop?", "pron": "వేర్ ఈజ్ ద బస్ స్టాప్?", "usage": "Excuse me, where is the bus stop?"},
+        {"id": "sp-063", "level": 2, "tense": "simple_present", "te": "ఈ రైలు విజయవాడ వెళ్తుందా?", "en": "Does this train go to Vijayawada?", "pron": "డజ్ దిస్ ట్రెయిన్ గో టు విజయవాడ?", "alt": ["Is this train going to Vijayawada?", "Will this train go to Vijayawada?"], "usage": "Sorry to disturb you. Does this train go to Vijayawada?"},
+        {"id": "sp-064", "level": 2, "tense": "modal", "te": "నేను కార్డుతో చెల్లించవచ్చా?", "en": "Can I pay by card?", "pron": "క్యాన్ ఐ పే బై కార్డ్?", "alt": ["May I pay by card?", "Can I pay with a card?", "Can I pay with card?"], "usage": "I don't have cash. Can I pay by card?"},
+        {"id": "sp-065", "level": 3, "tense": "past_continuous", "te": "నేను బస్ కోసం ఎదురుచూస్తుంటే వర్షం మొదలైంది.", "en": "It started raining while I was waiting for the bus.", "pron": "ఇట్ స్టార్టెడ్ రెయినింగ్ వైల్ ఐ వజ్ వెయిటింగ్ ఫర్ ద బస్.", "alt": ["While I was waiting for the bus, it started raining.", "It began to rain while I was waiting for the bus.", "It started to rain while I was waiting for the bus."], "usage": "I got wet because it started raining while I was waiting for the bus."}
+      ]
+    },
+    {
+      "id": "spoken-feelings",
+      "title": "Feelings & Health",
+      "titleTe": "భావాలు & ఆరోగ్యం",
+      "items": [
+        {"id": "sp-080", "level": 1, "tense": "simple_present", "te": "నాకు తలనొప్పిగా ఉంది.", "en": "I have a headache.", "pron": "ఐ హావ్ అ హెడేక్.", "alt": ["I've got a headache.", "My head is aching.", "I am having a headache."], "usage": "I have a headache. I need some rest."},
+        {"id": "sp-081", "level": 1, "tense": "simple_present", "te": "నేను చాలా అలసిపోయాను.", "en": "I am very tired.", "pron": "ఐ యామ్ వెరీ టైర్డ్.", "alt": ["I'm very tired.", "I am so tired.", "I feel very tired."], "usage": "I worked all day. I am very tired."},
+        {"id": "sp-082", "level": 2, "tense": "simple_past", "te": "నేను నిన్న డాక్టర్ దగ్గరికి వెళ్ళాను.", "en": "I went to the doctor yesterday.", "pron": "ఐ వెంట్ టు ద డాక్టర్ యెస్టర్‌డే.", "alt": ["Yesterday I went to the doctor.", "I visited the doctor yesterday.", "I saw the doctor yesterday.", "I went to see the doctor yesterday."], "usage": "I had a fever, so I went to the doctor yesterday."},
+        {"id": "sp-083", "level": 2, "tense": "simple_future", "te": "చింతించకు, అంతా బాగుంటుంది.", "en": "Don't worry, everything will be fine.", "pron": "డోన్ట్ వర్రీ, ఎవ్రీథింగ్ విల్ బీ ఫైన్.", "alt": ["Don't worry, everything will be okay.", "Do not worry, everything will be fine.", "Don't worry, all will be well."], "usage": "Don't worry, everything will be fine. You studied well."}
+      ]
+    }
+  ]
+}

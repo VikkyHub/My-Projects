@@ -1,0 +1,1 @@
+<Project><ItemGroup><InternalsVisibleTo Include="SpeakEasy.Api.Tests" /></ItemGroup></Project>

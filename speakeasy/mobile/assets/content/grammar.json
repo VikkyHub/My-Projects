@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "nouns", "name": "Nouns", "nameTe": "నామవాచకాలు",
+      "explainTe": "వ్యక్తులు, స్థలాలు, వస్తువులు, భావనల పేర్లను Nouns అంటారు. ఉదా: Ravi, Hyderabad, pen, happiness.",
+      "definition": "A noun is a word that names a person, place, thing or idea.",
+      "formula": "Singular noun + s/es = Plural noun (book → books, box → boxes)",
+      "examples": [["Ravi lives in Hyderabad.", "రవి హైదరాబాద్‌లో ఉంటాడు."], ["I bought two books.", "నేను రెండు పుస్తకాలు కొన్నాను."], ["Honesty is important.", "నిజాయితీ ముఖ్యం."]],
+      "mistakes": [
+        {"wrong": "I have two pen.", "right": "I have two pens.", "whyTe": "రెండు అంటే బహువచనం, కాబట్టి 's' చేర్చాలి."},
+        {"wrong": "He gave me many informations.", "right": "He gave me a lot of information.", "whyTe": "Information లెక్కించలేని noun, దానికి 's' రాదు."}
+      ],
+      "practice": [
+        {"q": "Plural of 'child' is:", "options": ["childs", "children", "childes", "childrens"], "answer": 1, "explainTe": "child → children (irregular plural)."},
+        {"q": "Which is a noun?", "options": ["quickly", "beautiful", "teacher", "run"], "answer": 2, "explainTe": "Teacher ఒక వ్యక్తి పేరు — noun."}
+      ]
+    },
+    {
+      "id": "pronouns", "name": "Pronouns", "nameTe": "సర్వనామాలు",
+      "explainTe": "పేరుకు బదులుగా వాడే పదాలు: I, you, he, she, it, we, they. ఒకే పేరు మళ్ళీ మళ్ళీ చెప్పకుండా ఇవి సహాయపడతాయి.",
+      "definition": "A pronoun is a word used in place of a noun.",
+      "formula": "Subject: I/you/he/she/it/we/they → Object: me/you/him/her/it/us/them → Possessive: my/your/his/her/its/our/their",
+      "examples": [["Sita is my friend. She is kind.", "సీత నా స్నేహితురాలు. ఆమె మంచిది."], ["Give it to me.", "అది నాకు ఇవ్వు."], ["This is their house.", "ఇది వాళ్ళ ఇల్లు."]],
+      "mistakes": [
+        {"wrong": "Me and Ravi went to the market.", "right": "Ravi and I went to the market.", "whyTe": "Subject స్థానంలో 'I' వాడాలి, 'me' కాదు. మర్యాదగా ఇతరుల పేరు ముందు చెప్పాలి."},
+        {"wrong": "He is my sister.", "right": "She is my sister.", "whyTe": "ఆడవారికి 'she', మగవారికి 'he'. తెలుగులో 'ఆమె/అతను' తేడా గుర్తుంచుకోండి."}
+      ],
+      "practice": [
+        {"q": "This book is ___. (నాది)", "options": ["me", "mine", "my", "I"], "answer": 1, "explainTe": "'నాది' = mine."},
+        {"q": "Call ___ tomorrow. (వాళ్ళను)", "options": ["they", "their", "them", "theirs"], "answer": 2, "explainTe": "Object స్థానంలో 'them'."}
+      ]
+    },
+    {
+      "id": "verbs", "name": "Verbs", "nameTe": "క్రియలు",
+      "explainTe": "పనిని లేదా స్థితిని తెలిపే పదాలు: go, eat, write, is. ప్రతి క్రియకు మూడు రూపాలు: V1 (వర్తమానం), V2 (భూతం), V3 (past participle).",
+      "definition": "A verb is a word that shows an action or a state of being.",
+      "formula": "V1 – V2 – V3 : go – went – gone, eat – ate – eaten, play – played – played",
+      "examples": [["I eat rice.", "నేను అన్నం తింటాను."], ["She wrote a letter.", "ఆమె ఉత్తరం రాసింది."], ["They have gone home.", "వాళ్ళు ఇంటికి వెళ్ళిపోయారు."]],
+      "mistakes": [
+        {"wrong": "I goed to school.", "right": "I went to school.", "whyTe": "go irregular verb, దాని V2 'went'."},
+        {"wrong": "She can sings.", "right": "She can sing.", "whyTe": "can/should/must తర్వాత V1 మాత్రమే, s చేర్చకూడదు."}
+      ],
+      "practice": [
+        {"q": "V2 of 'buy' is:", "options": ["buyed", "bought", "brought", "buys"], "answer": 1, "explainTe": "buy – bought – bought."},
+        {"q": "V3 of 'write' is:", "options": ["wrote", "writed", "written", "writing"], "answer": 2, "explainTe": "write – wrote – written."}
+      ]
+    },
+    {
+      "id": "adjectives", "name": "Adjectives", "nameTe": "విశేషణాలు",
+      "explainTe": "నామవాచకం గురించి మరింత వివరం (రంగు, పరిమాణం, గుణం) చెప్పే పదాలు: big, red, beautiful. ఇంగ్లీష్‌లో adjective సాధారణంగా noun ముందు వస్తుంది.",
+      "definition": "An adjective describes or gives more information about a noun.",
+      "formula": "Adjective + Noun (a red car) | Subject + be + Adjective (The car is red) | Comparison: tall – taller – tallest",
+      "examples": [["She has a beautiful voice.", "ఆమెకు అందమైన గొంతు ఉంది."], ["This bag is heavy.", "ఈ సంచి బరువుగా ఉంది."], ["Ravi is taller than Kiran.", "కిరణ్ కంటే రవి పొడుగు."]],
+      "mistakes": [
+        {"wrong": "He is more taller than me.", "right": "He is taller than me.", "whyTe": "'-er' ఉన్నప్పుడు 'more' వాడకూడదు."},
+        {"wrong": "I saw a car red.", "right": "I saw a red car.", "whyTe": "Adjective noun ముందు రావాలి."}
+      ],
+      "practice": [
+        {"q": "This is the ___ building in the city.", "options": ["tall", "taller", "tallest", "more tall"], "answer": 2, "explainTe": "అన్నింటిలో ఎక్కువ — superlative: tallest."},
+        {"q": "Which is an adjective?", "options": ["happily", "happy", "happiness", "happen"], "answer": 1, "explainTe": "happy — గుణాన్ని చెబుతుంది."}
+      ]
+    },
+    {
+      "id": "adverbs", "name": "Adverbs", "nameTe": "క్రియా విశేషణాలు",
+      "explainTe": "క్రియ ఎలా, ఎప్పుడు, ఎక్కడ, ఎంత జరిగిందో చెప్పే పదాలు. చాలా వరకు adjective + ly: quick → quickly.",
+      "definition": "An adverb describes a verb, an adjective or another adverb.",
+      "formula": "Adjective + ly = Adverb (slow → slowly, careful → carefully)",
+      "examples": [["He drives carefully.", "అతను జాగ్రత్తగా డ్రైవ్ చేస్తాడు."], ["She sings very well.", "ఆమె చాలా బాగా పాడుతుంది."], ["I always wake up early.", "నేను ఎప్పుడూ త్వరగా లేస్తాను."]],
+      "mistakes": [
+        {"wrong": "She speaks English good.", "right": "She speaks English well.", "whyTe": "క్రియను వివరించడానికి adverb 'well' వాడాలి, 'good' adjective."},
+        {"wrong": "I go always to the gym.", "right": "I always go to the gym.", "whyTe": "always, never, often వంటివి ముఖ్య క్రియ ముందు వస్తాయి."}
+      ],
+      "practice": [
+        {"q": "Please drive ___.", "options": ["slow", "slowly", "slowness", "slower than"], "answer": 1, "explainTe": "drive ఎలా? — slowly (adverb)."},
+        {"q": "He ___ comes late.", "options": ["never", "nothing", "none", "no"], "answer": 0, "explainTe": "frequency adverb 'never'."}
+      ]
+    },
+    {
+      "id": "articles", "name": "Articles", "nameTe": "ఆర్టికల్స్ (a, an, the)",
+      "explainTe": "'a' / 'an' అంటే 'ఒక' (ఏదైనా ఒకటి). 'the' ఒక నిర్దిష్టమైన, ఇద్దరికీ తెలిసిన వస్తువుకు. తెలుగులో articles లేవు, అందుకే ఇవి తరచుగా మర్చిపోతాం.",
+      "definition": "Articles are words used before nouns to show whether the noun is specific (the) or general (a/an).",
+      "formula": "a + consonant sound | an + vowel sound | the + specific / unique noun",
+      "examples": [["I saw a dog.", "నేను ఒక కుక్కను చూశాను."], ["She is an engineer.", "ఆమె ఇంజనీర్."], ["The sun rises in the east.", "సూర్యుడు తూర్పున ఉదయిస్తాడు."]],
+      "mistakes": [
+        {"wrong": "I watched movie yesterday.", "right": "I watched a movie yesterday.", "whyTe": "లెక్కించదగిన ఏక వచన noun ముందు 'a/an/the' తప్పనిసరి."},
+        {"wrong": "He is a honest man.", "right": "He is an honest man.", "whyTe": "Honest లో 'h' పలకదు, 'ఆ' శబ్దం — 'an'."}
+      ],
+      "practice": [
+        {"q": "She is ___ doctor.", "options": ["a", "an", "the", "—"], "answer": 0, "explainTe": "doctor హల్లు శబ్దంతో మొదలు — a."},
+        {"q": "___ moon is bright tonight.", "options": ["A", "An", "The", "—"], "answer": 2, "explainTe": "చంద్రుడు ఒక్కడే (unique) — the."}
+      ]
+    },
+    {
+      "id": "prepositions", "name": "Prepositions", "nameTe": "విభక్తి ప్రత్యయాలు (Prepositions)",
+      "explainTe": "స్థలం, సమయం, దిశను చూపే పదాలు: in, on, at, to, from. తెలుగులో ఇవి పదం చివర వస్తాయి (ఇంట్లో, బల్ల మీద), ఇంగ్లీష్‌లో పదం ముందు వస్తాయి (in the house, on the table).",
+      "definition": "A preposition shows the relationship of a noun to another word, usually place, time or direction.",
+      "formula": "Time: at 5 p.m. / on Monday / in May | Place: at the bus stop / on the table / in the room",
+      "examples": [["The book is on the table.", "పుస్తకం బల్ల మీద ఉంది."], ["I was born in 1998.", "నేను 1998 లో పుట్టాను."], ["Meet me at the station.", "స్టేషన్ దగ్గర నన్ను కలువు."]],
+      "mistakes": [
+        {"wrong": "I will meet you in Monday.", "right": "I will meet you on Monday.", "whyTe": "రోజుల ముందు 'on' వాడాలి."},
+        {"wrong": "She is angry on me.", "right": "She is angry with me.", "whyTe": "వ్యక్తి మీద కోపం — 'angry with'."}
+      ],
+      "practice": [
+        {"q": "The class starts ___ 9 o'clock.", "options": ["in", "on", "at", "by"], "answer": 2, "explainTe": "నిర్దిష్ట సమయం — at."},
+        {"q": "We go to Ooty ___ summer.", "options": ["on", "in", "at", "to"], "answer": 1, "explainTe": "ఋతువులు, నెలలు — in."}
+      ]
+    },
+    {
+      "id": "conjunctions", "name": "Conjunctions", "nameTe": "సముచ్చయాలు",
+      "explainTe": "రెండు పదాలను లేదా వాక్యాలను కలిపే పదాలు: and (మరియు), but (కానీ), or (లేదా), because (ఎందుకంటే), so (కాబట్టి).",
+      "definition": "A conjunction joins words, phrases or clauses.",
+      "formula": "Sentence 1 + and/but/or/so/because + Sentence 2",
+      "examples": [["I like tea and coffee.", "నాకు టీ మరియు కాఫీ ఇష్టం."], ["I was tired, but I went to work.", "అలసిపోయాను, కానీ పనికి వెళ్ళాను."], ["I stayed home because it was raining.", "వర్షం పడుతోంది కాబట్టి ఇంట్లోనే ఉన్నాను."]],
+      "mistakes": [
+        {"wrong": "Because I was sick so I didn't come.", "right": "Because I was sick, I didn't come.", "whyTe": "ఒకే వాక్యంలో 'because' మరియు 'so' రెండూ వాడకూడదు."},
+        {"wrong": "Although it was late but he worked.", "right": "Although it was late, he worked.", "whyTe": "'although' తో 'but' కలిపి వాడకూడదు."}
+      ],
+      "practice": [
+        {"q": "Do you want tea ___ coffee?", "options": ["and", "or", "but", "so"], "answer": 1, "explainTe": "రెండింటిలో ఒకటి ఎంచుకోవడం — or."},
+        {"q": "It was cold, ___ I wore a sweater.", "options": ["because", "but", "so", "or"], "answer": 2, "explainTe": "ఫలితం — so."}
+      ]
+    },
+    {
+      "id": "tenses_overview", "name": "Tenses (Overview)", "nameTe": "కాలాలు (పరిచయం)",
+      "explainTe": "పని ఎప్పుడు జరిగిందో చెప్పేది కాలం. మూడు ముఖ్య కాలాలు — Present (వర్తమానం), Past (భూతం), Future (భవిష్యత్). ప్రతి దానిలో 4 రకాలు: Simple, Continuous, Perfect, Perfect Continuous. మొత్తం 12. వివరంగా 'Tenses' మాడ్యూల్‌లో నేర్చుకోండి.",
+      "definition": "Tense shows the time of an action: present, past or future.",
+      "formula": "3 times × 4 aspects (simple, continuous, perfect, perfect continuous) = 12 tenses",
+      "examples": [["I eat. / I am eating.", "నేను తింటాను. / తింటున్నాను."], ["I ate. / I was eating.", "నేను తిన్నాను. / తింటూ ఉన్నాను."], ["I will eat.", "నేను తింటాను (తర్వాత)."]],
+      "mistakes": [
+        {"wrong": "I am going to office yesterday.", "right": "I went to the office yesterday.", "whyTe": "yesterday ఉంటే past tense వాడాలి."},
+        {"wrong": "I will went tomorrow.", "right": "I will go tomorrow.", "whyTe": "will తర్వాత V1."}
+      ],
+      "practice": [
+        {"q": "'I was sleeping' is which tense?", "options": ["Simple past", "Past continuous", "Present perfect", "Future"], "answer": 1, "explainTe": "was + ing — past continuous."},
+        {"q": "How many tenses are there?", "options": ["3", "6", "9", "12"], "answer": 3, "explainTe": "3 × 4 = 12."}
+      ]
+    },
+    {
+      "id": "voice", "name": "Active and Passive Voice", "nameTe": "కర్తరి మరియు కర్మణి వాక్యాలు",
+      "explainTe": "Active లో పని చేసేవారు (కర్త) ముఖ్యం: 'Ravi wrote a letter.' Passive లో పని ముఖ్యం: 'A letter was written by Ravi.' Passive లో ఎప్పుడూ be + V3.",
+      "definition": "In the active voice the subject does the action; in the passive voice the subject receives the action.",
+      "formula": "Active: Subject + Verb + Object → Passive: Object + be (am/is/are/was/were/been) + V3 + by + Subject",
+      "examples": [["Active: She cleans the room.", "ఆమె గదిని శుభ్రం చేస్తుంది."], ["Passive: The room is cleaned by her.", "గది ఆమెచే శుభ్రం చేయబడుతుంది."], ["Passive: The bridge was built in 1990.", "ఆ వంతెన 1990 లో కట్టబడింది."]],
+      "mistakes": [
+        {"wrong": "The letter was wrote by him.", "right": "The letter was written by him.", "whyTe": "Passive లో V3 (written) వాడాలి, V2 కాదు."},
+        {"wrong": "The work is complete by me.", "right": "The work is completed by me.", "whyTe": "be తర్వాత V3: completed."}
+      ],
+      "practice": [
+        {"q": "Passive of 'They play cricket':", "options": ["Cricket is played by them.", "Cricket was played by them.", "Cricket is play by them.", "They are played cricket."], "answer": 0, "explainTe": "Simple present passive: is/are + V3."},
+        {"q": "Passive of 'Ravi broke the glass':", "options": ["The glass is broken by Ravi.", "The glass was broken by Ravi.", "The glass was broke by Ravi.", "The glass broken by Ravi."], "answer": 1, "explainTe": "Simple past passive: was/were + V3."}
+      ]
+    },
+    {
+      "id": "speech", "name": "Direct and Indirect Speech", "nameTe": "ప్రత్యక్ష మరియు పరోక్ష కథనం",
+      "explainTe": "ఎవరో చెప్పిన మాటలు అలాగే చెప్పడం Direct speech (\"...\" లో). మన మాటల్లో చెప్పడం Indirect speech. Indirect లో సాధారణంగా కాలం ఒక అడుగు వెనక్కి వెళ్తుంది (is → was, will → would).",
+      "definition": "Direct speech repeats the exact words; indirect (reported) speech reports them without quotation marks.",
+      "formula": "He said, \"I am busy.\" → He said that he was busy. | am/is → was, will → would, can → could",
+      "examples": [["She said, \"I like mangoes.\"", "\"నాకు మామిడిపండ్లు ఇష్టం\" అని ఆమె అంది."], ["She said that she liked mangoes.", "తనకు మామిడిపండ్లు ఇష్టమని ఆమె చెప్పింది."], ["He asked me where I lived.", "నేను ఎక్కడ ఉంటానని అతను అడిగాడు."]],
+      "mistakes": [
+        {"wrong": "He said that I am tired.", "right": "He said that he was tired.", "whyTe": "Pronoun మరియు tense రెండూ మారాలి."},
+        {"wrong": "She asked where do I live.", "right": "She asked where I lived.", "whyTe": "Indirect question లో 'do' రాదు, సాధారణ వాక్య క్రమం వాడాలి."}
+      ],
+      "practice": [
+        {"q": "He said, \"I will come.\" → He said that he ___ come.", "options": ["will", "would", "shall", "can"], "answer": 1, "explainTe": "will → would."},
+        {"q": "She said, \"I am happy.\" → She said that she ___ happy.", "options": ["is", "am", "was", "were"], "answer": 2, "explainTe": "is/am → was."}
+      ]
+    },
+    {
+      "id": "questions", "name": "Question Formation", "nameTe": "ప్రశ్నలు తయారుచేయడం",
+      "explainTe": "ఇంగ్లీష్‌లో ప్రశ్న అడగాలంటే సహాయక క్రియ (is, are, do, does, did, will, can) subject ముందుకు వస్తుంది. Wh- ప్రశ్నలలో (what, where, when, why, how) Wh- పదం మొదట వస్తుంది.",
+      "definition": "Questions are formed by putting the auxiliary verb before the subject.",
+      "formula": "Yes/No: Aux + Subject + Verb ? | Wh-: Wh-word + Aux + Subject + Verb ?",
+      "examples": [["Are you ready?", "నువ్వు సిద్ధంగా ఉన్నావా?"], ["Where do you work?", "నువ్వు ఎక్కడ పనిచేస్తావు?"], ["Why did you call?", "ఎందుకు ఫోన్ చేశావు?"]],
+      "mistakes": [
+        {"wrong": "Where you are going?", "right": "Where are you going?", "whyTe": "ప్రశ్నలో 'are' subject ముందుకు రావాలి."},
+        {"wrong": "What you want?", "right": "What do you want?", "whyTe": "Simple present ప్రశ్నకు 'do/does' తప్పనిసరి."}
+      ],
+      "practice": [
+        {"q": "___ she know you?", "options": ["Do", "Does", "Is", "Are"], "answer": 1, "explainTe": "She — Does."},
+        {"q": "Which question is correct?", "options": ["What time it is?", "What time is it?", "What is time it?", "Time what is it?"], "answer": 1, "explainTe": "Wh + aux (is) + subject (it)."}
+      ]
+    },
+    {
+      "id": "modals", "name": "Modal Verbs", "nameTe": "సహాయక క్రియలు (Modals)",
+      "explainTe": "సామర్థ్యం (can), అనుమతి (may), బాధ్యత (must), సలహా (should), మర్యాదపూర్వక అభ్యర్థన (could, would) చెప్పడానికి వాడే క్రియలు. Modal తర్వాత ఎప్పుడూ V1.",
+      "definition": "Modal verbs (can, could, may, might, must, shall, should, will, would) express ability, permission, possibility, necessity or advice.",
+      "formula": "Subject + modal + V1 (She can swim. You should rest.)",
+      "examples": [["I can speak Telugu.", "నేను తెలుగు మాట్లాడగలను."], ["You should drink more water.", "నువ్వు ఎక్కువ నీళ్ళు తాగాలి."], ["Could you help me, please?", "దయచేసి నాకు సహాయం చేయగలరా?"]],
+      "mistakes": [
+        {"wrong": "You must to come.", "right": "You must come.", "whyTe": "Modal తర్వాత 'to' రాదు."},
+        {"wrong": "He cans drive.", "right": "He can drive.", "whyTe": "Modal కి s/es చేరదు."}
+      ],
+      "practice": [
+        {"q": "___ I come in, sir?", "options": ["May", "Must", "Should", "Will"], "answer": 0, "explainTe": "మర్యాదగా అనుమతి అడగడం — May."},
+        {"q": "You ___ see a doctor. (సలహా)", "options": ["can", "should", "may", "would"], "answer": 1, "explainTe": "సలహా — should."}
+      ]
+    }
+  ]
+}

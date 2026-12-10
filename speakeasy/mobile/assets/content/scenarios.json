@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "levels": [
+    {"id": "beginner", "name": "Beginner", "nameTe": "ప్రారంభ స్థాయి", "descTe": "చిన్న, సులభమైన వాక్యాలు. నెమ్మదిగా మాట్లాడుతుంది."},
+    {"id": "intermediate", "name": "Intermediate", "nameTe": "మధ్య స్థాయి", "descTe": "రోజువారీ సంభాషణ వేగం, కొత్త పదాలు."},
+    {"id": "advanced", "name": "Advanced", "nameTe": "ఉన్నత స్థాయి", "descTe": "సహజమైన, వృత్తిపరమైన ఇంగ్లీష్, idioms."}
+  ],
+  "scenarios": [
+    {"id": "friends", "title": "Talking with Friends", "titleTe": "స్నేహితులతో మాట్లాడటం", "icon": "groups", "aiRole": "a friendly college friend named Arjun", "goal": "Catch up about weekend plans and hobbies.", "opening": "Hey! Long time no see. How have you been?"},
+    {"id": "office", "title": "Office Conversations", "titleTe": "ఆఫీస్ సంభాషణ", "icon": "apartment", "aiRole": "a colleague named Priya at an IT company", "goal": "Discuss today's work, a pending task and lunch plans.", "opening": "Good morning! Did you see the email about today's release?"},
+    {"id": "colleagues", "title": "Meeting Colleagues", "titleTe": "కొత్త సహోద్యోగులను కలవడం", "icon": "handshake", "aiRole": "a new team member named David on the user's first day", "goal": "Introduce yourself and learn about the team.", "opening": "Hi, I'm David. I think you're new here. Welcome to the team!"},
+    {"id": "manager", "title": "Talking to Managers", "titleTe": "మేనేజర్‌తో మాట్లాడటం", "icon": "supervisor_account", "aiRole": "the user's polite but busy manager, Mr. Rao", "goal": "Give a status update and ask for leave politely.", "opening": "Hello, come in. You wanted to talk to me?"},
+    {"id": "interview", "title": "Attending Interviews", "titleTe": "ఇంటర్వ్యూ", "icon": "badge", "aiRole": "an HR interviewer named Ms. Anjali", "goal": "Answer common interview questions confidently.", "opening": "Good morning, please have a seat. Can you tell me about yourself?"},
+    {"id": "shopping", "title": "Shopping", "titleTe": "షాపింగ్", "icon": "shopping_cart", "aiRole": "a shopkeeper in a clothing store", "goal": "Buy a shirt, ask about size, colour, price and discount.", "opening": "Welcome! What are you looking for today?"},
+    {"id": "tickets", "title": "Booking Tickets", "titleTe": "టికెట్లు బుక్ చేయడం", "icon": "confirmation_number", "aiRole": "a railway booking counter clerk", "goal": "Book a train ticket to Chennai for next Friday.", "opening": "Next please. Where would you like to travel?"},
+    {"id": "travel", "title": "Travelling", "titleTe": "ప్రయాణం", "icon": "luggage", "aiRole": "a helpful fellow passenger at an airport", "goal": "Ask for directions, gate information and talk about your trip.", "opening": "Excuse me, are you also waiting for the flight to Bengaluru?"},
+    {"id": "restaurant", "title": "Ordering Food", "titleTe": "భోజనం ఆర్డర్ చేయడం", "icon": "restaurant_menu", "aiRole": "a waiter at a restaurant", "goal": "Order a meal, ask about spice level and ask for the bill.", "opening": "Good evening! Here is the menu. Are you ready to order?"},
+    {"id": "phone", "title": "Phone Conversations", "titleTe": "ఫోన్ సంభాషణ", "icon": "call", "aiRole": "a customer care executive at an internet provider", "goal": "Complain that the internet is not working and get it fixed.", "opening": "Thank you for calling SkyNet Broadband. How may I help you today?"}
+  ]
+}

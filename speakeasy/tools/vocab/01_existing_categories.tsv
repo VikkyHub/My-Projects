@@ -1,0 +1,333 @@
+category	en	te	pron	example
+daily	umbrella	గొడుగు	అంబ్రెల్లా	Take an umbrella, it may rain.
+daily	soap	సబ్బు	సోప్	Wash your hands with soap.
+daily	towel	తువ్వాలు	టవల్	Hang the towel outside to dry.
+daily	mirror	అద్దం	మిర్రర్	She looked in the mirror.
+daily	comb	దువ్వెన	కోమ్	I forgot my comb at home.
+daily	light	వెలుతురు / దీపం	లైట్	Please switch on the light.
+daily	fan	ఫ్యాన్ / పంకా	ఫ్యాన్	The fan is not working.
+daily	bucket	బకెట్ / బాల్చీ	బకెట్	Fill the bucket with water.
+daily	newspaper	వార్తాపత్రిక	న్యూస్‌పేపర్	My father reads the newspaper every morning.
+daily	letter	ఉత్తరం	లెటర్	I wrote a letter to my friend.
+daily	neighbour	పొరుగువారు	నెయిబర్	Our neighbour is very friendly.
+daily	work	పని	వర్క్	I have a lot of work today.
+daily	night	రాత్రి	నైట్	I study at night.
+daily	afternoon	మధ్యాహ్నం	ఆఫ్టర్‌నూన్	Let's meet in the afternoon.
+daily	week	వారం	వీక్	I go to the temple once a week.
+daily	always	ఎల్లప్పుడూ	ఆల్వేస్	She is always on time.
+daily	sometimes	అప్పుడప్పుడు	సమ్‌టైమ్స్	Sometimes I walk to the office.
+daily	never	ఎప్పుడూ ... కాదు	నెవర్	I never drink coffee at night.
+daily	early	త్వరగా / పొద్దున్నే	ఎర్లీ	I wake up early.
+daily	late	ఆలస్యంగా	లేట్	Sorry, I am late.
+daily	slowly	నెమ్మదిగా	స్లోలీ	Please speak slowly.
+daily	here	ఇక్కడ	హియర్	Come here, please.
+daily	there	అక్కడ	దేర్	Keep the bag there.
+daily	now	ఇప్పుడు	నౌ	I am busy now.
+daily	later	తర్వాత	లేటర్	I will call you later.
+daily	again	మళ్ళీ	అగెయిన్	Please say it again.
+daily	together	కలిసి	టుగెదర్	Let's eat together.
+daily	alone	ఒంటరిగా	అలోన్	He lives alone.
+daily	habit	అలవాటు	హ్యాబిట్	Reading is a good habit.
+daily	routine	దినచర్య	రొటీన్	Exercise is part of my daily routine.
+office	office	కార్యాలయం	ఆఫీస్	My office is near the station.
+office	desk	డెస్క్ / బల్ల	డెస్క్	Keep the files on my desk.
+office	printer	ప్రింటర్	ప్రింటర్	The printer is out of paper.
+office	employee	ఉద్యోగి	ఎంప్లాయీ	Every employee must wear an ID card.
+office	employer	యజమాని (ఉద్యోగం ఇచ్చేవారు)	ఎంప్లాయర్	My employer pays on the first of every month.
+office	boss	బాస్ / పై అధికారి	బాస్	My boss is in a meeting.
+office	department	విభాగం	డిపార్ట్‌మెంట్	She works in the accounts department.
+office	target	లక్ష్యం	టార్గెట్	We achieved our monthly target.
+office	overtime	అదనపు సమయం పని	ఓవర్‌టైమ్	I worked overtime yesterday.
+office	holiday	సెలవు దినం	హాలిడే	Tomorrow is a holiday.
+office	permission	అనుమతి	పర్మిషన్	I need permission to leave early.
+office	document	పత్రం	డాక్యుమెంట్	Please sign this document.
+office	signature	సంతకం	సిగ్నేచర్	Your signature is required here.
+office	conference	సదస్సు / సమావేశం	కాన్ఫరెన్స్	The conference starts at ten.
+office	training	శిక్షణ	ట్రైనింగ్	New staff will get training on Monday.
+office	transfer	బదిలీ	ట్రాన్స్‌ఫర్	He got a transfer to Hyderabad.
+office	discuss	చర్చించు	డిస్కస్	Let's discuss this after lunch.
+office	submit	సమర్పించు	సబ్మిట్	Submit the report by Friday.
+office	complete	పూర్తి చేయు	కంప్లీట్	I will complete the work today.
+office	urgent	అత్యవసరం	అర్జెంట్	This task is urgent.
+office	priority	ప్రాధాన్యత	ప్రయారిటీ	Customer safety is our top priority.
+office	reminder	గుర్తుచేయడం (రిమైండర్)	రిమైండర్	I sent him a reminder.
+office	supervisor	పర్యవేక్షకుడు	సూపర్‌వైజర్	Ask your supervisor for help.
+office	staff	సిబ్బంది	స్టాఫ్	All staff must attend the meeting.
+office	policy	విధానం / నియమావళి	పాలసీ	Read the company leave policy.
+office	mistake	తప్పు	మిస్టేక్	I made a small mistake in the report.
+office	workload	పని భారం	వర్క్‌లోడ్	My workload is heavy this week.
+office	appraisal	పనితీరు మూల్యాంకనం	అప్రైజల్	My appraisal is next month.
+office	increment	జీతం పెంపు	ఇంక్రిమెంట్	I got a good increment this year.
+office	work from home	ఇంటి నుండి పని	వర్క్ ఫ్రమ్ హోమ్	I work from home on Fridays.
+office	lunch break	భోజన విరామం	లంచ్ బ్రేక్	Let's talk during the lunch break.
+business	company	సంస్థ / కంపెనీ	కంపెనీ	He started his own company.
+business	owner	యజమాని	ఓనర్	The owner of this shop is kind.
+business	market	మార్కెట్ / సంత	మార్కెట్	Prices in the market are rising.
+business	product	ఉత్పత్తి	ప్రొడక్ట్	Our new product is selling well.
+business	service	సేవ	సర్వీస్	Their service is very good.
+business	order	ఆర్డర్	ఆర్డర్	We received a big order today.
+business	delivery	సరఫరా (డెలివరీ)	డెలివరీ	The delivery will reach you tomorrow.
+business	payment	చెల్లింపు	పేమెంట్	We received the payment.
+business	competitor	పోటీదారు	కాంపిటీటర్	Our competitor reduced their prices.
+business	brand	బ్రాండ్	బ్రాండ్	This brand is famous in India.
+business	advertisement	ప్రకటన	అడ్వర్టైజ్‌మెంట్	I saw their advertisement on TV.
+business	marketing	మార్కెటింగ్	మార్కెటింగ్	She works in marketing.
+business	sales	అమ్మకాలు	సేల్స్	Our sales increased this month.
+business	expense	ఖర్చు	ఎక్స్‌పెన్స్	Write down every expense.
+business	income	ఆదాయం	ఇన్‌కమ్	His monthly income is good.
+business	capital	మూలధనం	క్యాపిటల్	We need more capital to grow.
+business	risk	నష్టభయం (రిస్క్)	రిస్క్	Every business has some risk.
+business	agreement	ఒప్పందం	అగ్రిమెంట్	Both parties signed the agreement.
+business	proposal	ప్రతిపాదన	ప్రపోజల్	Please send us your proposal.
+business	warehouse	గోదాము	వేర్‌హౌస్	The goods are in the warehouse.
+business	goods	సరుకులు	గుడ్స్	The goods arrived late.
+business	wholesale	టోకు	హోల్‌సేల్	We buy rice at wholesale price.
+business	retail	చిల్లర అమ్మకం	రీటెయిల్	The retail price is higher.
+business	entrepreneur	వ్యాపారవేత్త	ఆంట్రప్రెన్యూర్	She is a young entrepreneur.
+business	shareholder	వాటాదారు	షేర్‌హోల్డర్	Shareholders will meet next week.
+business	demand	గిరాకీ	డిమాండ్	There is high demand for mangoes now.
+business	supply	సరఫరా	సప్లై	Supply is less than demand.
+business	estimate	అంచనా	ఎస్టిమేట్	Please give me an estimate for the work.
+business	margin	లాభ శాతం (మార్జిన్)	మార్జిన్	The profit margin is low.
+business	turnover	మొత్తం వ్యాపార విలువ (టర్నోవర్)	టర్నోవర్	The company's turnover is ten crore.
+travel	bus	బస్సు	బస్	I go to work by bus.
+travel	train	రైలు	ట్రైన్	The train is late today.
+travel	flight	విమాన ప్రయాణం	ఫ్లైట్	My flight is at six in the morning.
+travel	airport	విమానాశ్రయం	ఎయిర్‌పోర్ట్	We reached the airport early.
+travel	railway station	రైల్వే స్టేషన్	రైల్వే స్టేషన్	The railway station is very crowded.
+travel	bus stop	బస్ స్టాప్	బస్ స్టాప్	Wait for me at the bus stop.
+travel	hotel	హోటల్ / వసతి గృహం	హోటల్	We stayed in a hotel near the beach.
+travel	room	గది	రూమ్	I booked a room for two nights.
+travel	check in	చేరిక నమోదు (చెక్ ఇన్)	చెక్ ఇన్	We can check in after noon.
+travel	check out	గది ఖాళీ చేయడం (చెక్ అవుట్)	చెక్ అవుట్	Check out time is eleven o'clock.
+travel	tourist	పర్యాటకుడు	టూరిస్ట్	Many tourists visit Araku.
+travel	trip	యాత్ర / ప్రయాణం	ట్రిప్	We went on a trip to Goa.
+travel	vacation	విహార సెలవులు	వెకేషన్	We are going on vacation next week.
+travel	visa	వీసా	వీసా	He applied for a visa.
+travel	guide	మార్గదర్శి (గైడ్)	గైడ్	The guide showed us the fort.
+travel	distance	దూరం	డిస్టెన్స్	What is the distance to Vijayawada?
+travel	traffic	వాహనాల రద్దీ (ట్రాఫిక్)	ట్రాఫిక్	There is heavy traffic today.
+travel	auto	ఆటో	ఆటో	Let's take an auto to the station.
+travel	taxi	టాక్సీ	టాక్సీ	I booked a taxi to the airport.
+travel	window seat	కిటికీ పక్క సీటు	విండో సీట్	Can I get a window seat?
+travel	waiting list	నిరీక్షణ జాబితా	వెయిటింగ్ లిస్ట్	My ticket is on the waiting list.
+travel	confirmed	ఖరారైన / నిర్ధారించబడిన	కన్ఫర్మ్డ్	Is your ticket confirmed?
+travel	crowded	రద్దీగా	క్రౌడెడ్	The bus is very crowded.
+travel	announcement	ప్రకటన (అనౌన్స్‌మెంట్)	అనౌన్స్‌మెంట్	Listen to the announcement.
+travel	safe journey	సురక్షిత ప్రయాణం	సేఫ్ జర్నీ	Have a safe journey!
+travel	abroad	విదేశాల్లో	అబ్రాడ్	My brother works abroad.
+travel	lost	దారి తప్పిన	లాస్ట్	I think we are lost.
+travel	highway	జాతీయ రహదారి	హైవే	The highway is very smooth.
+travel	toll gate	టోల్ గేట్	టోల్ గేట్	We paid at the toll gate.
+travel	petrol	పెట్రోలు	పెట్రోల్	We need to fill petrol.
+travel	sightseeing	చూడదగిన ప్రదేశాలు తిరగడం	సైట్‌సీయింగ్	We went sightseeing in Mysore.
+shopping	mall	మాల్	మాల్	Let's go to the mall on Sunday.
+shopping	supermarket	సూపర్ మార్కెట్	సూపర్ మార్కెట్	I buy groceries at the supermarket.
+shopping	groceries	కిరాణా సరుకులు	గ్రాసరీస్	I need to buy groceries.
+shopping	trolley	ట్రాలీ	ట్రాలీ	Put the items in the trolley.
+shopping	packet	పొట్లం / ప్యాకెట్	ప్యాకెట్	Give me one packet of milk.
+shopping	kilo	కిలో	కిలో	Give me one kilo of onions.
+shopping	bargain	బేరం ఆడు	బార్గెయిన్	My mother always bargains at the market.
+shopping	fixed price	స్థిర ధర	ఫిక్స్‌డ్ ప్రైస్	This shop has fixed prices.
+shopping	sale	తగ్గింపు అమ్మకం (సేల్)	సేల్	There is a big sale this weekend.
+shopping	free	ఉచితం	ఫ్రీ	Buy one, get one free.
+shopping	half	సగం	హాఫ్	Give me half a kilo of tomatoes.
+shopping	out of stock	నిల్వ లేదు	అవుట్ ఆఫ్ స్టాక్	This item is out of stock.
+shopping	warranty	వారంటీ	వారంటీ	This phone has one year warranty.
+shopping	guarantee	హామీ (గ్యారంటీ)	గ్యారంటీ	Is there a guarantee on this watch?
+shopping	customer care	వినియోగదారుల సేవా కేంద్రం	కస్టమర్ కేర్	Call customer care for help.
+shopping	online shopping	ఆన్‌లైన్ కొనుగోలు	ఆన్‌లైన్ షాపింగ్	I like online shopping.
+shopping	cash on delivery	సరుకు అందినప్పుడు చెల్లింపు	క్యాష్ ఆన్ డెలివరీ	I chose cash on delivery.
+shopping	card	కార్డు	కార్డ్	Can I pay by card?
+shopping	counter	కౌంటర్	కౌంటర్	Please pay at the counter.
+shopping	trial room	దుస్తులు వేసి చూసే గది	ట్రయల్ రూమ్	Where is the trial room?
+shopping	loose	వదులుగా	లూజ్	This shirt is a little loose.
+shopping	tight	బిగుతుగా	టైట్	These shoes are too tight.
+shopping	total	మొత్తం	టోటల్	What is the total amount?
+shopping	cost	ఖరీదు	కాస్ట్	How much does this cost?
+shopping	worth	విలువైన / తగిన	వర్త్	This phone is worth the money.
+shopping	shopkeeper	దుకాణదారు	షాప్‌కీపర్	The shopkeeper gave me a discount.
+shopping	carry bag	సంచి (క్యారీ బ్యాగ్)	క్యారీ బ్యాగ్	Do you need a carry bag?
+shopping	return policy	వాపసు నియమం	రిటర్న్ పాలసీ	What is your return policy?
+shopping	window shopping	కొనకుండా చూస్తూ తిరగడం	విండో షాపింగ్	We just did window shopping.
+shopping	price tag	ధర చీటీ	ప్రైస్ ట్యాగ్	Check the price tag before buying.
+food	tea	టీ / తేనీరు	టీ	Would you like some tea?
+food	coffee	కాఫీ	కాఫీ	I drink coffee in the morning.
+food	juice	రసం (జ్యూస్)	జ్యూస్	I ordered a mango juice.
+food	oil	నూనె	ఆయిల్	Use less oil in cooking.
+food	lentils	పప్పు	లెంటిల్స్	Lentils are rich in protein.
+food	chicken	కోడి మాంసం	చికెన్	We had chicken biryani for lunch.
+food	fish	చేప	ఫిష్	Fish curry is famous in coastal Andhra.
+food	meat	మాంసం	మీట్	He does not eat meat.
+food	onion	ఉల్లిపాయ	ఆనియన్	Cut the onions finely.
+food	tomato	టమాటా	టొమాటో	Tomato prices have gone up.
+food	potato	బంగాళాదుంప	పొటాటో	I like potato curry.
+food	chilli	మిరపకాయ	చిల్లీ	This chilli is very hot.
+food	mango	మామిడి పండు	మ్యాంగో	Mango is the king of fruits.
+food	banana	అరటి పండు	బనానా	Eat a banana every day.
+food	coconut	కొబ్బరికాయ	కోకోనట్	Coconut water is good in summer.
+food	pickle	ఊరగాయ	పికిల్	Mango pickle tastes great with rice.
+food	snacks	చిరుతిళ్ళు	స్నాక్స్	Let's have some snacks.
+food	butter	వెన్న	బటర్	Spread butter on the bread.
+food	ghee	నెయ్యి	ఘీ	Add a spoon of ghee to the rice.
+food	flour	పిండి	ఫ్లోర్	We need wheat flour for chapatis.
+food	cook	వండు	కుక్	My father cooks very well.
+food	boil	ఉడకబెట్టు	బాయిల్	Boil the eggs for ten minutes.
+food	fry	వేయించు	ఫ్రై	Fry the onions until brown.
+food	taste	రుచి	టేస్ట్	The taste of this curry is amazing.
+food	fresh	తాజా	ఫ్రెష్	These vegetables are fresh.
+food	raw	పచ్చి	రా	Don't eat raw chicken.
+food	full	కడుపు నిండిన	ఫుల్	No more, thank you, I am full.
+food	plate	పళ్ళెం	ప్లేట్	Please bring a clean plate.
+food	glass	గ్లాసు	గ్లాస్	Give me a glass of water.
+food	spoon	చెంచా	స్పూన్	I eat rice with a spoon.
+family	brother-in-law	బావ / బావమరిది	బ్రదర్-ఇన్-లా	My brother-in-law lives in Chennai.
+family	sister-in-law	వదిన / మరదలు	సిస్టర్-ఇన్-లా	My sister-in-law is a teacher.
+family	father-in-law	మామగారు	ఫాదర్-ఇన్-లా	My father-in-law is retired.
+family	mother-in-law	అత్తగారు	మదర్-ఇన్-లా	My mother-in-law cooks very well.
+family	son-in-law	అల్లుడు	సన్-ఇన్-లా	Their son-in-law is a doctor.
+family	daughter-in-law	కోడలు	డాటర్-ఇన్-లా	Their daughter-in-law is very kind.
+family	grandson	మనవడు	గ్రాండ్‌సన్	My grandson is five years old.
+family	granddaughter	మనవరాలు	గ్రాండ్‌డాటర్	Her granddaughter sings well.
+family	children	పిల్లలు	చిల్డ్రన్	How many children do you have?
+family	baby	పసిపాప	బేబీ	The baby is sleeping.
+family	twins	కవలలు	ట్విన్స్	They are twins.
+family	family	కుటుంబం	ఫ్యామిలీ	I live with my family.
+family	joint family	ఉమ్మడి కుటుంబం	జాయింట్ ఫ్యామిలీ	We live in a joint family.
+family	nuclear family	చిన్న కుటుంబం	న్యూక్లియర్ ఫ్యామిలీ	Many people in cities live in nuclear families.
+family	married	పెళ్ళైన	మ్యారీడ్	Are you married?
+family	single	పెళ్ళి కాని	సింగిల్	He is still single.
+family	engagement	నిశ్చితార్థం	ఎంగేజ్‌మెంట్	Their engagement is next month.
+family	birthday	పుట్టినరోజు	బర్త్‌డే	Today is my mother's birthday.
+family	anniversary	వార్షికోత్సవం	యానివర్సరీ	It is my parents' wedding anniversary.
+family	festival	పండుగ	ఫెస్టివల్	Sankranti is our biggest festival.
+family	guest	అతిథి	గెస్ట్	We have guests at home today.
+family	elders	పెద్దలు	ఎల్డర్స్	Always respect your elders.
+family	younger	చిన్నవారు	యంగర్	She is younger than me.
+family	only child	ఒక్కగానొక్క సంతానం	ఓన్లీ చైల్డ్	I am an only child.
+family	ancestors	పూర్వీకులు	యాన్సెస్టర్స్	Our ancestors came from a small village.
+family	generation	తరం	జనరేషన్	Three generations live in this house.
+family	take care of	జాగ్రత్తగా చూసుకోవడం	టేక్ కేర్ ఆఫ్	She takes care of her grandmother.
+family	look after	బాగోగులు చూసుకోవడం	లుక్ ఆఫ్టర్	Who looks after your children?
+family	bring up	పెంచి పెద్ద చేయడం	బ్రింగ్ అప్	My grandparents brought me up.
+family	get along	కలిసిమెలిసి ఉండడం	గెట్ అలాంగ్	I get along well with my cousins.
+emotions	love	ప్రేమ	లవ్	A mother's love is special.
+emotions	hate	ద్వేషించు	హేట్	I hate waiting in long queues.
+emotions	fear	భయం	ఫియర్	He has a fear of dogs.
+emotions	joy	ఆనందం	జాయ్	Her face was full of joy.
+emotions	anger	కోపం	యాంగర్	Control your anger.
+emotions	sorrow	దుఃఖం	సారో	We share your sorrow.
+emotions	upset	కలత చెందిన	అప్‌సెట్	She is upset with me.
+emotions	hurt	మనసు నొచ్చుకున్న	హర్ట్	I was hurt by his words.
+emotions	satisfied	సంతృప్తి చెందిన	శాటిస్‌ఫైడ్	I am satisfied with the result.
+emotions	confused	అయోమయంలో ఉన్న	కన్ఫ్యూజ్డ్	I am confused about the address.
+emotions	hopeful	ఆశాభావంతో	హోప్‌ఫుల్	I am hopeful about the interview.
+emotions	patient	ఓపికగల	పేషెంట్	Please be patient.
+emotions	impatient	ఓపికలేని	ఇంపేషెంట్	Don't be impatient.
+emotions	curious	కుతూహలం గల	క్యూరియస్	Children are curious about everything.
+emotions	stressed	ఒత్తిడిలో ఉన్న	స్ట్రెస్డ్	I feel stressed before exams.
+emotions	peaceful	ప్రశాంతమైన	పీస్‌ఫుల్	The village is very peaceful.
+emotions	cheerful	ఉల్లాసంగా ఉండే	చీర్‌ఫుల్	She is always cheerful.
+emotions	sorry	క్షమించండి / బాధగా ఉంది	సారీ	I am sorry for being late.
+emotions	guilty	అపరాధ భావంతో	గిల్టీ	I feel guilty for shouting.
+emotions	ashamed	సిగ్గుపడిన	అషేమ్డ్	He was ashamed of his behaviour.
+emotions	thankful	కృతజ్ఞతతో	థ్యాంక్‌ఫుల్	I am thankful for your help.
+emotions	emotional	భావోద్వేగానికి లోనైన	ఎమోషనల్	She became emotional at the farewell.
+emotions	annoyed	చిరాకుపడిన	అనాయ్డ్	I am annoyed by the noise.
+emotions	scared	భయపడిన	స్కేర్డ్	The child is scared of the dark.
+emotions	shocked	దిగ్భ్రాంతి చెందిన	షాక్డ్	We were shocked by the news.
+emotions	mood	మానసిక స్థితి (మూడ్)	మూడ్	I am in a good mood today.
+emotions	feeling	భావన	ఫీలింగ్	I have a good feeling about this.
+emotions	miss	లేని లోటు అనిపించు (మిస్ అవ్వు)	మిస్	I miss my village.
+emotions	homesick	ఇంటిపై బెంగ	హోమ్‌సిక్	I feel homesick in the hostel.
+emotions	motivated	ప్రేరణ పొందిన	మోటివేటెడ్	I feel motivated after the class.
+health	nurse	నర్సు	నర్స్	The nurse checked my temperature.
+health	injection	సూది మందు (ఇంజెక్షన్)	ఇంజెక్షన్	The doctor gave him an injection.
+health	clinic	వైద్యశాల (క్లినిక్)	క్లినిక్	The clinic opens at nine.
+health	pharmacy	మందుల దుకాణం	ఫార్మసీ	Buy this medicine from the pharmacy.
+health	dentist	దంత వైద్యుడు	డెంటిస్ట్	I have an appointment with the dentist.
+health	toothache	పంటి నొప్పి	టూత్‌ఏక్	I have a bad toothache.
+health	vomiting	వాంతులు	వామిటింగ్	The child has been vomiting since morning.
+health	dizzy	తల తిరగడం	డిజ్జీ	I feel dizzy.
+health	sick	అనారోగ్యంగా	సిక్	I am sick today.
+health	illness	అనారోగ్యం	ఇల్‌నెస్	He recovered from a long illness.
+health	disease	వ్యాధి	డిసీజ్	Diabetes is a common disease.
+health	diabetes	మధుమేహం (షుగర్)	డయాబెటిస్	My grandfather has diabetes.
+health	blood pressure	రక్తపోటు (బీపీ)	బ్లడ్ ప్రెషర్	Check your blood pressure regularly.
+health	heart attack	గుండెపోటు	హార్ట్ అటాక్	He survived a heart attack.
+health	infection	సంక్రమణ (ఇన్‌ఫెక్షన్)	ఇన్‌ఫెక్షన్	Clean the wound to avoid infection.
+health	wound	గాయం / పుండు	వూండ్	The wound is healing slowly.
+health	bandage	కట్టు	బ్యాండేజ్	The nurse put a bandage on my hand.
+health	swelling	వాపు	స్వెల్లింగ్	There is swelling on my leg.
+health	temperature	ఉష్ణోగ్రత / జ్వరం	టెంపరేచర్	Let me check your temperature.
+health	test	పరీక్ష	టెస్ట్	The doctor asked for a blood test.
+health	x-ray	ఎక్స్-రే	ఎక్స్-రే	They took an x-ray of my hand.
+health	operation	శస్త్రచికిత్స	ఆపరేషన్	Her operation was successful.
+health	emergency	అత్యవసర పరిస్థితి	ఎమర్జెన్సీ	Call an ambulance, it's an emergency.
+health	ambulance	అంబులెన్స్	అంబులెన్స్	The ambulance arrived quickly.
+health	rest	విశ్రాంతి	రెస్ట్	You need complete rest for two days.
+health	healthy	ఆరోగ్యంగా	హెల్దీ	Eat fruits to stay healthy.
+health	fit	దృఢంగా (ఫిట్‌గా)	ఫిట్	He walks daily to stay fit.
+health	side effect	దుష్ప్రభావం	సైడ్ ఎఫెక్ట్	This medicine has no side effects.
+health	dose	మోతాదు	డోస్	Take one dose after dinner.
+health	checkup	వైద్య పరీక్ష (చెకప్)	చెకప్	I go for a health checkup every year.
+technology	email	ఈమెయిల్	ఈమెయిల్	Please send me an email.
+technology	mobile phone	మొబైల్ ఫోన్ / చరవాణి	మొబైల్ ఫోన్	My mobile phone is switched off.
+technology	laptop	ల్యాప్‌టాప్	ల్యాప్‌టాప్	I carry my laptop to the office.
+technology	mouse	మౌస్	మౌస్	The mouse is not working.
+technology	app	యాప్ (అనువర్తనం)	యాప్	Download this app to learn English.
+technology	website	వెబ్‌సైట్	వెబ్‌సైట్	Check the details on the website.
+technology	browser	బ్రౌజర్	బ్రౌజర్	Open the link in the browser.
+technology	login	లాగిన్ (ప్రవేశించు)	లాగిన్	Login with your phone number.
+technology	logout	లాగౌట్ (నిష్క్రమించు)	లాగౌట్	Always logout from public computers.
+technology	username	వాడుకరి పేరు	యూజర్‌నేమ్	Enter your username and password.
+technology	OTP	ఒక్కసారి వాడే పాస్‌వర్డ్ (ఓటీపీ)	ఓటీపీ	Never share your OTP with anyone.
+technology	virus	వైరస్	వైరస్	The computer has a virus.
+technology	hacker	హ్యాకర్	హ్యాకర్	A hacker stole his data.
+technology	online	ఆన్‌లైన్	ఆన్‌లైన్	I paid the bill online.
+technology	offline	ఆఫ్‌లైన్	ఆఫ్‌లైన్	This app works offline too.
+technology	Wi-Fi	వైఫై	వైఫై	What is the Wi-Fi password?
+technology	signal	సిగ్నల్	సిగ్నల్	There is no signal here.
+technology	camera	కెమెరా	కెమెరా	The phone has a good camera.
+technology	photo	ఫోటో / ఛాయాచిత్రం	ఫోటో	Send me the photo.
+technology	video	వీడియో	వీడియో	Watch this video.
+technology	video call	వీడియో కాల్	వీడియో కాల్	I made a video call to my mother.
+technology	storage	నిల్వ స్థలం	స్టోరేజ్	My phone storage is full.
+technology	delete	తొలగించు	డిలీట్	Delete the old messages.
+technology	save	భద్రపరచు (సేవ్)	సేవ్	Save the file before closing.
+technology	share	పంచుకో (షేర్)	షేర్	Share your location with me.
+technology	restart	మళ్ళీ ప్రారంభించు	రీస్టార్ట్	Restart your phone.
+technology	notification	నోటిఫికేషన్ (సమాచార సూచన)	నోటిఫికేషన్	I got a notification from the bank.
+technology	social media	సోషల్ మీడియా	సోషల్ మీడియా	She spends hours on social media.
+technology	artificial intelligence	కృత్రిమ మేధ	ఆర్టిఫిషియల్ ఇంటెలిజెన్స్	Artificial intelligence is changing the world.
+technology	scan	స్కాన్ చేయు	స్కాన్	Scan the document and send it.
+interview	introduce yourself	మీ గురించి పరిచయం చేసుకోండి	ఇంట్రడ్యూస్ యువర్‌సెల్ఫ్	Please introduce yourself.
+interview	job	ఉద్యోగం	జాబ్	I am looking for a job.
+interview	vacancy	ఖాళీ పోస్టు	వేకెన్సీ	There is a vacancy for an accountant.
+interview	apply	దరఖాస్తు చేయు	అప్లై	I applied for this job online.
+interview	application	దరఖాస్తు	అప్లికేషన్	Submit your application before Friday.
+interview	interviewer	ఇంటర్వ్యూ చేసేవారు	ఇంటర్వ్యూయర్	The interviewer asked about my projects.
+interview	degree	పట్టా (డిగ్రీ)	డిగ్రీ	I have a degree in commerce.
+interview	certificate	ధృవపత్రం	సర్టిఫికెట్	Bring your original certificates.
+interview	project	ప్రాజెక్ట్	ప్రాజెక్ట్	Tell me about your last project.
+interview	internship	శిక్షణా ఉద్యోగం (ఇంటర్న్‌షిప్)	ఇంటర్న్‌షిప్	I did a six-month internship.
+interview	expected salary	ఆశిస్తున్న జీతం	ఎక్స్‌పెక్టెడ్ శాలరీ	What is your expected salary?
+interview	join	చేరు	జాయిన్	When can you join?
+interview	joining date	చేరే తేదీ	జాయినింగ్ డేట్	My joining date is the first of June.
+interview	offer letter	నియామక పత్రం	ఆఫర్ లెటర్	I received the offer letter today.
+interview	selected	ఎంపికైన	సెలెక్టెడ్	Congratulations, you are selected.
+interview	rejected	తిరస్కరించబడిన	రిజెక్టెడ్	My application was rejected.
+interview	shortlisted	తుది జాబితాలో ఎంపికైన	షార్ట్‌లిస్టెడ్	You have been shortlisted for the next round.
+interview	round	దశ (రౌండ్)	రౌండ్	The second round is a technical interview.
+interview	HR	మానవ వనరుల విభాగం (హెచ్‌ఆర్)	హెచ్‌ఆర్	The HR team will call you tomorrow.
+interview	dress code	వస్త్రధారణ నియమం	డ్రెస్ కోడ్	Follow a formal dress code for interviews.
+interview	punctual	సమయపాలన గల	పంక్చువల్	I am always punctual.
+interview	quick learner	త్వరగా నేర్చుకునేవారు	క్విక్ లెర్నర్	I am a quick learner.
+interview	leadership	నాయకత్వం	లీడర్‌షిప్	I showed leadership in my college project.
+interview	problem solving	సమస్య పరిష్కారం	ప్రాబ్లమ్ సాల్వింగ్	Problem solving is one of my strengths.
+interview	career	వృత్తి జీవితం (కెరీర్)	కెరీర్	I want to build my career in banking.
+interview	future plans	భవిష్యత్ ప్రణాళికలు	ఫ్యూచర్ ప్లాన్స్	What are your future plans?
+interview	reference	సిఫారసు చేసేవారు (రిఫరెన్స్)	రిఫరెన్స్	Can you give us two references?
+interview	gap	విరామం (గ్యాప్)	గ్యాప్	Why is there a gap in your resume?
+interview	eligible	అర్హత గల	ఎలిజిబుల్	You are eligible for this post.
+interview	part-time	పార్ట్ టైమ్ (కొన్ని గంటల పని)	పార్ట్-టైమ్	I worked part-time during college.

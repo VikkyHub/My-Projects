@@ -1,0 +1,38 @@
+# Local stack: PostgreSQL + Redis + API.
+#   cp .env.example .env   # then fill in JWT_KEY and ANTHROPIC_API_KEY
+#   docker compose up --build
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: speakeasy
+      POSTGRES_USER: speakeasy
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-speakeasy}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U speakeasy"]
+      interval: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_started }
+    ports: ["5080:8080"]
+    environment:
+      ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT:-Production}
+      ConnectionStrings__Postgres: Host=db;Database=speakeasy;Username=speakeasy;Password=${POSTGRES_PASSWORD:-speakeasy}
+      ConnectionStrings__Redis: redis:6379
+      Jwt__Key: ${JWT_KEY:?set JWT_KEY in .env (32+ chars)}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      Ai__Model: ${AI_MODEL:-claude-opus-5-5}
+      Notifications__FirebaseCredentialsPath: ${FIREBASE_CREDENTIALS_PATH:-}
+
+volumes:
+  pgdata:

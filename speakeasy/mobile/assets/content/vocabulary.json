@@ -1,0 +1,6549 @@
+{
+  "version": 1,
+  "format": [
+    "en",
+    "te",
+    "pron",
+    "example"
+  ],
+  "categories": [
+    {
+      "id": "daily",
+      "name": "Daily Use Words",
+      "nameTe": "రోజువారీ పదాలు",
+      "icon": "wb_sunny",
+      "words": [
+        [
+          "water",
+          "నీళ్ళు",
+          "వాటర్",
+          "Please give me some water."
+        ],
+        [
+          "food",
+          "ఆహారం",
+          "ఫుడ్",
+          "The food is ready."
+        ],
+        [
+          "house",
+          "ఇల్లు",
+          "హౌస్",
+          "My house is near the temple."
+        ],
+        [
+          "door",
+          "తలుపు",
+          "డోర్",
+          "Please close the door."
+        ],
+        [
+          "window",
+          "కిటికీ",
+          "విండో",
+          "Open the window, it is hot."
+        ],
+        [
+          "book",
+          "పుస్తకం",
+          "బుక్",
+          "I am reading a book."
+        ],
+        [
+          "chair",
+          "కుర్చీ",
+          "చెయిర్",
+          "Sit on this chair."
+        ],
+        [
+          "table",
+          "బల్ల",
+          "టేబుల్",
+          "The keys are on the table."
+        ],
+        [
+          "bed",
+          "మంచం",
+          "బెడ్",
+          "I go to bed at ten."
+        ],
+        [
+          "clock",
+          "గడియారం",
+          "క్లాక్",
+          "The clock is slow."
+        ],
+        [
+          "money",
+          "డబ్బు",
+          "మనీ",
+          "I don't have money now."
+        ],
+        [
+          "key",
+          "తాళం చెవి",
+          "కీ",
+          "Where is the key?"
+        ],
+        [
+          "bag",
+          "సంచి",
+          "బ్యాగ్",
+          "My bag is heavy."
+        ],
+        [
+          "road",
+          "రోడ్డు",
+          "రోడ్",
+          "Cross the road carefully."
+        ],
+        [
+          "morning",
+          "ఉదయం",
+          "మార్నింగ్",
+          "I walk every morning."
+        ],
+        [
+          "evening",
+          "సాయంత్రం",
+          "ఈవ్నింగ్",
+          "Let's meet in the evening."
+        ],
+        [
+          "today",
+          "ఈ రోజు",
+          "టుడే",
+          "Today is Monday."
+        ],
+        [
+          "tomorrow",
+          "రేపు",
+          "టుమారో",
+          "I will call you tomorrow."
+        ],
+        [
+          "yesterday",
+          "నిన్న",
+          "యెస్టర్‌డే",
+          "I was busy yesterday."
+        ],
+        [
+          "quickly",
+          "త్వరగా",
+          "క్విక్లీ",
+          "Come quickly!"
+        ],
+        [
+          "umbrella",
+          "గొడుగు",
+          "అంబ్రెల్లా",
+          "Take an umbrella, it may rain."
+        ],
+        [
+          "soap",
+          "సబ్బు",
+          "సోప్",
+          "Wash your hands with soap."
+        ],
+        [
+          "towel",
+          "తువ్వాలు",
+          "టవల్",
+          "Hang the towel outside to dry."
+        ],
+        [
+          "mirror",
+          "అద్దం",
+          "మిర్రర్",
+          "She looked in the mirror."
+        ],
+        [
+          "comb",
+          "దువ్వెన",
+          "కోమ్",
+          "I forgot my comb at home."
+        ],
+        [
+          "light",
+          "వెలుతురు / దీపం",
+          "లైట్",
+          "Please switch on the light."
+        ],
+        [
+          "fan",
+          "ఫ్యాన్ / పంకా",
+          "ఫ్యాన్",
+          "The fan is not working."
+        ],
+        [
+          "bucket",
+          "బకెట్ / బాల్చీ",
+          "బకెట్",
+          "Fill the bucket with water."
+        ],
+        [
+          "newspaper",
+          "వార్తాపత్రిక",
+          "న్యూస్‌పేపర్",
+          "My father reads the newspaper every morning."
+        ],
+        [
+          "letter",
+          "ఉత్తరం",
+          "లెటర్",
+          "I wrote a letter to my friend."
+        ],
+        [
+          "neighbour",
+          "పొరుగువారు",
+          "నెయిబర్",
+          "Our neighbour is very friendly."
+        ],
+        [
+          "work",
+          "పని",
+          "వర్క్",
+          "I have a lot of work today."
+        ],
+        [
+          "night",
+          "రాత్రి",
+          "నైట్",
+          "I study at night."
+        ],
+        [
+          "afternoon",
+          "మధ్యాహ్నం",
+          "ఆఫ్టర్‌నూన్",
+          "Let's meet in the afternoon."
+        ],
+        [
+          "week",
+          "వారం",
+          "వీక్",
+          "I go to the temple once a week."
+        ],
+        [
+          "always",
+          "ఎల్లప్పుడూ",
+          "ఆల్వేస్",
+          "She is always on time."
+        ],
+        [
+          "sometimes",
+          "అప్పుడప్పుడు",
+          "సమ్‌టైమ్స్",
+          "Sometimes I walk to the office."
+        ],
+        [
+          "never",
+          "ఎప్పుడూ ... కాదు",
+          "నెవర్",
+          "I never drink coffee at night."
+        ],
+        [
+          "early",
+          "త్వరగా / పొద్దున్నే",
+          "ఎర్లీ",
+          "I wake up early."
+        ],
+        [
+          "late",
+          "ఆలస్యంగా",
+          "లేట్",
+          "Sorry, I am late."
+        ],
+        [
+          "slowly",
+          "నెమ్మదిగా",
+          "స్లోలీ",
+          "Please speak slowly."
+        ],
+        [
+          "here",
+          "ఇక్కడ",
+          "హియర్",
+          "Come here, please."
+        ],
+        [
+          "there",
+          "అక్కడ",
+          "దేర్",
+          "Keep the bag there."
+        ],
+        [
+          "now",
+          "ఇప్పుడు",
+          "నౌ",
+          "I am busy now."
+        ],
+        [
+          "later",
+          "తర్వాత",
+          "లేటర్",
+          "I will call you later."
+        ],
+        [
+          "again",
+          "మళ్ళీ",
+          "అగెయిన్",
+          "Please say it again."
+        ],
+        [
+          "together",
+          "కలిసి",
+          "టుగెదర్",
+          "Let's eat together."
+        ],
+        [
+          "alone",
+          "ఒంటరిగా",
+          "అలోన్",
+          "He lives alone."
+        ],
+        [
+          "habit",
+          "అలవాటు",
+          "హ్యాబిట్",
+          "Reading is a good habit."
+        ],
+        [
+          "routine",
+          "దినచర్య",
+          "రొటీన్",
+          "Exercise is part of my daily routine."
+        ]
+      ]
+    },
+    {
+      "id": "office",
+      "name": "Office Vocabulary",
+      "nameTe": "ఆఫీస్ పదాలు",
+      "icon": "work",
+      "words": [
+        [
+          "meeting",
+          "సమావేశం",
+          "మీటింగ్",
+          "The meeting starts at 10 a.m."
+        ],
+        [
+          "deadline",
+          "గడువు",
+          "డెడ్‌లైన్",
+          "The deadline is Friday."
+        ],
+        [
+          "colleague",
+          "సహోద్యోగి",
+          "కొలీగ్",
+          "She is my colleague."
+        ],
+        [
+          "manager",
+          "నిర్వాహకుడు",
+          "మేనేజర్",
+          "My manager is very helpful."
+        ],
+        [
+          "report",
+          "నివేదిక",
+          "రిపోర్ట్",
+          "Please send the report today."
+        ],
+        [
+          "salary",
+          "జీతం",
+          "శాలరీ",
+          "Salary is credited on the first."
+        ],
+        [
+          "leave",
+          "సెలవు",
+          "లీవ్",
+          "I need leave tomorrow."
+        ],
+        [
+          "task",
+          "పని",
+          "టాస్క్",
+          "I finished the task."
+        ],
+        [
+          "schedule",
+          "కార్యక్రమ పట్టిక",
+          "షెడ్యూల్",
+          "Check your schedule."
+        ],
+        [
+          "promotion",
+          "పదోన్నతి",
+          "ప్రమోషన్",
+          "He got a promotion."
+        ],
+        [
+          "resign",
+          "రాజీనామా చేయు",
+          "రిజైన్",
+          "She decided to resign."
+        ],
+        [
+          "attendance",
+          "హాజరు",
+          "అటెండెన్స్",
+          "Mark your attendance."
+        ],
+        [
+          "team",
+          "బృందం",
+          "టీమ్",
+          "Our team is small."
+        ],
+        [
+          "presentation",
+          "ప్రదర్శన",
+          "ప్రెజెంటేషన్",
+          "I have a presentation today."
+        ],
+        [
+          "approve",
+          "ఆమోదించు",
+          "అప్రూవ్",
+          "Please approve my leave."
+        ],
+        [
+          "feedback",
+          "అభిప్రాయం",
+          "ఫీడ్‌బ్యాక్",
+          "Thank you for your feedback."
+        ],
+        [
+          "shift",
+          "పని వేళలు",
+          "షిఫ్ట్",
+          "I work the night shift."
+        ],
+        [
+          "client",
+          "ఖాతాదారు",
+          "క్లయింట్",
+          "The client is happy."
+        ],
+        [
+          "agenda",
+          "చర్చాంశాలు",
+          "అజెండా",
+          "What is the agenda?"
+        ],
+        [
+          "update",
+          "తాజా సమాచారం",
+          "అప్‌డేట్",
+          "Give me an update by evening."
+        ],
+        [
+          "office",
+          "కార్యాలయం",
+          "ఆఫీస్",
+          "My office is near the station."
+        ],
+        [
+          "desk",
+          "డెస్క్ / బల్ల",
+          "డెస్క్",
+          "Keep the files on my desk."
+        ],
+        [
+          "printer",
+          "ప్రింటర్",
+          "ప్రింటర్",
+          "The printer is out of paper."
+        ],
+        [
+          "employee",
+          "ఉద్యోగి",
+          "ఎంప్లాయీ",
+          "Every employee must wear an ID card."
+        ],
+        [
+          "employer",
+          "యజమాని (ఉద్యోగం ఇచ్చేవారు)",
+          "ఎంప్లాయర్",
+          "My employer pays on the first of every month."
+        ],
+        [
+          "boss",
+          "బాస్ / పై అధికారి",
+          "బాస్",
+          "My boss is in a meeting."
+        ],
+        [
+          "department",
+          "విభాగం",
+          "డిపార్ట్‌మెంట్",
+          "She works in the accounts department."
+        ],
+        [
+          "target",
+          "లక్ష్యం",
+          "టార్గెట్",
+          "We achieved our monthly target."
+        ],
+        [
+          "overtime",
+          "అదనపు సమయం పని",
+          "ఓవర్‌టైమ్",
+          "I worked overtime yesterday."
+        ],
+        [
+          "holiday",
+          "సెలవు దినం",
+          "హాలిడే",
+          "Tomorrow is a holiday."
+        ],
+        [
+          "permission",
+          "అనుమతి",
+          "పర్మిషన్",
+          "I need permission to leave early."
+        ],
+        [
+          "document",
+          "పత్రం",
+          "డాక్యుమెంట్",
+          "Please sign this document."
+        ],
+        [
+          "signature",
+          "సంతకం",
+          "సిగ్నేచర్",
+          "Your signature is required here."
+        ],
+        [
+          "conference",
+          "సదస్సు / సమావేశం",
+          "కాన్ఫరెన్స్",
+          "The conference starts at ten."
+        ],
+        [
+          "training",
+          "శిక్షణ",
+          "ట్రైనింగ్",
+          "New staff will get training on Monday."
+        ],
+        [
+          "transfer",
+          "బదిలీ",
+          "ట్రాన్స్‌ఫర్",
+          "He got a transfer to Hyderabad."
+        ],
+        [
+          "discuss",
+          "చర్చించు",
+          "డిస్కస్",
+          "Let's discuss this after lunch."
+        ],
+        [
+          "submit",
+          "సమర్పించు",
+          "సబ్మిట్",
+          "Submit the report by Friday."
+        ],
+        [
+          "complete",
+          "పూర్తి చేయు",
+          "కంప్లీట్",
+          "I will complete the work today."
+        ],
+        [
+          "urgent",
+          "అత్యవసరం",
+          "అర్జెంట్",
+          "This task is urgent."
+        ],
+        [
+          "priority",
+          "ప్రాధాన్యత",
+          "ప్రయారిటీ",
+          "Customer safety is our top priority."
+        ],
+        [
+          "reminder",
+          "గుర్తుచేయడం (రిమైండర్)",
+          "రిమైండర్",
+          "I sent him a reminder."
+        ],
+        [
+          "supervisor",
+          "పర్యవేక్షకుడు",
+          "సూపర్‌వైజర్",
+          "Ask your supervisor for help."
+        ],
+        [
+          "staff",
+          "సిబ్బంది",
+          "స్టాఫ్",
+          "All staff must attend the meeting."
+        ],
+        [
+          "policy",
+          "విధానం / నియమావళి",
+          "పాలసీ",
+          "Read the company leave policy."
+        ],
+        [
+          "mistake",
+          "తప్పు",
+          "మిస్టేక్",
+          "I made a small mistake in the report."
+        ],
+        [
+          "workload",
+          "పని భారం",
+          "వర్క్‌లోడ్",
+          "My workload is heavy this week."
+        ],
+        [
+          "appraisal",
+          "పనితీరు మూల్యాంకనం",
+          "అప్రైజల్",
+          "My appraisal is next month."
+        ],
+        [
+          "increment",
+          "జీతం పెంపు",
+          "ఇంక్రిమెంట్",
+          "I got a good increment this year."
+        ],
+        [
+          "work from home",
+          "ఇంటి నుండి పని",
+          "వర్క్ ఫ్రమ్ హోమ్",
+          "I work from home on Fridays."
+        ],
+        [
+          "lunch break",
+          "భోజన విరామం",
+          "లంచ్ బ్రేక్",
+          "Let's talk during the lunch break."
+        ]
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business English",
+      "nameTe": "వ్యాపార ఇంగ్లీష్",
+      "icon": "business_center",
+      "words": [
+        [
+          "profit",
+          "లాభం",
+          "ప్రాఫిట్",
+          "We made a good profit."
+        ],
+        [
+          "loss",
+          "నష్టం",
+          "లాస్",
+          "The company had a loss."
+        ],
+        [
+          "customer",
+          "వినియోగదారు",
+          "కస్టమర్",
+          "The customer is always important."
+        ],
+        [
+          "invoice",
+          "బిల్లు",
+          "ఇన్‌వాయిస్",
+          "I sent the invoice."
+        ],
+        [
+          "budget",
+          "అంచనా వ్యయం",
+          "బడ్జెట్",
+          "We are over budget."
+        ],
+        [
+          "investment",
+          "పెట్టుబడి",
+          "ఇన్వెస్ట్‌మెంట్",
+          "Land is a good investment."
+        ],
+        [
+          "contract",
+          "ఒప్పందం",
+          "కాంట్రాక్ట్",
+          "Sign the contract."
+        ],
+        [
+          "negotiate",
+          "బేరమాడు",
+          "నెగోషియేట్",
+          "We need to negotiate the price."
+        ],
+        [
+          "revenue",
+          "ఆదాయం",
+          "రెవెన్యూ",
+          "Revenue increased this year."
+        ],
+        [
+          "supplier",
+          "సరఫరాదారు",
+          "సప్లయర్",
+          "Call the supplier."
+        ],
+        [
+          "discount",
+          "తగ్గింపు",
+          "డిస్కౌంట్",
+          "Can you give a discount?"
+        ],
+        [
+          "partnership",
+          "భాగస్వామ్యం",
+          "పార్ట్‌నర్‌షిప్",
+          "We started a partnership."
+        ],
+        [
+          "growth",
+          "వృద్ధి",
+          "గ్రోత్",
+          "The growth is slow."
+        ],
+        [
+          "strategy",
+          "వ్యూహం",
+          "స్ట్రాటజీ",
+          "We need a new strategy."
+        ],
+        [
+          "tax",
+          "పన్ను",
+          "ట్యాక్స్",
+          "Pay the tax on time."
+        ],
+        [
+          "loan",
+          "రుణం",
+          "లోన్",
+          "He took a loan."
+        ],
+        [
+          "deal",
+          "ఒప్పందం",
+          "డీల్",
+          "We closed the deal."
+        ],
+        [
+          "quotation",
+          "ధరల అంచనా",
+          "కొటేషన్",
+          "Send me a quotation."
+        ],
+        [
+          "stock",
+          "సరుకు నిల్వ",
+          "స్టాక్",
+          "This item is out of stock."
+        ],
+        [
+          "launch",
+          "ప్రారంభించు",
+          "లాంచ్",
+          "We will launch the product next month."
+        ],
+        [
+          "company",
+          "సంస్థ / కంపెనీ",
+          "కంపెనీ",
+          "He started his own company."
+        ],
+        [
+          "owner",
+          "యజమాని",
+          "ఓనర్",
+          "The owner of this shop is kind."
+        ],
+        [
+          "market",
+          "మార్కెట్ / సంత",
+          "మార్కెట్",
+          "Prices in the market are rising."
+        ],
+        [
+          "product",
+          "ఉత్పత్తి",
+          "ప్రొడక్ట్",
+          "Our new product is selling well."
+        ],
+        [
+          "service",
+          "సేవ",
+          "సర్వీస్",
+          "Their service is very good."
+        ],
+        [
+          "order",
+          "ఆర్డర్",
+          "ఆర్డర్",
+          "We received a big order today."
+        ],
+        [
+          "delivery",
+          "సరఫరా (డెలివరీ)",
+          "డెలివరీ",
+          "The delivery will reach you tomorrow."
+        ],
+        [
+          "payment",
+          "చెల్లింపు",
+          "పేమెంట్",
+          "We received the payment."
+        ],
+        [
+          "competitor",
+          "పోటీదారు",
+          "కాంపిటీటర్",
+          "Our competitor reduced their prices."
+        ],
+        [
+          "brand",
+          "బ్రాండ్",
+          "బ్రాండ్",
+          "This brand is famous in India."
+        ],
+        [
+          "advertisement",
+          "ప్రకటన",
+          "అడ్వర్టైజ్‌మెంట్",
+          "I saw their advertisement on TV."
+        ],
+        [
+          "marketing",
+          "మార్కెటింగ్",
+          "మార్కెటింగ్",
+          "She works in marketing."
+        ],
+        [
+          "sales",
+          "అమ్మకాలు",
+          "సేల్స్",
+          "Our sales increased this month."
+        ],
+        [
+          "expense",
+          "ఖర్చు",
+          "ఎక్స్‌పెన్స్",
+          "Write down every expense."
+        ],
+        [
+          "income",
+          "ఆదాయం",
+          "ఇన్‌కమ్",
+          "His monthly income is good."
+        ],
+        [
+          "capital",
+          "మూలధనం",
+          "క్యాపిటల్",
+          "We need more capital to grow."
+        ],
+        [
+          "risk",
+          "నష్టభయం (రిస్క్)",
+          "రిస్క్",
+          "Every business has some risk."
+        ],
+        [
+          "agreement",
+          "ఒప్పందం",
+          "అగ్రిమెంట్",
+          "Both parties signed the agreement."
+        ],
+        [
+          "proposal",
+          "ప్రతిపాదన",
+          "ప్రపోజల్",
+          "Please send us your proposal."
+        ],
+        [
+          "warehouse",
+          "గోదాము",
+          "వేర్‌హౌస్",
+          "The goods are in the warehouse."
+        ],
+        [
+          "goods",
+          "సరుకులు",
+          "గుడ్స్",
+          "The goods arrived late."
+        ],
+        [
+          "wholesale",
+          "టోకు",
+          "హోల్‌సేల్",
+          "We buy rice at wholesale price."
+        ],
+        [
+          "retail",
+          "చిల్లర అమ్మకం",
+          "రీటెయిల్",
+          "The retail price is higher."
+        ],
+        [
+          "entrepreneur",
+          "వ్యాపారవేత్త",
+          "ఆంట్రప్రెన్యూర్",
+          "She is a young entrepreneur."
+        ],
+        [
+          "shareholder",
+          "వాటాదారు",
+          "షేర్‌హోల్డర్",
+          "Shareholders will meet next week."
+        ],
+        [
+          "demand",
+          "గిరాకీ",
+          "డిమాండ్",
+          "There is high demand for mangoes now."
+        ],
+        [
+          "supply",
+          "సరఫరా",
+          "సప్లై",
+          "Supply is less than demand."
+        ],
+        [
+          "estimate",
+          "అంచనా",
+          "ఎస్టిమేట్",
+          "Please give me an estimate for the work."
+        ],
+        [
+          "margin",
+          "లాభ శాతం (మార్జిన్)",
+          "మార్జిన్",
+          "The profit margin is low."
+        ],
+        [
+          "turnover",
+          "మొత్తం వ్యాపార విలువ (టర్నోవర్)",
+          "టర్నోవర్",
+          "The company's turnover is ten crore."
+        ]
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel English",
+      "nameTe": "ప్రయాణ ఇంగ్లీష్",
+      "icon": "flight",
+      "words": [
+        [
+          "ticket",
+          "టికెట్",
+          "టికెట్",
+          "I booked the ticket online."
+        ],
+        [
+          "journey",
+          "ప్రయాణం",
+          "జర్నీ",
+          "The journey was long."
+        ],
+        [
+          "passenger",
+          "ప్రయాణికుడు",
+          "ప్యాసెంజర్",
+          "All passengers please board."
+        ],
+        [
+          "luggage",
+          "సామాను",
+          "లగేజ్",
+          "My luggage is heavy."
+        ],
+        [
+          "platform",
+          "ప్లాట్‌ఫారం",
+          "ప్లాట్‌ఫామ్",
+          "The train is on platform two."
+        ],
+        [
+          "departure",
+          "బయలుదేరడం",
+          "డిపార్చర్",
+          "Departure is at 6 p.m."
+        ],
+        [
+          "arrival",
+          "రాక",
+          "అరైవల్",
+          "What is the arrival time?"
+        ],
+        [
+          "delay",
+          "ఆలస్యం",
+          "డిలే",
+          "The flight has a delay."
+        ],
+        [
+          "booking",
+          "ముందస్తు నమోదు",
+          "బుకింగ్",
+          "My booking is confirmed."
+        ],
+        [
+          "passport",
+          "పాస్‌పోర్ట్",
+          "పాస్‌పోర్ట్",
+          "Keep your passport safe."
+        ],
+        [
+          "map",
+          "పటం",
+          "మ్యాప్",
+          "Check the map."
+        ],
+        [
+          "direction",
+          "దిశ",
+          "డైరెక్షన్",
+          "Which direction is the station?"
+        ],
+        [
+          "destination",
+          "గమ్యం",
+          "డెస్టినేషన్",
+          "We reached our destination."
+        ],
+        [
+          "seat",
+          "సీటు",
+          "సీట్",
+          "Is this seat free?"
+        ],
+        [
+          "return",
+          "తిరిగి రావడం",
+          "రిటర్న్",
+          "I will return on Sunday."
+        ],
+        [
+          "cancel",
+          "రద్దు చేయు",
+          "క్యాన్సిల్",
+          "I want to cancel my ticket."
+        ],
+        [
+          "fare",
+          "ఛార్జీ",
+          "ఫేర్",
+          "What is the bus fare?"
+        ],
+        [
+          "driver",
+          "డ్రైవర్",
+          "డ్రైవర్",
+          "The driver is very careful."
+        ],
+        [
+          "route",
+          "మార్గం",
+          "రూట్",
+          "This is the shortest route."
+        ],
+        [
+          "reservation",
+          "రిజర్వేషన్",
+          "రిజర్వేషన్",
+          "I have a reservation."
+        ],
+        [
+          "bus",
+          "బస్సు",
+          "బస్",
+          "I go to work by bus."
+        ],
+        [
+          "train",
+          "రైలు",
+          "ట్రైన్",
+          "The train is late today."
+        ],
+        [
+          "flight",
+          "విమాన ప్రయాణం",
+          "ఫ్లైట్",
+          "My flight is at six in the morning."
+        ],
+        [
+          "airport",
+          "విమానాశ్రయం",
+          "ఎయిర్‌పోర్ట్",
+          "We reached the airport early."
+        ],
+        [
+          "railway station",
+          "రైల్వే స్టేషన్",
+          "రైల్వే స్టేషన్",
+          "The railway station is very crowded."
+        ],
+        [
+          "bus stop",
+          "బస్ స్టాప్",
+          "బస్ స్టాప్",
+          "Wait for me at the bus stop."
+        ],
+        [
+          "hotel",
+          "హోటల్ / వసతి గృహం",
+          "హోటల్",
+          "We stayed in a hotel near the beach."
+        ],
+        [
+          "room",
+          "గది",
+          "రూమ్",
+          "I booked a room for two nights."
+        ],
+        [
+          "check in",
+          "చేరిక నమోదు (చెక్ ఇన్)",
+          "చెక్ ఇన్",
+          "We can check in after noon."
+        ],
+        [
+          "check out",
+          "గది ఖాళీ చేయడం (చెక్ అవుట్)",
+          "చెక్ అవుట్",
+          "Check out time is eleven o'clock."
+        ],
+        [
+          "tourist",
+          "పర్యాటకుడు",
+          "టూరిస్ట్",
+          "Many tourists visit Araku."
+        ],
+        [
+          "trip",
+          "యాత్ర / ప్రయాణం",
+          "ట్రిప్",
+          "We went on a trip to Goa."
+        ],
+        [
+          "vacation",
+          "విహార సెలవులు",
+          "వెకేషన్",
+          "We are going on vacation next week."
+        ],
+        [
+          "visa",
+          "వీసా",
+          "వీసా",
+          "He applied for a visa."
+        ],
+        [
+          "guide",
+          "మార్గదర్శి (గైడ్)",
+          "గైడ్",
+          "The guide showed us the fort."
+        ],
+        [
+          "distance",
+          "దూరం",
+          "డిస్టెన్స్",
+          "What is the distance to Vijayawada?"
+        ],
+        [
+          "traffic",
+          "వాహనాల రద్దీ (ట్రాఫిక్)",
+          "ట్రాఫిక్",
+          "There is heavy traffic today."
+        ],
+        [
+          "auto",
+          "ఆటో",
+          "ఆటో",
+          "Let's take an auto to the station."
+        ],
+        [
+          "taxi",
+          "టాక్సీ",
+          "టాక్సీ",
+          "I booked a taxi to the airport."
+        ],
+        [
+          "window seat",
+          "కిటికీ పక్క సీటు",
+          "విండో సీట్",
+          "Can I get a window seat?"
+        ],
+        [
+          "waiting list",
+          "నిరీక్షణ జాబితా",
+          "వెయిటింగ్ లిస్ట్",
+          "My ticket is on the waiting list."
+        ],
+        [
+          "confirmed",
+          "ఖరారైన / నిర్ధారించబడిన",
+          "కన్ఫర్మ్డ్",
+          "Is your ticket confirmed?"
+        ],
+        [
+          "crowded",
+          "రద్దీగా",
+          "క్రౌడెడ్",
+          "The bus is very crowded."
+        ],
+        [
+          "announcement",
+          "ప్రకటన (అనౌన్స్‌మెంట్)",
+          "అనౌన్స్‌మెంట్",
+          "Listen to the announcement."
+        ],
+        [
+          "safe journey",
+          "సురక్షిత ప్రయాణం",
+          "సేఫ్ జర్నీ",
+          "Have a safe journey!"
+        ],
+        [
+          "abroad",
+          "విదేశాల్లో",
+          "అబ్రాడ్",
+          "My brother works abroad."
+        ],
+        [
+          "lost",
+          "దారి తప్పిన",
+          "లాస్ట్",
+          "I think we are lost."
+        ],
+        [
+          "highway",
+          "జాతీయ రహదారి",
+          "హైవే",
+          "The highway is very smooth."
+        ],
+        [
+          "toll gate",
+          "టోల్ గేట్",
+          "టోల్ గేట్",
+          "We paid at the toll gate."
+        ],
+        [
+          "petrol",
+          "పెట్రోలు",
+          "పెట్రోల్",
+          "We need to fill petrol."
+        ],
+        [
+          "sightseeing",
+          "చూడదగిన ప్రదేశాలు తిరగడం",
+          "సైట్‌సీయింగ్",
+          "We went sightseeing in Mysore."
+        ]
+      ]
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "nameTe": "షాపింగ్",
+      "icon": "shopping_bag",
+      "words": [
+        [
+          "price",
+          "ధర",
+          "ప్రైస్",
+          "What is the price of this?"
+        ],
+        [
+          "cheap",
+          "చవక",
+          "చీప్",
+          "This shirt is cheap."
+        ],
+        [
+          "expensive",
+          "ఖరీదైన",
+          "ఎక్స్‌పెన్సివ్",
+          "That phone is expensive."
+        ],
+        [
+          "size",
+          "కొలత",
+          "సైజ్",
+          "Do you have a bigger size?"
+        ],
+        [
+          "color",
+          "రంగు",
+          "కలర్",
+          "I like this color."
+        ],
+        [
+          "bill",
+          "బిల్లు",
+          "బిల్",
+          "Please give me the bill."
+        ],
+        [
+          "cash",
+          "నగదు",
+          "క్యాష్",
+          "Can I pay in cash?"
+        ],
+        [
+          "change",
+          "చిల్లర",
+          "చేంజ్",
+          "Do you have change for 500?"
+        ],
+        [
+          "receipt",
+          "రశీదు",
+          "రిసీట్",
+          "Keep the receipt."
+        ],
+        [
+          "exchange",
+          "మార్పిడి",
+          "ఎక్స్‌ఛేంజ్",
+          "Can I exchange this?"
+        ],
+        [
+          "refund",
+          "డబ్బు వాపసు",
+          "రీఫండ్",
+          "I want a refund."
+        ],
+        [
+          "quality",
+          "నాణ్యత",
+          "క్వాలిటీ",
+          "The quality is good."
+        ],
+        [
+          "offer",
+          "ఆఫర్",
+          "ఆఫర్",
+          "Is there any offer today?"
+        ],
+        [
+          "shop",
+          "దుకాణం",
+          "షాప్",
+          "The shop opens at nine."
+        ],
+        [
+          "buy",
+          "కొను",
+          "బై",
+          "I want to buy shoes."
+        ],
+        [
+          "sell",
+          "అమ్ము",
+          "సెల్",
+          "They sell fresh fruits."
+        ],
+        [
+          "pay",
+          "చెల్లించు",
+          "పే",
+          "I will pay by card."
+        ],
+        [
+          "queue",
+          "వరుస",
+          "క్యూ",
+          "Please stand in the queue."
+        ],
+        [
+          "available",
+          "అందుబాటులో ఉన్న",
+          "అవైలబుల్",
+          "Is this available in blue?"
+        ],
+        [
+          "try on",
+          "వేసుకుని చూడు",
+          "ట్రై ఆన్",
+          "Can I try this on?"
+        ],
+        [
+          "mall",
+          "మాల్",
+          "మాల్",
+          "Let's go to the mall on Sunday."
+        ],
+        [
+          "supermarket",
+          "సూపర్ మార్కెట్",
+          "సూపర్ మార్కెట్",
+          "I buy groceries at the supermarket."
+        ],
+        [
+          "groceries",
+          "కిరాణా సరుకులు",
+          "గ్రాసరీస్",
+          "I need to buy groceries."
+        ],
+        [
+          "trolley",
+          "ట్రాలీ",
+          "ట్రాలీ",
+          "Put the items in the trolley."
+        ],
+        [
+          "packet",
+          "పొట్లం / ప్యాకెట్",
+          "ప్యాకెట్",
+          "Give me one packet of milk."
+        ],
+        [
+          "kilo",
+          "కిలో",
+          "కిలో",
+          "Give me one kilo of onions."
+        ],
+        [
+          "bargain",
+          "బేరం ఆడు",
+          "బార్గెయిన్",
+          "My mother always bargains at the market."
+        ],
+        [
+          "fixed price",
+          "స్థిర ధర",
+          "ఫిక్స్‌డ్ ప్రైస్",
+          "This shop has fixed prices."
+        ],
+        [
+          "sale",
+          "తగ్గింపు అమ్మకం (సేల్)",
+          "సేల్",
+          "There is a big sale this weekend."
+        ],
+        [
+          "free",
+          "ఉచితం",
+          "ఫ్రీ",
+          "Buy one, get one free."
+        ],
+        [
+          "half",
+          "సగం",
+          "హాఫ్",
+          "Give me half a kilo of tomatoes."
+        ],
+        [
+          "out of stock",
+          "నిల్వ లేదు",
+          "అవుట్ ఆఫ్ స్టాక్",
+          "This item is out of stock."
+        ],
+        [
+          "warranty",
+          "వారంటీ",
+          "వారంటీ",
+          "This phone has one year warranty."
+        ],
+        [
+          "guarantee",
+          "హామీ (గ్యారంటీ)",
+          "గ్యారంటీ",
+          "Is there a guarantee on this watch?"
+        ],
+        [
+          "customer care",
+          "వినియోగదారుల సేవా కేంద్రం",
+          "కస్టమర్ కేర్",
+          "Call customer care for help."
+        ],
+        [
+          "online shopping",
+          "ఆన్‌లైన్ కొనుగోలు",
+          "ఆన్‌లైన్ షాపింగ్",
+          "I like online shopping."
+        ],
+        [
+          "cash on delivery",
+          "సరుకు అందినప్పుడు చెల్లింపు",
+          "క్యాష్ ఆన్ డెలివరీ",
+          "I chose cash on delivery."
+        ],
+        [
+          "card",
+          "కార్డు",
+          "కార్డ్",
+          "Can I pay by card?"
+        ],
+        [
+          "counter",
+          "కౌంటర్",
+          "కౌంటర్",
+          "Please pay at the counter."
+        ],
+        [
+          "trial room",
+          "దుస్తులు వేసి చూసే గది",
+          "ట్రయల్ రూమ్",
+          "Where is the trial room?"
+        ],
+        [
+          "loose",
+          "వదులుగా",
+          "లూజ్",
+          "This shirt is a little loose."
+        ],
+        [
+          "tight",
+          "బిగుతుగా",
+          "టైట్",
+          "These shoes are too tight."
+        ],
+        [
+          "total",
+          "మొత్తం",
+          "టోటల్",
+          "What is the total amount?"
+        ],
+        [
+          "cost",
+          "ఖరీదు",
+          "కాస్ట్",
+          "How much does this cost?"
+        ],
+        [
+          "worth",
+          "విలువైన / తగిన",
+          "వర్త్",
+          "This phone is worth the money."
+        ],
+        [
+          "shopkeeper",
+          "దుకాణదారు",
+          "షాప్‌కీపర్",
+          "The shopkeeper gave me a discount."
+        ],
+        [
+          "carry bag",
+          "సంచి (క్యారీ బ్యాగ్)",
+          "క్యారీ బ్యాగ్",
+          "Do you need a carry bag?"
+        ],
+        [
+          "return policy",
+          "వాపసు నియమం",
+          "రిటర్న్ పాలసీ",
+          "What is your return policy?"
+        ],
+        [
+          "window shopping",
+          "కొనకుండా చూస్తూ తిరగడం",
+          "విండో షాపింగ్",
+          "We just did window shopping."
+        ],
+        [
+          "price tag",
+          "ధర చీటీ",
+          "ప్రైస్ ట్యాగ్",
+          "Check the price tag before buying."
+        ]
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "nameTe": "ఆహారం",
+      "icon": "restaurant",
+      "words": [
+        [
+          "rice",
+          "అన్నం",
+          "రైస్",
+          "I eat rice for lunch."
+        ],
+        [
+          "bread",
+          "రొట్టె",
+          "బ్రెడ్",
+          "Buy some bread."
+        ],
+        [
+          "vegetables",
+          "కూరగాయలు",
+          "వెజిటబుల్స్",
+          "Vegetables are good for health."
+        ],
+        [
+          "fruits",
+          "పండ్లు",
+          "ఫ్రూట్స్",
+          "I like fruits."
+        ],
+        [
+          "milk",
+          "పాలు",
+          "మిల్క్",
+          "The milk is hot."
+        ],
+        [
+          "curd",
+          "పెరుగు",
+          "కర్డ్",
+          "Curd rice is my favourite."
+        ],
+        [
+          "egg",
+          "గుడ్డు",
+          "ఎగ్",
+          "I eat one egg daily."
+        ],
+        [
+          "sugar",
+          "చక్కెర",
+          "షుగర్",
+          "No sugar in my tea, please."
+        ],
+        [
+          "salt",
+          "ఉప్పు",
+          "సాల్ట్",
+          "Add a little salt."
+        ],
+        [
+          "spicy",
+          "కారంగా",
+          "స్పైసీ",
+          "This curry is very spicy."
+        ],
+        [
+          "sweet",
+          "తీపి",
+          "స్వీట్",
+          "This mango is sweet."
+        ],
+        [
+          "sour",
+          "పుల్లని",
+          "సౌర్",
+          "Tamarind is sour."
+        ],
+        [
+          "bitter",
+          "చేదు",
+          "బిటర్",
+          "Bitter gourd is bitter."
+        ],
+        [
+          "breakfast",
+          "అల్పాహారం",
+          "బ్రేక్‌ఫాస్ట్",
+          "I had idli for breakfast."
+        ],
+        [
+          "lunch",
+          "మధ్యాహ్న భోజనం",
+          "లంచ్",
+          "Let's have lunch together."
+        ],
+        [
+          "dinner",
+          "రాత్రి భోజనం",
+          "డిన్నర్",
+          "Dinner is at eight."
+        ],
+        [
+          "hungry",
+          "ఆకలిగా",
+          "హంగ్రీ",
+          "I am very hungry."
+        ],
+        [
+          "thirsty",
+          "దాహంగా",
+          "థర్స్టీ",
+          "I am thirsty."
+        ],
+        [
+          "delicious",
+          "రుచికరమైన",
+          "డెలీషియస్",
+          "The biryani is delicious."
+        ],
+        [
+          "menu",
+          "వంటకాల జాబితా",
+          "మెనూ",
+          "Can I see the menu?"
+        ],
+        [
+          "tea",
+          "టీ / తేనీరు",
+          "టీ",
+          "Would you like some tea?"
+        ],
+        [
+          "coffee",
+          "కాఫీ",
+          "కాఫీ",
+          "I drink coffee in the morning."
+        ],
+        [
+          "juice",
+          "రసం (జ్యూస్)",
+          "జ్యూస్",
+          "I ordered a mango juice."
+        ],
+        [
+          "oil",
+          "నూనె",
+          "ఆయిల్",
+          "Use less oil in cooking."
+        ],
+        [
+          "lentils",
+          "పప్పు",
+          "లెంటిల్స్",
+          "Lentils are rich in protein."
+        ],
+        [
+          "chicken",
+          "కోడి మాంసం",
+          "చికెన్",
+          "We had chicken biryani for lunch."
+        ],
+        [
+          "fish",
+          "చేప",
+          "ఫిష్",
+          "Fish curry is famous in coastal Andhra."
+        ],
+        [
+          "meat",
+          "మాంసం",
+          "మీట్",
+          "He does not eat meat."
+        ],
+        [
+          "onion",
+          "ఉల్లిపాయ",
+          "ఆనియన్",
+          "Cut the onions finely."
+        ],
+        [
+          "tomato",
+          "టమాటా",
+          "టొమాటో",
+          "Tomato prices have gone up."
+        ],
+        [
+          "potato",
+          "బంగాళాదుంప",
+          "పొటాటో",
+          "I like potato curry."
+        ],
+        [
+          "chilli",
+          "మిరపకాయ",
+          "చిల్లీ",
+          "This chilli is very hot."
+        ],
+        [
+          "mango",
+          "మామిడి పండు",
+          "మ్యాంగో",
+          "Mango is the king of fruits."
+        ],
+        [
+          "banana",
+          "అరటి పండు",
+          "బనానా",
+          "Eat a banana every day."
+        ],
+        [
+          "coconut",
+          "కొబ్బరికాయ",
+          "కోకోనట్",
+          "Coconut water is good in summer."
+        ],
+        [
+          "pickle",
+          "ఊరగాయ",
+          "పికిల్",
+          "Mango pickle tastes great with rice."
+        ],
+        [
+          "snacks",
+          "చిరుతిళ్ళు",
+          "స్నాక్స్",
+          "Let's have some snacks."
+        ],
+        [
+          "butter",
+          "వెన్న",
+          "బటర్",
+          "Spread butter on the bread."
+        ],
+        [
+          "ghee",
+          "నెయ్యి",
+          "ఘీ",
+          "Add a spoon of ghee to the rice."
+        ],
+        [
+          "flour",
+          "పిండి",
+          "ఫ్లోర్",
+          "We need wheat flour for chapatis."
+        ],
+        [
+          "cook",
+          "వండు",
+          "కుక్",
+          "My father cooks very well."
+        ],
+        [
+          "boil",
+          "ఉడకబెట్టు",
+          "బాయిల్",
+          "Boil the eggs for ten minutes."
+        ],
+        [
+          "fry",
+          "వేయించు",
+          "ఫ్రై",
+          "Fry the onions until brown."
+        ],
+        [
+          "taste",
+          "రుచి",
+          "టేస్ట్",
+          "The taste of this curry is amazing."
+        ],
+        [
+          "fresh",
+          "తాజా",
+          "ఫ్రెష్",
+          "These vegetables are fresh."
+        ],
+        [
+          "raw",
+          "పచ్చి",
+          "రా",
+          "Don't eat raw chicken."
+        ],
+        [
+          "full",
+          "కడుపు నిండిన",
+          "ఫుల్",
+          "No more, thank you, I am full."
+        ],
+        [
+          "plate",
+          "పళ్ళెం",
+          "ప్లేట్",
+          "Please bring a clean plate."
+        ],
+        [
+          "glass",
+          "గ్లాసు",
+          "గ్లాస్",
+          "Give me a glass of water."
+        ],
+        [
+          "spoon",
+          "చెంచా",
+          "స్పూన్",
+          "I eat rice with a spoon."
+        ]
+      ]
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "nameTe": "కుటుంబం",
+      "icon": "family_restroom",
+      "words": [
+        [
+          "father",
+          "నాన్న",
+          "ఫాదర్",
+          "My father is a farmer."
+        ],
+        [
+          "mother",
+          "అమ్మ",
+          "మదర్",
+          "My mother cooks well."
+        ],
+        [
+          "elder brother",
+          "అన్నయ్య",
+          "ఎల్డర్ బ్రదర్",
+          "My elder brother works in Hyderabad."
+        ],
+        [
+          "younger brother",
+          "తమ్ముడు",
+          "యంగర్ బ్రదర్",
+          "My younger brother is in school."
+        ],
+        [
+          "elder sister",
+          "అక్క",
+          "ఎల్డర్ సిస్టర్",
+          "My elder sister is a teacher."
+        ],
+        [
+          "younger sister",
+          "చెల్లెలు",
+          "యంగర్ సిస్టర్",
+          "My younger sister loves dancing."
+        ],
+        [
+          "son",
+          "కొడుకు",
+          "సన్",
+          "Their son is very smart."
+        ],
+        [
+          "daughter",
+          "కూతురు",
+          "డాటర్",
+          "My daughter is five years old."
+        ],
+        [
+          "husband",
+          "భర్త",
+          "హస్బెండ్",
+          "Her husband is a doctor."
+        ],
+        [
+          "wife",
+          "భార్య",
+          "వైఫ్",
+          "His wife works in a bank."
+        ],
+        [
+          "grandfather",
+          "తాతయ్య",
+          "గ్రాండ్‌ఫాదర్",
+          "My grandfather tells stories."
+        ],
+        [
+          "grandmother",
+          "అమ్మమ్మ / నానమ్మ",
+          "గ్రాండ్‌మదర్",
+          "My grandmother lives with us."
+        ],
+        [
+          "uncle",
+          "మామయ్య / బాబాయ్",
+          "అంకుల్",
+          "My uncle lives in Vijayawada."
+        ],
+        [
+          "aunt",
+          "అత్తయ్య / పిన్ని",
+          "ఆంట్",
+          "My aunt makes tasty pickles."
+        ],
+        [
+          "cousin",
+          "వరుసకు అన్న/అక్క/తమ్ముడు/చెల్లి",
+          "కజిన్",
+          "My cousin is visiting us."
+        ],
+        [
+          "nephew",
+          "మేనల్లుడు",
+          "నెఫ్యూ",
+          "My nephew is naughty."
+        ],
+        [
+          "niece",
+          "మేనకోడలు",
+          "నీస్",
+          "My niece is in college."
+        ],
+        [
+          "parents",
+          "తల్లిదండ్రులు",
+          "పేరెంట్స్",
+          "I live with my parents."
+        ],
+        [
+          "relative",
+          "బంధువు",
+          "రెలెటివ్",
+          "He is my relative."
+        ],
+        [
+          "wedding",
+          "పెళ్ళి",
+          "వెడ్డింగ్",
+          "We are going to a wedding."
+        ],
+        [
+          "brother-in-law",
+          "బావ / బావమరిది",
+          "బ్రదర్-ఇన్-లా",
+          "My brother-in-law lives in Chennai."
+        ],
+        [
+          "sister-in-law",
+          "వదిన / మరదలు",
+          "సిస్టర్-ఇన్-లా",
+          "My sister-in-law is a teacher."
+        ],
+        [
+          "father-in-law",
+          "మామగారు",
+          "ఫాదర్-ఇన్-లా",
+          "My father-in-law is retired."
+        ],
+        [
+          "mother-in-law",
+          "అత్తగారు",
+          "మదర్-ఇన్-లా",
+          "My mother-in-law cooks very well."
+        ],
+        [
+          "son-in-law",
+          "అల్లుడు",
+          "సన్-ఇన్-లా",
+          "Their son-in-law is a doctor."
+        ],
+        [
+          "daughter-in-law",
+          "కోడలు",
+          "డాటర్-ఇన్-లా",
+          "Their daughter-in-law is very kind."
+        ],
+        [
+          "grandson",
+          "మనవడు",
+          "గ్రాండ్‌సన్",
+          "My grandson is five years old."
+        ],
+        [
+          "granddaughter",
+          "మనవరాలు",
+          "గ్రాండ్‌డాటర్",
+          "Her granddaughter sings well."
+        ],
+        [
+          "children",
+          "పిల్లలు",
+          "చిల్డ్రన్",
+          "How many children do you have?"
+        ],
+        [
+          "baby",
+          "పసిపాప",
+          "బేబీ",
+          "The baby is sleeping."
+        ],
+        [
+          "twins",
+          "కవలలు",
+          "ట్విన్స్",
+          "They are twins."
+        ],
+        [
+          "family",
+          "కుటుంబం",
+          "ఫ్యామిలీ",
+          "I live with my family."
+        ],
+        [
+          "joint family",
+          "ఉమ్మడి కుటుంబం",
+          "జాయింట్ ఫ్యామిలీ",
+          "We live in a joint family."
+        ],
+        [
+          "nuclear family",
+          "చిన్న కుటుంబం",
+          "న్యూక్లియర్ ఫ్యామిలీ",
+          "Many people in cities live in nuclear families."
+        ],
+        [
+          "married",
+          "పెళ్ళైన",
+          "మ్యారీడ్",
+          "Are you married?"
+        ],
+        [
+          "single",
+          "పెళ్ళి కాని",
+          "సింగిల్",
+          "He is still single."
+        ],
+        [
+          "engagement",
+          "నిశ్చితార్థం",
+          "ఎంగేజ్‌మెంట్",
+          "Their engagement is next month."
+        ],
+        [
+          "birthday",
+          "పుట్టినరోజు",
+          "బర్త్‌డే",
+          "Today is my mother's birthday."
+        ],
+        [
+          "anniversary",
+          "వార్షికోత్సవం",
+          "యానివర్సరీ",
+          "It is my parents' wedding anniversary."
+        ],
+        [
+          "festival",
+          "పండుగ",
+          "ఫెస్టివల్",
+          "Sankranti is our biggest festival."
+        ],
+        [
+          "guest",
+          "అతిథి",
+          "గెస్ట్",
+          "We have guests at home today."
+        ],
+        [
+          "elders",
+          "పెద్దలు",
+          "ఎల్డర్స్",
+          "Always respect your elders."
+        ],
+        [
+          "younger",
+          "చిన్నవారు",
+          "యంగర్",
+          "She is younger than me."
+        ],
+        [
+          "only child",
+          "ఒక్కగానొక్క సంతానం",
+          "ఓన్లీ చైల్డ్",
+          "I am an only child."
+        ],
+        [
+          "ancestors",
+          "పూర్వీకులు",
+          "యాన్సెస్టర్స్",
+          "Our ancestors came from a small village."
+        ],
+        [
+          "generation",
+          "తరం",
+          "జనరేషన్",
+          "Three generations live in this house."
+        ],
+        [
+          "take care of",
+          "జాగ్రత్తగా చూసుకోవడం",
+          "టేక్ కేర్ ఆఫ్",
+          "She takes care of her grandmother."
+        ],
+        [
+          "look after",
+          "బాగోగులు చూసుకోవడం",
+          "లుక్ ఆఫ్టర్",
+          "Who looks after your children?"
+        ],
+        [
+          "bring up",
+          "పెంచి పెద్ద చేయడం",
+          "బ్రింగ్ అప్",
+          "My grandparents brought me up."
+        ],
+        [
+          "get along",
+          "కలిసిమెలిసి ఉండడం",
+          "గెట్ అలాంగ్",
+          "I get along well with my cousins."
+        ]
+      ]
+    },
+    {
+      "id": "emotions",
+      "name": "Emotions",
+      "nameTe": "భావాలు",
+      "icon": "emoji_emotions",
+      "words": [
+        [
+          "happy",
+          "సంతోషంగా",
+          "హ్యాపీ",
+          "I am happy today."
+        ],
+        [
+          "sad",
+          "బాధగా",
+          "శాడ్",
+          "Why are you sad?"
+        ],
+        [
+          "angry",
+          "కోపంగా",
+          "యాంగ్రీ",
+          "Don't be angry."
+        ],
+        [
+          "afraid",
+          "భయంగా",
+          "అఫ్రైడ్",
+          "I am afraid of dogs."
+        ],
+        [
+          "surprised",
+          "ఆశ్చర్యంగా",
+          "సర్‌ప్రైజ్డ్",
+          "I was surprised to see him."
+        ],
+        [
+          "tired",
+          "అలసటగా",
+          "టైర్డ్",
+          "I am tired after work."
+        ],
+        [
+          "worried",
+          "ఆందోళనగా",
+          "వర్రీడ్",
+          "My mother is worried."
+        ],
+        [
+          "excited",
+          "ఉత్సాహంగా",
+          "ఎక్సైటెడ్",
+          "I am excited about the trip."
+        ],
+        [
+          "proud",
+          "గర్వంగా",
+          "ప్రౌడ్",
+          "I am proud of you."
+        ],
+        [
+          "shy",
+          "సిగ్గుగా",
+          "షై",
+          "She is a little shy."
+        ],
+        [
+          "lonely",
+          "ఒంటరిగా",
+          "లోన్లీ",
+          "He feels lonely."
+        ],
+        [
+          "confident",
+          "ఆత్మవిశ్వాసంతో",
+          "కాన్ఫిడెంట్",
+          "Be confident in the interview."
+        ],
+        [
+          "nervous",
+          "కంగారుగా",
+          "నెర్వస్",
+          "I feel nervous before exams."
+        ],
+        [
+          "jealous",
+          "అసూయగా",
+          "జెలస్",
+          "Don't be jealous."
+        ],
+        [
+          "grateful",
+          "కృతజ్ఞతగా",
+          "గ్రేట్‌ఫుల్",
+          "I am grateful for your help."
+        ],
+        [
+          "bored",
+          "విసుగ్గా",
+          "బోర్డ్",
+          "I am bored at home."
+        ],
+        [
+          "calm",
+          "ప్రశాంతంగా",
+          "కామ్",
+          "Stay calm."
+        ],
+        [
+          "disappointed",
+          "నిరాశగా",
+          "డిసప్పాయింటెడ్",
+          "I am disappointed with the result."
+        ],
+        [
+          "embarrassed",
+          "ఇబ్బందిగా",
+          "ఎంబరాస్డ్",
+          "I felt embarrassed."
+        ],
+        [
+          "relaxed",
+          "హాయిగా",
+          "రిలాక్స్డ్",
+          "I feel relaxed now."
+        ],
+        [
+          "love",
+          "ప్రేమ",
+          "లవ్",
+          "A mother's love is special."
+        ],
+        [
+          "hate",
+          "ద్వేషించు",
+          "హేట్",
+          "I hate waiting in long queues."
+        ],
+        [
+          "fear",
+          "భయం",
+          "ఫియర్",
+          "He has a fear of dogs."
+        ],
+        [
+          "joy",
+          "ఆనందం",
+          "జాయ్",
+          "Her face was full of joy."
+        ],
+        [
+          "anger",
+          "కోపం",
+          "యాంగర్",
+          "Control your anger."
+        ],
+        [
+          "sorrow",
+          "దుఃఖం",
+          "సారో",
+          "We share your sorrow."
+        ],
+        [
+          "upset",
+          "కలత చెందిన",
+          "అప్‌సెట్",
+          "She is upset with me."
+        ],
+        [
+          "hurt",
+          "మనసు నొచ్చుకున్న",
+          "హర్ట్",
+          "I was hurt by his words."
+        ],
+        [
+          "satisfied",
+          "సంతృప్తి చెందిన",
+          "శాటిస్‌ఫైడ్",
+          "I am satisfied with the result."
+        ],
+        [
+          "confused",
+          "అయోమయంలో ఉన్న",
+          "కన్ఫ్యూజ్డ్",
+          "I am confused about the address."
+        ],
+        [
+          "hopeful",
+          "ఆశాభావంతో",
+          "హోప్‌ఫుల్",
+          "I am hopeful about the interview."
+        ],
+        [
+          "patient",
+          "ఓపికగల",
+          "పేషెంట్",
+          "Please be patient."
+        ],
+        [
+          "impatient",
+          "ఓపికలేని",
+          "ఇంపేషెంట్",
+          "Don't be impatient."
+        ],
+        [
+          "curious",
+          "కుతూహలం గల",
+          "క్యూరియస్",
+          "Children are curious about everything."
+        ],
+        [
+          "stressed",
+          "ఒత్తిడిలో ఉన్న",
+          "స్ట్రెస్డ్",
+          "I feel stressed before exams."
+        ],
+        [
+          "peaceful",
+          "ప్రశాంతమైన",
+          "పీస్‌ఫుల్",
+          "The village is very peaceful."
+        ],
+        [
+          "cheerful",
+          "ఉల్లాసంగా ఉండే",
+          "చీర్‌ఫుల్",
+          "She is always cheerful."
+        ],
+        [
+          "sorry",
+          "క్షమించండి / బాధగా ఉంది",
+          "సారీ",
+          "I am sorry for being late."
+        ],
+        [
+          "guilty",
+          "అపరాధ భావంతో",
+          "గిల్టీ",
+          "I feel guilty for shouting."
+        ],
+        [
+          "ashamed",
+          "సిగ్గుపడిన",
+          "అషేమ్డ్",
+          "He was ashamed of his behaviour."
+        ],
+        [
+          "thankful",
+          "కృతజ్ఞతతో",
+          "థ్యాంక్‌ఫుల్",
+          "I am thankful for your help."
+        ],
+        [
+          "emotional",
+          "భావోద్వేగానికి లోనైన",
+          "ఎమోషనల్",
+          "She became emotional at the farewell."
+        ],
+        [
+          "annoyed",
+          "చిరాకుపడిన",
+          "అనాయ్డ్",
+          "I am annoyed by the noise."
+        ],
+        [
+          "scared",
+          "భయపడిన",
+          "స్కేర్డ్",
+          "The child is scared of the dark."
+        ],
+        [
+          "shocked",
+          "దిగ్భ్రాంతి చెందిన",
+          "షాక్డ్",
+          "We were shocked by the news."
+        ],
+        [
+          "mood",
+          "మానసిక స్థితి (మూడ్)",
+          "మూడ్",
+          "I am in a good mood today."
+        ],
+        [
+          "feeling",
+          "భావన",
+          "ఫీలింగ్",
+          "I have a good feeling about this."
+        ],
+        [
+          "miss",
+          "లేని లోటు అనిపించు (మిస్ అవ్వు)",
+          "మిస్",
+          "I miss my village."
+        ],
+        [
+          "homesick",
+          "ఇంటిపై బెంగ",
+          "హోమ్‌సిక్",
+          "I feel homesick in the hostel."
+        ],
+        [
+          "motivated",
+          "ప్రేరణ పొందిన",
+          "మోటివేటెడ్",
+          "I feel motivated after the class."
+        ]
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "nameTe": "ఆరోగ్యం",
+      "icon": "health_and_safety",
+      "words": [
+        [
+          "doctor",
+          "వైద్యుడు",
+          "డాక్టర్",
+          "I need to see a doctor."
+        ],
+        [
+          "hospital",
+          "ఆసుపత్రి",
+          "హాస్పిటల్",
+          "The hospital is nearby."
+        ],
+        [
+          "medicine",
+          "మందు",
+          "మెడిసిన్",
+          "Take this medicine twice a day."
+        ],
+        [
+          "fever",
+          "జ్వరం",
+          "ఫీవర్",
+          "I have a fever."
+        ],
+        [
+          "cold",
+          "జలుబు",
+          "కోల్డ్",
+          "I caught a cold."
+        ],
+        [
+          "cough",
+          "దగ్గు",
+          "కాఫ్",
+          "He has a bad cough."
+        ],
+        [
+          "headache",
+          "తలనొప్పి",
+          "హెడేక్",
+          "I have a headache."
+        ],
+        [
+          "stomach ache",
+          "కడుపు నొప్పి",
+          "స్టమక్ ఏక్",
+          "She has a stomach ache."
+        ],
+        [
+          "pain",
+          "నొప్పి",
+          "పెయిన్",
+          "Where is the pain?"
+        ],
+        [
+          "injury",
+          "గాయం",
+          "ఇంజరీ",
+          "It is a small injury."
+        ],
+        [
+          "blood",
+          "రక్తం",
+          "బ్లడ్",
+          "He donated blood."
+        ],
+        [
+          "health",
+          "ఆరోగ్యం",
+          "హెల్త్",
+          "Health is wealth."
+        ],
+        [
+          "exercise",
+          "వ్యాయామం",
+          "ఎక్సర్‌సైజ్",
+          "Exercise daily."
+        ],
+        [
+          "diet",
+          "ఆహార నియమం",
+          "డైట్",
+          "I am on a diet."
+        ],
+        [
+          "tablet",
+          "మాత్ర",
+          "టాబ్లెట్",
+          "Take one tablet after food."
+        ],
+        [
+          "appointment",
+          "ముందస్తు సమయం",
+          "అపాయింట్‌మెంట్",
+          "I have a doctor's appointment."
+        ],
+        [
+          "allergy",
+          "అలెర్జీ",
+          "అలర్జీ",
+          "I have a dust allergy."
+        ],
+        [
+          "weak",
+          "బలహీనంగా",
+          "వీక్",
+          "I feel weak."
+        ],
+        [
+          "recover",
+          "కోలుకోవు",
+          "రికవర్",
+          "Get well soon and recover fast."
+        ],
+        [
+          "prescription",
+          "మందుల చీటీ",
+          "ప్రిస్క్రిప్షన్",
+          "Show me your prescription."
+        ],
+        [
+          "nurse",
+          "నర్సు",
+          "నర్స్",
+          "The nurse checked my temperature."
+        ],
+        [
+          "injection",
+          "సూది మందు (ఇంజెక్షన్)",
+          "ఇంజెక్షన్",
+          "The doctor gave him an injection."
+        ],
+        [
+          "clinic",
+          "వైద్యశాల (క్లినిక్)",
+          "క్లినిక్",
+          "The clinic opens at nine."
+        ],
+        [
+          "pharmacy",
+          "మందుల దుకాణం",
+          "ఫార్మసీ",
+          "Buy this medicine from the pharmacy."
+        ],
+        [
+          "dentist",
+          "దంత వైద్యుడు",
+          "డెంటిస్ట్",
+          "I have an appointment with the dentist."
+        ],
+        [
+          "toothache",
+          "పంటి నొప్పి",
+          "టూత్‌ఏక్",
+          "I have a bad toothache."
+        ],
+        [
+          "vomiting",
+          "వాంతులు",
+          "వామిటింగ్",
+          "The child has been vomiting since morning."
+        ],
+        [
+          "dizzy",
+          "తల తిరగడం",
+          "డిజ్జీ",
+          "I feel dizzy."
+        ],
+        [
+          "sick",
+          "అనారోగ్యంగా",
+          "సిక్",
+          "I am sick today."
+        ],
+        [
+          "illness",
+          "అనారోగ్యం",
+          "ఇల్‌నెస్",
+          "He recovered from a long illness."
+        ],
+        [
+          "disease",
+          "వ్యాధి",
+          "డిసీజ్",
+          "Diabetes is a common disease."
+        ],
+        [
+          "diabetes",
+          "మధుమేహం (షుగర్)",
+          "డయాబెటిస్",
+          "My grandfather has diabetes."
+        ],
+        [
+          "blood pressure",
+          "రక్తపోటు (బీపీ)",
+          "బ్లడ్ ప్రెషర్",
+          "Check your blood pressure regularly."
+        ],
+        [
+          "heart attack",
+          "గుండెపోటు",
+          "హార్ట్ అటాక్",
+          "He survived a heart attack."
+        ],
+        [
+          "infection",
+          "సంక్రమణ (ఇన్‌ఫెక్షన్)",
+          "ఇన్‌ఫెక్షన్",
+          "Clean the wound to avoid infection."
+        ],
+        [
+          "wound",
+          "గాయం / పుండు",
+          "వూండ్",
+          "The wound is healing slowly."
+        ],
+        [
+          "bandage",
+          "కట్టు",
+          "బ్యాండేజ్",
+          "The nurse put a bandage on my hand."
+        ],
+        [
+          "swelling",
+          "వాపు",
+          "స్వెల్లింగ్",
+          "There is swelling on my leg."
+        ],
+        [
+          "temperature",
+          "ఉష్ణోగ్రత / జ్వరం",
+          "టెంపరేచర్",
+          "Let me check your temperature."
+        ],
+        [
+          "test",
+          "పరీక్ష",
+          "టెస్ట్",
+          "The doctor asked for a blood test."
+        ],
+        [
+          "x-ray",
+          "ఎక్స్-రే",
+          "ఎక్స్-రే",
+          "They took an x-ray of my hand."
+        ],
+        [
+          "operation",
+          "శస్త్రచికిత్స",
+          "ఆపరేషన్",
+          "Her operation was successful."
+        ],
+        [
+          "emergency",
+          "అత్యవసర పరిస్థితి",
+          "ఎమర్జెన్సీ",
+          "Call an ambulance, it's an emergency."
+        ],
+        [
+          "ambulance",
+          "అంబులెన్స్",
+          "అంబులెన్స్",
+          "The ambulance arrived quickly."
+        ],
+        [
+          "rest",
+          "విశ్రాంతి",
+          "రెస్ట్",
+          "You need complete rest for two days."
+        ],
+        [
+          "healthy",
+          "ఆరోగ్యంగా",
+          "హెల్దీ",
+          "Eat fruits to stay healthy."
+        ],
+        [
+          "fit",
+          "దృఢంగా (ఫిట్‌గా)",
+          "ఫిట్",
+          "He walks daily to stay fit."
+        ],
+        [
+          "side effect",
+          "దుష్ప్రభావం",
+          "సైడ్ ఎఫెక్ట్",
+          "This medicine has no side effects."
+        ],
+        [
+          "dose",
+          "మోతాదు",
+          "డోస్",
+          "Take one dose after dinner."
+        ],
+        [
+          "checkup",
+          "వైద్య పరీక్ష (చెకప్)",
+          "చెకప్",
+          "I go for a health checkup every year."
+        ]
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "nameTe": "సాంకేతికత",
+      "icon": "devices",
+      "words": [
+        [
+          "computer",
+          "కంప్యూటర్",
+          "కంప్యూటర్",
+          "I work on a computer."
+        ],
+        [
+          "password",
+          "రహస్య పదం",
+          "పాస్‌వర్డ్",
+          "Don't share your password."
+        ],
+        [
+          "download",
+          "దిగుమతి చేయు",
+          "డౌన్‌లోడ్",
+          "Download the app."
+        ],
+        [
+          "upload",
+          "ఎక్కించు",
+          "అప్‌లోడ్",
+          "Upload your photo."
+        ],
+        [
+          "screen",
+          "తెర",
+          "స్క్రీన్",
+          "The screen is broken."
+        ],
+        [
+          "keyboard",
+          "కీబోర్డ్",
+          "కీబోర్డ్",
+          "The keyboard is not working."
+        ],
+        [
+          "battery",
+          "బ్యాటరీ",
+          "బ్యాటరీ",
+          "My battery is low."
+        ],
+        [
+          "charger",
+          "ఛార్జర్",
+          "ఛార్జర్",
+          "Can I borrow your charger?"
+        ],
+        [
+          "internet",
+          "అంతర్జాలం",
+          "ఇంటర్నెట్",
+          "The internet is slow."
+        ],
+        [
+          "software",
+          "సాఫ్ట్‌వేర్",
+          "సాఫ్ట్‌వేర్",
+          "Update the software."
+        ],
+        [
+          "install",
+          "స్థాపించు",
+          "ఇన్‌స్టాల్",
+          "Install this app."
+        ],
+        [
+          "search",
+          "వెతుకు",
+          "సెర్చ్",
+          "Search on Google."
+        ],
+        [
+          "network",
+          "నెట్‌వర్క్",
+          "నెట్‌వర్క్",
+          "There is no network here."
+        ],
+        [
+          "data",
+          "సమాచారం",
+          "డేటా",
+          "My mobile data is over."
+        ],
+        [
+          "file",
+          "దస్త్రం",
+          "ఫైల్",
+          "Send me the file."
+        ],
+        [
+          "backup",
+          "నకలు భద్రపరచడం",
+          "బ్యాకప్",
+          "Take a backup of your photos."
+        ],
+        [
+          "settings",
+          "అమరికలు",
+          "సెట్టింగ్స్",
+          "Open the settings."
+        ],
+        [
+          "message",
+          "సందేశం",
+          "మెసేజ్",
+          "I sent you a message."
+        ],
+        [
+          "link",
+          "లింక్",
+          "లింక్",
+          "Click this link."
+        ],
+        [
+          "account",
+          "ఖాతా",
+          "అకౌంట్",
+          "Create a new account."
+        ],
+        [
+          "email",
+          "ఈమెయిల్",
+          "ఈమెయిల్",
+          "Please send me an email."
+        ],
+        [
+          "mobile phone",
+          "మొబైల్ ఫోన్ / చరవాణి",
+          "మొబైల్ ఫోన్",
+          "My mobile phone is switched off."
+        ],
+        [
+          "laptop",
+          "ల్యాప్‌టాప్",
+          "ల్యాప్‌టాప్",
+          "I carry my laptop to the office."
+        ],
+        [
+          "mouse",
+          "మౌస్",
+          "మౌస్",
+          "The mouse is not working."
+        ],
+        [
+          "app",
+          "యాప్ (అనువర్తనం)",
+          "యాప్",
+          "Download this app to learn English."
+        ],
+        [
+          "website",
+          "వెబ్‌సైట్",
+          "వెబ్‌సైట్",
+          "Check the details on the website."
+        ],
+        [
+          "browser",
+          "బ్రౌజర్",
+          "బ్రౌజర్",
+          "Open the link in the browser."
+        ],
+        [
+          "login",
+          "లాగిన్ (ప్రవేశించు)",
+          "లాగిన్",
+          "Login with your phone number."
+        ],
+        [
+          "logout",
+          "లాగౌట్ (నిష్క్రమించు)",
+          "లాగౌట్",
+          "Always logout from public computers."
+        ],
+        [
+          "username",
+          "వాడుకరి పేరు",
+          "యూజర్‌నేమ్",
+          "Enter your username and password."
+        ],
+        [
+          "OTP",
+          "ఒక్కసారి వాడే పాస్‌వర్డ్ (ఓటీపీ)",
+          "ఓటీపీ",
+          "Never share your OTP with anyone."
+        ],
+        [
+          "virus",
+          "వైరస్",
+          "వైరస్",
+          "The computer has a virus."
+        ],
+        [
+          "hacker",
+          "హ్యాకర్",
+          "హ్యాకర్",
+          "A hacker stole his data."
+        ],
+        [
+          "online",
+          "ఆన్‌లైన్",
+          "ఆన్‌లైన్",
+          "I paid the bill online."
+        ],
+        [
+          "offline",
+          "ఆఫ్‌లైన్",
+          "ఆఫ్‌లైన్",
+          "This app works offline too."
+        ],
+        [
+          "Wi-Fi",
+          "వైఫై",
+          "వైఫై",
+          "What is the Wi-Fi password?"
+        ],
+        [
+          "signal",
+          "సిగ్నల్",
+          "సిగ్నల్",
+          "There is no signal here."
+        ],
+        [
+          "camera",
+          "కెమెరా",
+          "కెమెరా",
+          "The phone has a good camera."
+        ],
+        [
+          "photo",
+          "ఫోటో / ఛాయాచిత్రం",
+          "ఫోటో",
+          "Send me the photo."
+        ],
+        [
+          "video",
+          "వీడియో",
+          "వీడియో",
+          "Watch this video."
+        ],
+        [
+          "video call",
+          "వీడియో కాల్",
+          "వీడియో కాల్",
+          "I made a video call to my mother."
+        ],
+        [
+          "storage",
+          "నిల్వ స్థలం",
+          "స్టోరేజ్",
+          "My phone storage is full."
+        ],
+        [
+          "delete",
+          "తొలగించు",
+          "డిలీట్",
+          "Delete the old messages."
+        ],
+        [
+          "save",
+          "భద్రపరచు (సేవ్)",
+          "సేవ్",
+          "Save the file before closing."
+        ],
+        [
+          "share",
+          "పంచుకో (షేర్)",
+          "షేర్",
+          "Share your location with me."
+        ],
+        [
+          "restart",
+          "మళ్ళీ ప్రారంభించు",
+          "రీస్టార్ట్",
+          "Restart your phone."
+        ],
+        [
+          "notification",
+          "నోటిఫికేషన్ (సమాచార సూచన)",
+          "నోటిఫికేషన్",
+          "I got a notification from the bank."
+        ],
+        [
+          "social media",
+          "సోషల్ మీడియా",
+          "సోషల్ మీడియా",
+          "She spends hours on social media."
+        ],
+        [
+          "artificial intelligence",
+          "కృత్రిమ మేధ",
+          "ఆర్టిఫిషియల్ ఇంటెలిజెన్స్",
+          "Artificial intelligence is changing the world."
+        ],
+        [
+          "scan",
+          "స్కాన్ చేయు",
+          "స్కాన్",
+          "Scan the document and send it."
+        ]
+      ]
+    },
+    {
+      "id": "interview",
+      "name": "Interview Vocabulary",
+      "nameTe": "ఇంటర్వ్యూ పదాలు",
+      "icon": "badge",
+      "words": [
+        [
+          "resume",
+          "వ్యక్తిగత వివరాల పత్రం",
+          "రెజ్యూమ్",
+          "I emailed my resume."
+        ],
+        [
+          "experience",
+          "అనుభవం",
+          "ఎక్స్‌పీరియన్స్",
+          "I have two years of experience."
+        ],
+        [
+          "qualification",
+          "అర్హత",
+          "క్వాలిఫికేషన్",
+          "My qualification is B.Tech."
+        ],
+        [
+          "skill",
+          "నైపుణ్యం",
+          "స్కిల్",
+          "Communication is an important skill."
+        ],
+        [
+          "strength",
+          "బలం",
+          "స్ట్రెంత్",
+          "My strength is hard work."
+        ],
+        [
+          "weakness",
+          "బలహీనత",
+          "వీక్‌నెస్",
+          "My weakness is public speaking."
+        ],
+        [
+          "achievement",
+          "సాధన",
+          "అచీవ్‌మెంట్",
+          "Winning the award was my biggest achievement."
+        ],
+        [
+          "responsibility",
+          "బాధ్యత",
+          "రెస్పాన్సిబిలిటీ",
+          "I take responsibility for my work."
+        ],
+        [
+          "candidate",
+          "అభ్యర్థి",
+          "క్యాండిడేట్",
+          "There are ten candidates."
+        ],
+        [
+          "position",
+          "పదవి",
+          "పొజిషన్",
+          "I am applying for this position."
+        ],
+        [
+          "fresher",
+          "కొత్తగా చేరే వ్యక్తి",
+          "ఫ్రెషర్",
+          "I am a fresher."
+        ],
+        [
+          "goal",
+          "లక్ష్యం",
+          "గోల్",
+          "My goal is to become a team leader."
+        ],
+        [
+          "hardworking",
+          "కష్టపడి పనిచేసే",
+          "హార్డ్‌వర్కింగ్",
+          "I am hardworking and honest."
+        ],
+        [
+          "teamwork",
+          "జట్టుగా పని",
+          "టీమ్‌వర్క్",
+          "I enjoy teamwork."
+        ],
+        [
+          "communication",
+          "భావ వ్యక్తీకరణ",
+          "కమ్యూనికేషన్",
+          "Good communication is important."
+        ],
+        [
+          "notice period",
+          "నోటీసు కాలం",
+          "నోటీస్ పీరియడ్",
+          "My notice period is 30 days."
+        ],
+        [
+          "relocate",
+          "వేరే ఊరికి మారు",
+          "రీలొకేట్",
+          "I am ready to relocate."
+        ],
+        [
+          "opportunity",
+          "అవకాశం",
+          "ఆపర్చునిటీ",
+          "Thank you for this opportunity."
+        ],
+        [
+          "challenge",
+          "సవాలు",
+          "ఛాలెంజ్",
+          "I like challenges."
+        ],
+        [
+          "background",
+          "నేపథ్యం",
+          "బ్యాక్‌గ్రౌండ్",
+          "Tell me about your background."
+        ],
+        [
+          "introduce yourself",
+          "మీ గురించి పరిచయం చేసుకోండి",
+          "ఇంట్రడ్యూస్ యువర్‌సెల్ఫ్",
+          "Please introduce yourself."
+        ],
+        [
+          "job",
+          "ఉద్యోగం",
+          "జాబ్",
+          "I am looking for a job."
+        ],
+        [
+          "vacancy",
+          "ఖాళీ పోస్టు",
+          "వేకెన్సీ",
+          "There is a vacancy for an accountant."
+        ],
+        [
+          "apply",
+          "దరఖాస్తు చేయు",
+          "అప్లై",
+          "I applied for this job online."
+        ],
+        [
+          "application",
+          "దరఖాస్తు",
+          "అప్లికేషన్",
+          "Submit your application before Friday."
+        ],
+        [
+          "interviewer",
+          "ఇంటర్వ్యూ చేసేవారు",
+          "ఇంటర్వ్యూయర్",
+          "The interviewer asked about my projects."
+        ],
+        [
+          "degree",
+          "పట్టా (డిగ్రీ)",
+          "డిగ్రీ",
+          "I have a degree in commerce."
+        ],
+        [
+          "certificate",
+          "ధృవపత్రం",
+          "సర్టిఫికెట్",
+          "Bring your original certificates."
+        ],
+        [
+          "project",
+          "ప్రాజెక్ట్",
+          "ప్రాజెక్ట్",
+          "Tell me about your last project."
+        ],
+        [
+          "internship",
+          "శిక్షణా ఉద్యోగం (ఇంటర్న్‌షిప్)",
+          "ఇంటర్న్‌షిప్",
+          "I did a six-month internship."
+        ],
+        [
+          "expected salary",
+          "ఆశిస్తున్న జీతం",
+          "ఎక్స్‌పెక్టెడ్ శాలరీ",
+          "What is your expected salary?"
+        ],
+        [
+          "join",
+          "చేరు",
+          "జాయిన్",
+          "When can you join?"
+        ],
+        [
+          "joining date",
+          "చేరే తేదీ",
+          "జాయినింగ్ డేట్",
+          "My joining date is the first of June."
+        ],
+        [
+          "offer letter",
+          "నియామక పత్రం",
+          "ఆఫర్ లెటర్",
+          "I received the offer letter today."
+        ],
+        [
+          "selected",
+          "ఎంపికైన",
+          "సెలెక్టెడ్",
+          "Congratulations, you are selected."
+        ],
+        [
+          "rejected",
+          "తిరస్కరించబడిన",
+          "రిజెక్టెడ్",
+          "My application was rejected."
+        ],
+        [
+          "shortlisted",
+          "తుది జాబితాలో ఎంపికైన",
+          "షార్ట్‌లిస్టెడ్",
+          "You have been shortlisted for the next round."
+        ],
+        [
+          "round",
+          "దశ (రౌండ్)",
+          "రౌండ్",
+          "The second round is a technical interview."
+        ],
+        [
+          "HR",
+          "మానవ వనరుల విభాగం (హెచ్‌ఆర్)",
+          "హెచ్‌ఆర్",
+          "The HR team will call you tomorrow."
+        ],
+        [
+          "dress code",
+          "వస్త్రధారణ నియమం",
+          "డ్రెస్ కోడ్",
+          "Follow a formal dress code for interviews."
+        ],
+        [
+          "punctual",
+          "సమయపాలన గల",
+          "పంక్చువల్",
+          "I am always punctual."
+        ],
+        [
+          "quick learner",
+          "త్వరగా నేర్చుకునేవారు",
+          "క్విక్ లెర్నర్",
+          "I am a quick learner."
+        ],
+        [
+          "leadership",
+          "నాయకత్వం",
+          "లీడర్‌షిప్",
+          "I showed leadership in my college project."
+        ],
+        [
+          "problem solving",
+          "సమస్య పరిష్కారం",
+          "ప్రాబ్లమ్ సాల్వింగ్",
+          "Problem solving is one of my strengths."
+        ],
+        [
+          "career",
+          "వృత్తి జీవితం (కెరీర్)",
+          "కెరీర్",
+          "I want to build my career in banking."
+        ],
+        [
+          "future plans",
+          "భవిష్యత్ ప్రణాళికలు",
+          "ఫ్యూచర్ ప్లాన్స్",
+          "What are your future plans?"
+        ],
+        [
+          "reference",
+          "సిఫారసు చేసేవారు (రిఫరెన్స్)",
+          "రిఫరెన్స్",
+          "Can you give us two references?"
+        ],
+        [
+          "gap",
+          "విరామం (గ్యాప్)",
+          "గ్యాప్",
+          "Why is there a gap in your resume?"
+        ],
+        [
+          "eligible",
+          "అర్హత గల",
+          "ఎలిజిబుల్",
+          "You are eligible for this post."
+        ],
+        [
+          "part-time",
+          "పార్ట్ టైమ్ (కొన్ని గంటల పని)",
+          "పార్ట్-టైమ్",
+          "I worked part-time during college."
+        ]
+      ]
+    },
+    {
+      "id": "verbs",
+      "name": "Common Verbs",
+      "nameTe": "నిత్య క్రియలు",
+      "icon": "directions_run",
+      "words": [
+        [
+          "go",
+          "వెళ్ళు",
+          "గో",
+          "I go to school by bus."
+        ],
+        [
+          "come",
+          "రా",
+          "కమ్",
+          "Please come inside."
+        ],
+        [
+          "eat",
+          "తిను",
+          "ఈట్",
+          "We eat dinner at eight."
+        ],
+        [
+          "drink",
+          "తాగు",
+          "డ్రింక్",
+          "Drink more water in summer."
+        ],
+        [
+          "sleep",
+          "నిద్రపో",
+          "స్లీప్",
+          "I sleep at ten every night."
+        ],
+        [
+          "wake up",
+          "నిద్ర లేవు",
+          "వేక్ అప్",
+          "I wake up at six."
+        ],
+        [
+          "sit",
+          "కూర్చో",
+          "సిట్",
+          "Please sit down."
+        ],
+        [
+          "stand",
+          "నిలబడు",
+          "స్టాండ్",
+          "Stand in the queue."
+        ],
+        [
+          "walk",
+          "నడువు",
+          "వాక్",
+          "I walk for thirty minutes daily."
+        ],
+        [
+          "run",
+          "పరిగెత్తు",
+          "రన్",
+          "Don't run on the road."
+        ],
+        [
+          "read",
+          "చదువు",
+          "రీడ్",
+          "I read the news every morning."
+        ],
+        [
+          "write",
+          "రాయు",
+          "రైట్",
+          "Write your name here."
+        ],
+        [
+          "speak",
+          "మాట్లాడు",
+          "స్పీక్",
+          "I want to speak English fluently."
+        ],
+        [
+          "listen",
+          "విను",
+          "లిజన్",
+          "Listen to me carefully."
+        ],
+        [
+          "hear",
+          "వినిపించు",
+          "హియర్",
+          "I can't hear you clearly."
+        ],
+        [
+          "see",
+          "చూడు",
+          "సీ",
+          "I can see the temple from here."
+        ],
+        [
+          "look",
+          "చూడు (దృష్టి పెట్టు)",
+          "లుక్",
+          "Look at this picture."
+        ],
+        [
+          "watch",
+          "గమనించు / చూడు",
+          "వాచ్",
+          "We watch TV after dinner."
+        ],
+        [
+          "give",
+          "ఇవ్వు",
+          "గివ్",
+          "Give me your phone number."
+        ],
+        [
+          "take",
+          "తీసుకో",
+          "టేక్",
+          "Take this file to the manager."
+        ],
+        [
+          "bring",
+          "తీసుకురా",
+          "బ్రింగ్",
+          "Bring your ID card tomorrow."
+        ],
+        [
+          "send",
+          "పంపు",
+          "సెండ్",
+          "Send me the address."
+        ],
+        [
+          "open",
+          "తెరువు",
+          "ఓపెన్",
+          "Open the window, please."
+        ],
+        [
+          "close",
+          "మూయు",
+          "క్లోజ్",
+          "Close the door."
+        ],
+        [
+          "clean",
+          "శుభ్రం చేయు",
+          "క్లీన్",
+          "Clean your room."
+        ],
+        [
+          "wash",
+          "కడుగు / ఉతుకు",
+          "వాష్",
+          "Wash your hands before eating."
+        ],
+        [
+          "wait",
+          "ఆగు / ఎదురుచూడు",
+          "వెయిట్",
+          "Please wait here."
+        ],
+        [
+          "help",
+          "సహాయం చేయు",
+          "హెల్ప్",
+          "Can you help me?"
+        ],
+        [
+          "call",
+          "ఫోన్ చేయు / పిలువు",
+          "కాల్",
+          "I will call you tonight."
+        ],
+        [
+          "ask",
+          "అడుగు",
+          "ఆస్క్",
+          "Can I ask you something?"
+        ],
+        [
+          "answer",
+          "జవాబు ఇవ్వు",
+          "ఆన్సర్",
+          "Answer the phone, please."
+        ],
+        [
+          "tell",
+          "చెప్పు",
+          "టెల్",
+          "Tell me the truth."
+        ],
+        [
+          "think",
+          "ఆలోచించు",
+          "థింక్",
+          "I think he is right."
+        ],
+        [
+          "know",
+          "తెలుసుకో / తెలిసి ఉండు",
+          "నో",
+          "I know his brother."
+        ],
+        [
+          "understand",
+          "అర్థం చేసుకో",
+          "అండర్‌స్టాండ్",
+          "I understand your problem."
+        ],
+        [
+          "remember",
+          "గుర్తుంచుకో",
+          "రిమెంబర్",
+          "Do you remember me?"
+        ],
+        [
+          "forget",
+          "మర్చిపో",
+          "ఫర్గెట్",
+          "Don't forget to lock the door."
+        ],
+        [
+          "learn",
+          "నేర్చుకో",
+          "లెర్న్",
+          "I am learning English."
+        ],
+        [
+          "teach",
+          "నేర్పు / బోధించు",
+          "టీచ్",
+          "She teaches maths."
+        ],
+        [
+          "start",
+          "ప్రారంభించు",
+          "స్టార్ట్",
+          "The class starts at nine."
+        ],
+        [
+          "stop",
+          "ఆపు",
+          "స్టాప్",
+          "Stop the car here."
+        ],
+        [
+          "finish",
+          "ముగించు",
+          "ఫినిష్",
+          "Finish your homework first."
+        ],
+        [
+          "try",
+          "ప్రయత్నించు",
+          "ట్రై",
+          "Try again."
+        ],
+        [
+          "use",
+          "ఉపయోగించు",
+          "యూజ్",
+          "Can I use your pen?"
+        ],
+        [
+          "make",
+          "తయారుచేయు",
+          "మేక్",
+          "She makes tasty dosas."
+        ],
+        [
+          "need",
+          "అవసరం ఉండు",
+          "నీడ్",
+          "I need your help."
+        ],
+        [
+          "want",
+          "కావాలి",
+          "వాంట్",
+          "I want a cup of tea."
+        ],
+        [
+          "like",
+          "ఇష్టపడు",
+          "లైక్",
+          "I like this song."
+        ],
+        [
+          "keep",
+          "ఉంచు",
+          "కీప్",
+          "Keep your bag here."
+        ],
+        [
+          "put",
+          "పెట్టు",
+          "పుట్",
+          "Put the keys on the table."
+        ],
+        [
+          "find",
+          "వెతికి పట్టు / కనుగొను",
+          "ఫైండ్",
+          "I can't find my glasses."
+        ],
+        [
+          "lose",
+          "పోగొట్టుకో",
+          "లూజ్",
+          "Don't lose your ticket."
+        ],
+        [
+          "carry",
+          "మోయు / తీసుకెళ్ళు",
+          "క్యారీ",
+          "I carry water in my bag."
+        ],
+        [
+          "push",
+          "తోయు",
+          "పుష్",
+          "Push the door."
+        ],
+        [
+          "pull",
+          "లాగు",
+          "పుల్",
+          "Pull the chair closer."
+        ],
+        [
+          "throw",
+          "విసురు / పారేయు",
+          "త్రో",
+          "Don't throw waste on the road."
+        ],
+        [
+          "catch",
+          "పట్టుకో",
+          "క్యాచ్",
+          "Catch the ball!"
+        ],
+        [
+          "cut",
+          "కోయు / కత్తిరించు",
+          "కట్",
+          "Cut the vegetables."
+        ],
+        [
+          "break",
+          "పగలగొట్టు / విరగ్గొట్టు",
+          "బ్రేక్",
+          "Don't break the glass."
+        ],
+        [
+          "repair",
+          "బాగుచేయు / మరమ్మత్తు చేయు",
+          "రిపేర్",
+          "He can repair the fan."
+        ],
+        [
+          "wear",
+          "ధరించు / వేసుకో",
+          "వేర్",
+          "Wear a helmet while riding."
+        ],
+        [
+          "meet",
+          "కలుసుకో",
+          "మీట్",
+          "Let's meet at the station."
+        ],
+        [
+          "live",
+          "నివసించు",
+          "లివ్",
+          "I live in Guntur."
+        ],
+        [
+          "move",
+          "కదులు / మారు",
+          "మూవ్",
+          "We moved to a new house."
+        ],
+        [
+          "turn",
+          "తిరుగు",
+          "టర్న్",
+          "Turn left at the signal."
+        ],
+        [
+          "feel",
+          "అనిపించు / అనుభూతి చెందు",
+          "ఫీల్",
+          "I feel better now."
+        ],
+        [
+          "show",
+          "చూపించు",
+          "షో",
+          "Show me your ticket."
+        ],
+        [
+          "laugh",
+          "నవ్వు",
+          "లాఫ్",
+          "We laughed at his joke."
+        ],
+        [
+          "cry",
+          "ఏడువు",
+          "క్రై",
+          "The baby is crying."
+        ],
+        [
+          "smile",
+          "చిరునవ్వు నవ్వు",
+          "స్మైల్",
+          "Smile for the photo."
+        ],
+        [
+          "agree",
+          "అంగీకరించు",
+          "అగ్రీ",
+          "I agree with you."
+        ],
+        [
+          "believe",
+          "నమ్ము",
+          "బిలీవ్",
+          "I believe in hard work."
+        ],
+        [
+          "explain",
+          "వివరించు",
+          "ఎక్స్‌ప్లెయిన్",
+          "Please explain this again."
+        ],
+        [
+          "check",
+          "సరిచూడు / తనిఖీ చేయు",
+          "చెక్",
+          "Check your answers."
+        ],
+        [
+          "follow",
+          "అనుసరించు",
+          "ఫాలో",
+          "Follow me."
+        ],
+        [
+          "choose",
+          "ఎంచుకో",
+          "చూజ్",
+          "Choose any one colour."
+        ],
+        [
+          "decide",
+          "నిర్ణయించు",
+          "డిసైడ్",
+          "I decided to learn English."
+        ],
+        [
+          "borrow",
+          "అరువు తీసుకో",
+          "బారో",
+          "Can I borrow your pen?"
+        ],
+        [
+          "lend",
+          "అరువు ఇవ్వు",
+          "లెండ్",
+          "Can you lend me a hundred rupees?"
+        ],
+        [
+          "allow",
+          "అనుమతించు",
+          "అలౌ",
+          "Phones are not allowed here."
+        ],
+        [
+          "prepare",
+          "సిద్ధం చేయు",
+          "ప్రిపేర్",
+          "I am preparing for the exam."
+        ],
+        [
+          "fall",
+          "పడిపోవు",
+          "ఫాల్",
+          "Be careful, don't fall."
+        ],
+        [
+          "climb",
+          "ఎక్కు",
+          "క్లైంబ్",
+          "He climbed the hill."
+        ],
+        [
+          "grow",
+          "పెరుగు / పెంచు",
+          "గ్రో",
+          "We grow tomatoes at home."
+        ]
+      ]
+    },
+    {
+      "id": "adjectives",
+      "name": "Describing Words",
+      "nameTe": "విశేషణాలు",
+      "icon": "palette",
+      "words": [
+        [
+          "big",
+          "పెద్ద",
+          "బిగ్",
+          "They live in a big house."
+        ],
+        [
+          "small",
+          "చిన్న",
+          "స్మాల్",
+          "I have a small car."
+        ],
+        [
+          "long",
+          "పొడవైన",
+          "లాంగ్",
+          "She has long hair."
+        ],
+        [
+          "short",
+          "పొట్టి / చిన్న",
+          "షార్ట్",
+          "The meeting was short."
+        ],
+        [
+          "tall",
+          "ఎత్తైన / పొడుగైన",
+          "టాల్",
+          "My brother is very tall."
+        ],
+        [
+          "new",
+          "కొత్త",
+          "న్యూ",
+          "I bought a new phone."
+        ],
+        [
+          "old",
+          "పాత / ముసలి",
+          "ఓల్డ్",
+          "This is an old temple."
+        ],
+        [
+          "young",
+          "యువ / చిన్న వయసు",
+          "యంగ్",
+          "He is young and active."
+        ],
+        [
+          "good",
+          "మంచి",
+          "గుడ్",
+          "You did a good job."
+        ],
+        [
+          "bad",
+          "చెడ్డ",
+          "బ్యాడ్",
+          "Smoking is a bad habit."
+        ],
+        [
+          "hot",
+          "వేడి",
+          "హాట్",
+          "The tea is too hot."
+        ],
+        [
+          "heavy",
+          "బరువైన",
+          "హెవీ",
+          "This box is heavy."
+        ],
+        [
+          "easy",
+          "సులభం",
+          "ఈజీ",
+          "This question is easy."
+        ],
+        [
+          "difficult",
+          "కష్టం",
+          "డిఫికల్ట్",
+          "English grammar is not difficult."
+        ],
+        [
+          "fast",
+          "వేగమైన",
+          "ఫాస్ట్",
+          "This train is very fast."
+        ],
+        [
+          "slow",
+          "నెమ్మదైన",
+          "స్లో",
+          "The internet is slow today."
+        ],
+        [
+          "rich",
+          "ధనవంతుడైన",
+          "రిచ్",
+          "He is a rich businessman."
+        ],
+        [
+          "poor",
+          "పేద",
+          "పూర్",
+          "She helps poor children."
+        ],
+        [
+          "beautiful",
+          "అందమైన",
+          "బ్యూటిఫుల్",
+          "What a beautiful garden!"
+        ],
+        [
+          "ugly",
+          "అందవిహీనమైన",
+          "అగ్లీ",
+          "That building looks ugly."
+        ],
+        [
+          "dirty",
+          "మురికి",
+          "డర్టీ",
+          "Your shirt is dirty."
+        ],
+        [
+          "neat",
+          "చక్కగా / శుభ్రంగా",
+          "నీట్",
+          "Keep your room neat."
+        ],
+        [
+          "empty",
+          "ఖాళీ",
+          "ఎంప్టీ",
+          "The bottle is empty."
+        ],
+        [
+          "busy",
+          "తీరిక లేని",
+          "బిజీ",
+          "I am busy this week."
+        ],
+        [
+          "important",
+          "ముఖ్యమైన",
+          "ఇంపార్టెంట్",
+          "This is an important meeting."
+        ],
+        [
+          "different",
+          "వేరే / భిన్నమైన",
+          "డిఫరెంట్",
+          "This colour is different."
+        ],
+        [
+          "same",
+          "అదే / ఒకే",
+          "సేమ్",
+          "We are in the same class."
+        ],
+        [
+          "right",
+          "సరైన",
+          "రైట్",
+          "Your answer is right."
+        ],
+        [
+          "wrong",
+          "తప్పు",
+          "రాంగ్",
+          "You took the wrong bus."
+        ],
+        [
+          "true",
+          "నిజమైన",
+          "ట్రూ",
+          "Is it true?"
+        ],
+        [
+          "clear",
+          "స్పష్టమైన",
+          "క్లియర్",
+          "Your voice is very clear."
+        ],
+        [
+          "loud",
+          "గట్టిగా (పెద్ద శబ్దం)",
+          "లౌడ్",
+          "The music is too loud."
+        ],
+        [
+          "quiet",
+          "నిశ్శబ్దమైన",
+          "క్వైట్",
+          "Please be quiet in the library."
+        ],
+        [
+          "honest",
+          "నిజాయితీగల",
+          "ఆనెస్ట్",
+          "He is an honest man."
+        ],
+        [
+          "kind",
+          "దయగల",
+          "కైండ్",
+          "She is very kind to everyone."
+        ],
+        [
+          "polite",
+          "మర్యాదగల",
+          "పొలైట్",
+          "Always be polite to customers."
+        ],
+        [
+          "rude",
+          "అమర్యాదగా",
+          "రూడ్",
+          "Don't be rude to elders."
+        ],
+        [
+          "lazy",
+          "సోమరి",
+          "లేజీ",
+          "Don't be lazy, get up!"
+        ],
+        [
+          "smart",
+          "తెలివైన / చురుకైన",
+          "స్మార్ట్",
+          "She is a smart student."
+        ],
+        [
+          "intelligent",
+          "మేధావి / తెలివైన",
+          "ఇంటెలిజెంట్",
+          "He is very intelligent."
+        ],
+        [
+          "strong",
+          "బలమైన",
+          "స్ట్రాంగ్",
+          "He is strong enough to lift it."
+        ],
+        [
+          "soft",
+          "మెత్తని",
+          "సాఫ్ట్",
+          "This pillow is soft."
+        ],
+        [
+          "hard",
+          "గట్టి",
+          "హార్డ్",
+          "This bed is too hard."
+        ],
+        [
+          "wet",
+          "తడి",
+          "వెట్",
+          "My clothes are wet."
+        ],
+        [
+          "dry",
+          "పొడి",
+          "డ్రై",
+          "Keep the floor dry."
+        ],
+        [
+          "deep",
+          "లోతైన",
+          "డీప్",
+          "This well is very deep."
+        ],
+        [
+          "wide",
+          "వెడల్పైన",
+          "వైడ్",
+          "The road is wide."
+        ],
+        [
+          "narrow",
+          "ఇరుకైన",
+          "నారో",
+          "The lane is very narrow."
+        ],
+        [
+          "near",
+          "దగ్గర",
+          "నియర్",
+          "The bank is near my house."
+        ],
+        [
+          "far",
+          "దూరం",
+          "ఫార్",
+          "The station is not far."
+        ],
+        [
+          "famous",
+          "ప్రసిద్ధి చెందిన",
+          "ఫేమస్",
+          "Tirupati is famous for its temple."
+        ],
+        [
+          "useful",
+          "ఉపయోగకరమైన",
+          "యూస్‌ఫుల్",
+          "This app is very useful."
+        ],
+        [
+          "dangerous",
+          "ప్రమాదకరమైన",
+          "డేంజరస్",
+          "Driving fast is dangerous."
+        ],
+        [
+          "simple",
+          "సరళమైన",
+          "సింపుల్",
+          "The rules are simple."
+        ],
+        [
+          "correct",
+          "సరైన",
+          "కరెక్ట్",
+          "Your spelling is correct."
+        ]
+      ]
+    },
+    {
+      "id": "numbers",
+      "name": "Numbers & Time",
+      "nameTe": "సంఖ్యలు & సమయం",
+      "icon": "schedule",
+      "words": [
+        [
+          "zero",
+          "సున్నా",
+          "జీరో",
+          "Write zero before the number."
+        ],
+        [
+          "one",
+          "ఒకటి",
+          "వన్",
+          "I have one brother."
+        ],
+        [
+          "two",
+          "రెండు",
+          "టూ",
+          "Two tickets, please."
+        ],
+        [
+          "three",
+          "మూడు",
+          "త్రీ",
+          "We have three children."
+        ],
+        [
+          "four",
+          "నాలుగు",
+          "ఫోర్",
+          "The shop closes at four."
+        ],
+        [
+          "five",
+          "ఐదు",
+          "ఫైవ్",
+          "Give me five minutes."
+        ],
+        [
+          "six",
+          "ఆరు",
+          "సిక్స్",
+          "I wake up at six."
+        ],
+        [
+          "seven",
+          "ఏడు",
+          "సెవెన్",
+          "A week has seven days."
+        ],
+        [
+          "eight",
+          "ఎనిమిది",
+          "ఎయిట్",
+          "Office starts at eight."
+        ],
+        [
+          "nine",
+          "తొమ్మిది",
+          "నైన్",
+          "My son is nine years old."
+        ],
+        [
+          "ten",
+          "పది",
+          "టెన్",
+          "It costs ten rupees."
+        ],
+        [
+          "twenty",
+          "ఇరవై",
+          "ట్వెంటీ",
+          "I am twenty years old."
+        ],
+        [
+          "fifty",
+          "యాభై",
+          "ఫిఫ్టీ",
+          "Fifty people came to the party."
+        ],
+        [
+          "hundred",
+          "వంద",
+          "హండ్రెడ్",
+          "Give me a hundred rupee note."
+        ],
+        [
+          "thousand",
+          "వెయ్యి",
+          "థౌజండ్",
+          "The phone costs ten thousand rupees."
+        ],
+        [
+          "lakh",
+          "లక్ష",
+          "లాఖ్",
+          "He bought a bike for one lakh rupees."
+        ],
+        [
+          "crore",
+          "కోటి",
+          "క్రోర్",
+          "The project costs five crore rupees."
+        ],
+        [
+          "first",
+          "మొదటి",
+          "ఫస్ట్",
+          "This is my first job."
+        ],
+        [
+          "second",
+          "రెండవ / క్షణం",
+          "సెకండ్",
+          "Wait a second."
+        ],
+        [
+          "third",
+          "మూడవ",
+          "థర్డ్",
+          "She came third in the race."
+        ],
+        [
+          "dozen",
+          "డజను (పన్నెండు)",
+          "డజన్",
+          "Buy a dozen bananas."
+        ],
+        [
+          "pair",
+          "జత",
+          "పెయిర్",
+          "I bought a pair of shoes."
+        ],
+        [
+          "Monday",
+          "సోమవారం",
+          "మండే",
+          "The shop is closed on Monday."
+        ],
+        [
+          "Tuesday",
+          "మంగళవారం",
+          "ట్యూస్‌డే",
+          "I have a meeting on Tuesday."
+        ],
+        [
+          "Wednesday",
+          "బుధవారం",
+          "వెన్స్‌డే",
+          "The exam is on Wednesday."
+        ],
+        [
+          "Thursday",
+          "గురువారం",
+          "థర్స్‌డే",
+          "We go to the temple on Thursday."
+        ],
+        [
+          "Friday",
+          "శుక్రవారం",
+          "ఫ్రైడే",
+          "New movies release on Friday."
+        ],
+        [
+          "Saturday",
+          "శనివారం",
+          "శాటర్‌డే",
+          "We work half day on Saturday."
+        ],
+        [
+          "Sunday",
+          "ఆదివారం",
+          "సండే",
+          "Sunday is a holiday."
+        ],
+        [
+          "January",
+          "జనవరి",
+          "జనవరి",
+          "Sankranti comes in January."
+        ],
+        [
+          "December",
+          "డిసెంబర్",
+          "డిసెంబర్",
+          "Christmas is in December."
+        ],
+        [
+          "month",
+          "నెల",
+          "మంత్",
+          "My salary comes at the end of the month."
+        ],
+        [
+          "year",
+          "సంవత్సరం",
+          "ఇయర్",
+          "Happy new year!"
+        ],
+        [
+          "hour",
+          "గంట",
+          "అవర్",
+          "The journey takes one hour."
+        ],
+        [
+          "minute",
+          "నిమిషం",
+          "మినిట్",
+          "I will be there in ten minutes."
+        ],
+        [
+          "time",
+          "సమయం",
+          "టైమ్",
+          "What time is it?"
+        ],
+        [
+          "date",
+          "తేదీ",
+          "డేట్",
+          "What is the date today?"
+        ],
+        [
+          "calendar",
+          "క్యాలెండర్",
+          "క్యాలెండర్",
+          "Mark the date on the calendar."
+        ],
+        [
+          "o'clock",
+          "గంటలకు",
+          "ఓ క్లాక్",
+          "The bus leaves at five o'clock."
+        ],
+        [
+          "quarter past",
+          "గంట దాటి పావు గంట",
+          "క్వార్టర్ పాస్ట్",
+          "It is quarter past two."
+        ],
+        [
+          "half past",
+          "గంట దాటి అరగంట",
+          "హాఫ్ పాస్ట్",
+          "The class starts at half past nine."
+        ],
+        [
+          "weekend",
+          "వారాంతం",
+          "వీకెండ్",
+          "What are your plans for the weekend?"
+        ],
+        [
+          "midnight",
+          "అర్ధరాత్రి",
+          "మిడ్‌నైట్",
+          "The train arrives at midnight."
+        ],
+        [
+          "noon",
+          "మధ్యాహ్నం పన్నెండు గంటలు",
+          "నూన్",
+          "Let's meet at noon."
+        ],
+        [
+          "day after tomorrow",
+          "ఎల్లుండి",
+          "డే ఆఫ్టర్ టుమారో",
+          "I will leave the day after tomorrow."
+        ],
+        [
+          "day before yesterday",
+          "మొన్న",
+          "డే బిఫోర్ యెస్టర్‌డే",
+          "He came the day before yesterday."
+        ],
+        [
+          "age",
+          "వయస్సు",
+          "ఏజ్",
+          "What is your age?"
+        ],
+        [
+          "percent",
+          "శాతం",
+          "పర్సెంట్",
+          "I scored ninety percent."
+        ],
+        [
+          "number",
+          "సంఖ్య (నంబర్)",
+          "నంబర్",
+          "What is your phone number?"
+        ]
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home & Household",
+      "nameTe": "ఇల్లు & గృహోపకరణాలు",
+      "icon": "home",
+      "words": [
+        [
+          "kitchen",
+          "వంటగది",
+          "కిచెన్",
+          "My mother is in the kitchen."
+        ],
+        [
+          "bedroom",
+          "పడకగది",
+          "బెడ్‌రూమ్",
+          "Our house has two bedrooms."
+        ],
+        [
+          "bathroom",
+          "స్నానాల గది",
+          "బాత్‌రూమ్",
+          "The bathroom is on the left."
+        ],
+        [
+          "living room",
+          "హాలు / కూర్చునే గది",
+          "లివింగ్ రూమ్",
+          "The guests are in the living room."
+        ],
+        [
+          "balcony",
+          "బాల్కనీ",
+          "బాల్కనీ",
+          "We dry clothes on the balcony."
+        ],
+        [
+          "roof",
+          "పైకప్పు / డాబా",
+          "రూఫ్",
+          "We sleep on the roof in summer."
+        ],
+        [
+          "wall",
+          "గోడ",
+          "వాల్",
+          "Hang the photo on the wall."
+        ],
+        [
+          "floor",
+          "నేల",
+          "ఫ్లోర్",
+          "Don't sit on the wet floor."
+        ],
+        [
+          "stairs",
+          "మెట్లు",
+          "స్టెయిర్స్",
+          "Take the stairs, the lift is not working."
+        ],
+        [
+          "lift",
+          "లిఫ్ట్",
+          "లిఫ్ట్",
+          "Our apartment has a lift."
+        ],
+        [
+          "gate",
+          "గేటు / ద్వారం",
+          "గేట్",
+          "Please close the gate."
+        ],
+        [
+          "garden",
+          "తోట",
+          "గార్డెన్",
+          "We grow flowers in our garden."
+        ],
+        [
+          "pillow",
+          "దిండు",
+          "పిల్లో",
+          "I need a soft pillow."
+        ],
+        [
+          "blanket",
+          "కంబళి / రగ్గు",
+          "బ్లాంకెట్",
+          "It's cold, take a blanket."
+        ],
+        [
+          "bedsheet",
+          "పక్క దుప్పటి",
+          "బెడ్‌షీట్",
+          "Change the bedsheet every week."
+        ],
+        [
+          "mattress",
+          "పరుపు",
+          "మ్యాట్రెస్",
+          "This mattress is very comfortable."
+        ],
+        [
+          "cupboard",
+          "అల్మరా",
+          "కబోర్డ్",
+          "Keep your clothes in the cupboard."
+        ],
+        [
+          "shelf",
+          "అర (షెల్ఫ్)",
+          "షెల్ఫ్",
+          "Put the books on the shelf."
+        ],
+        [
+          "sofa",
+          "సోఫా",
+          "సోఫా",
+          "Sit on the sofa."
+        ],
+        [
+          "television",
+          "టెలివిజన్ (టీవీ)",
+          "టెలివిజన్",
+          "Switch off the television."
+        ],
+        [
+          "fridge",
+          "ఫ్రిజ్",
+          "ఫ్రిజ్",
+          "Keep the milk in the fridge."
+        ],
+        [
+          "washing machine",
+          "బట్టలు ఉతికే యంత్రం",
+          "వాషింగ్ మెషిన్",
+          "Put the clothes in the washing machine."
+        ],
+        [
+          "stove",
+          "పొయ్యి",
+          "స్టవ్",
+          "Turn off the stove."
+        ],
+        [
+          "gas cylinder",
+          "గ్యాస్ సిలిండర్",
+          "గ్యాస్ సిలిండర్",
+          "Book a new gas cylinder."
+        ],
+        [
+          "pressure cooker",
+          "ప్రెషర్ కుక్కర్",
+          "ప్రెషర్ కుక్కర్",
+          "Cook the rice in the pressure cooker."
+        ],
+        [
+          "vessel",
+          "గిన్నె / పాత్ర",
+          "వెసెల్",
+          "Wash the vessels after dinner."
+        ],
+        [
+          "knife",
+          "కత్తి",
+          "నైఫ్",
+          "Be careful with the knife."
+        ],
+        [
+          "broom",
+          "చీపురు",
+          "బ్రూమ్",
+          "Sweep the floor with the broom."
+        ],
+        [
+          "dustbin",
+          "చెత్త బుట్ట",
+          "డస్ట్‌బిన్",
+          "Throw the waste in the dustbin."
+        ],
+        [
+          "tap",
+          "కుళాయి",
+          "ట్యాప్",
+          "Close the tap after use."
+        ],
+        [
+          "switch",
+          "స్విచ్",
+          "స్విచ్",
+          "The switch is near the door."
+        ],
+        [
+          "plug",
+          "ప్లగ్",
+          "ప్లగ్",
+          "Remove the plug after charging."
+        ],
+        [
+          "bulb",
+          "బల్బు",
+          "బల్బ్",
+          "The bulb has fused."
+        ],
+        [
+          "curtain",
+          "తెర",
+          "కర్టెన్",
+          "Open the curtains."
+        ],
+        [
+          "rent",
+          "అద్దె",
+          "రెంట్",
+          "The rent is ten thousand a month."
+        ],
+        [
+          "landlord",
+          "ఇంటి యజమాని",
+          "ల్యాండ్‌లార్డ్",
+          "The landlord increased the rent."
+        ],
+        [
+          "tenant",
+          "అద్దెకుండేవారు",
+          "టెనెంట్",
+          "The new tenant moves in tomorrow."
+        ],
+        [
+          "flat",
+          "ఫ్లాట్ (అపార్ట్‌మెంట్ ఇల్లు)",
+          "ఫ్లాట్",
+          "They bought a flat in Hyderabad."
+        ],
+        [
+          "electricity",
+          "విద్యుత్ / కరెంటు",
+          "ఎలక్ట్రిసిటీ",
+          "There is no electricity since morning."
+        ],
+        [
+          "housework",
+          "ఇంటి పని",
+          "హౌస్‌వర్క్",
+          "We share the housework."
+        ]
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "nameTe": "విద్య",
+      "icon": "school",
+      "words": [
+        [
+          "school",
+          "పాఠశాల",
+          "స్కూల్",
+          "My son goes to school."
+        ],
+        [
+          "college",
+          "కళాశాల",
+          "కాలేజ్",
+          "She studies in a degree college."
+        ],
+        [
+          "university",
+          "విశ్వవిద్యాలయం",
+          "యూనివర్సిటీ",
+          "He studied at Andhra University."
+        ],
+        [
+          "student",
+          "విద్యార్థి",
+          "స్టూడెంట్",
+          "I am a student."
+        ],
+        [
+          "teacher",
+          "ఉపాధ్యాయుడు",
+          "టీచర్",
+          "Our teacher is very kind."
+        ],
+        [
+          "class",
+          "తరగతి",
+          "క్లాస్",
+          "Which class are you in?"
+        ],
+        [
+          "classroom",
+          "తరగతి గది",
+          "క్లాస్‌రూమ్",
+          "The classroom is clean."
+        ],
+        [
+          "lesson",
+          "పాఠం",
+          "లెసన్",
+          "Today's lesson is about verbs."
+        ],
+        [
+          "subject",
+          "సబ్జెక్టు / విషయం",
+          "సబ్జెక్ట్",
+          "My favourite subject is science."
+        ],
+        [
+          "exam",
+          "పరీక్ష",
+          "ఎగ్జామ్",
+          "My exams start next week."
+        ],
+        [
+          "marks",
+          "మార్కులు",
+          "మార్క్స్",
+          "I got good marks in English."
+        ],
+        [
+          "result",
+          "ఫలితం",
+          "రిజల్ట్",
+          "The results will come tomorrow."
+        ],
+        [
+          "pass",
+          "ఉత్తీర్ణత సాధించు (పాస్)",
+          "పాస్",
+          "I passed the exam."
+        ],
+        [
+          "fail",
+          "అనుత్తీర్ణత (ఫెయిల్)",
+          "ఫెయిల్",
+          "Don't worry if you fail once."
+        ],
+        [
+          "homework",
+          "ఇంటి పని (హోంవర్క్)",
+          "హోమ్‌వర్క్",
+          "Finish your homework."
+        ],
+        [
+          "notebook",
+          "నోటు పుస్తకం",
+          "నోట్‌బుక్",
+          "Write it in your notebook."
+        ],
+        [
+          "pen",
+          "పెన్ / కలం",
+          "పెన్",
+          "Can I borrow your pen?"
+        ],
+        [
+          "pencil",
+          "పెన్సిల్",
+          "పెన్సిల్",
+          "Sharpen your pencil."
+        ],
+        [
+          "eraser",
+          "రబ్బరు",
+          "ఇరేజర్",
+          "I need an eraser."
+        ],
+        [
+          "blackboard",
+          "నల్లబల్ల",
+          "బ్లాక్‌బోర్డ్",
+          "The teacher wrote on the blackboard."
+        ],
+        [
+          "question",
+          "ప్రశ్న",
+          "క్వశ్చన్",
+          "Can I ask a question?"
+        ],
+        [
+          "syllabus",
+          "పాఠ్యప్రణాళిక",
+          "సిలబస్",
+          "The syllabus is very big."
+        ],
+        [
+          "fees",
+          "రుసుము (ఫీజు)",
+          "ఫీజ్",
+          "The school fees are high."
+        ],
+        [
+          "scholarship",
+          "ఉపకార వేతనం",
+          "స్కాలర్‌షిప్",
+          "She got a scholarship."
+        ],
+        [
+          "hostel",
+          "వసతి గృహం (హాస్టల్)",
+          "హాస్టల్",
+          "I stay in the college hostel."
+        ],
+        [
+          "principal",
+          "ప్రధానోపాధ్యాయుడు",
+          "ప్రిన్సిపల్",
+          "The principal called a meeting."
+        ],
+        [
+          "library",
+          "గ్రంథాలయం",
+          "లైబ్రరీ",
+          "I borrow books from the library."
+        ],
+        [
+          "study",
+          "చదువుకో",
+          "స్టడీ",
+          "I study for two hours every day."
+        ],
+        [
+          "practice",
+          "సాధన",
+          "ప్రాక్టీస్",
+          "Practice makes perfect."
+        ],
+        [
+          "revision",
+          "పునశ్చరణ",
+          "రివిజన్",
+          "Do revision before the exam."
+        ],
+        [
+          "semester",
+          "సెమిస్టర్",
+          "సెమిస్టర్",
+          "The semester ends in May."
+        ],
+        [
+          "uniform",
+          "ఏకరూప దుస్తులు (యూనిఫాం)",
+          "యూనిఫామ్",
+          "Wear your school uniform."
+        ],
+        [
+          "spelling",
+          "అక్షర క్రమం (స్పెల్లింగ్)",
+          "స్పెల్లింగ్",
+          "Check the spelling."
+        ],
+        [
+          "meaning",
+          "అర్థం",
+          "మీనింగ్",
+          "What is the meaning of this word?"
+        ],
+        [
+          "word",
+          "పదం",
+          "వర్డ్",
+          "Learn five new words every day."
+        ],
+        [
+          "sentence",
+          "వాక్యం",
+          "సెంటెన్స్",
+          "Make a sentence with this word."
+        ],
+        [
+          "grammar",
+          "వ్యాకరణం",
+          "గ్రామర్",
+          "Grammar helps you speak correctly."
+        ],
+        [
+          "dictionary",
+          "నిఘంటువు",
+          "డిక్షనరీ",
+          "Look up the word in the dictionary."
+        ],
+        [
+          "knowledge",
+          "జ్ఞానం",
+          "నాలెడ్జ్",
+          "Reading increases knowledge."
+        ],
+        [
+          "education",
+          "విద్య",
+          "ఎడ్యుకేషన్",
+          "Education is very important."
+        ]
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Nature & Weather",
+      "nameTe": "ప్రకృతి & వాతావరణం",
+      "icon": "park",
+      "words": [
+        [
+          "sun",
+          "సూర్యుడు",
+          "సన్",
+          "The sun rises in the east."
+        ],
+        [
+          "moon",
+          "చంద్రుడు",
+          "మూన్",
+          "The moon is bright tonight."
+        ],
+        [
+          "star",
+          "నక్షత్రం",
+          "స్టార్",
+          "I can see many stars."
+        ],
+        [
+          "sky",
+          "ఆకాశం",
+          "స్కై",
+          "The sky is blue."
+        ],
+        [
+          "cloud",
+          "మేఘం",
+          "క్లౌడ్",
+          "Dark clouds mean rain."
+        ],
+        [
+          "rain",
+          "వర్షం",
+          "రెయిన్",
+          "It is raining heavily."
+        ],
+        [
+          "wind",
+          "గాలి",
+          "విండ్",
+          "The wind is strong today."
+        ],
+        [
+          "storm",
+          "గాలివాన",
+          "స్టార్మ్",
+          "A storm is coming."
+        ],
+        [
+          "cyclone",
+          "తుఫాను",
+          "సైక్లోన్",
+          "The cyclone hit the coast."
+        ],
+        [
+          "thunder",
+          "ఉరుము",
+          "థండర్",
+          "I heard thunder last night."
+        ],
+        [
+          "lightning",
+          "మెరుపు",
+          "లైట్నింగ్",
+          "Stay inside during lightning."
+        ],
+        [
+          "weather",
+          "వాతావరణం",
+          "వెదర్",
+          "The weather is pleasant today."
+        ],
+        [
+          "summer",
+          "వేసవి కాలం",
+          "సమ్మర్",
+          "Summer is very hot in Vijayawada."
+        ],
+        [
+          "winter",
+          "శీతాకాలం",
+          "వింటర్",
+          "I like winter mornings."
+        ],
+        [
+          "rainy season",
+          "వర్షాకాలం",
+          "రెయినీ సీజన్",
+          "Farmers wait for the rainy season."
+        ],
+        [
+          "season",
+          "ఋతువు / కాలం",
+          "సీజన్",
+          "Which season do you like?"
+        ],
+        [
+          "sunny",
+          "ఎండగా",
+          "సన్నీ",
+          "It is a sunny day."
+        ],
+        [
+          "humid",
+          "ఉక్కగా (తేమగా)",
+          "హ్యూమిడ్",
+          "It is very humid in Chennai."
+        ],
+        [
+          "fog",
+          "పొగమంచు",
+          "ఫాగ్",
+          "There is thick fog this morning."
+        ],
+        [
+          "tree",
+          "చెట్టు",
+          "ట్రీ",
+          "Plant a tree."
+        ],
+        [
+          "flower",
+          "పువ్వు",
+          "ఫ్లవర్",
+          "This flower smells nice."
+        ],
+        [
+          "leaf",
+          "ఆకు",
+          "లీఫ్",
+          "A leaf fell from the tree."
+        ],
+        [
+          "plant",
+          "మొక్క",
+          "ప్లాంట్",
+          "Water the plants daily."
+        ],
+        [
+          "grass",
+          "గడ్డి",
+          "గ్రాస్",
+          "Don't walk on the grass."
+        ],
+        [
+          "forest",
+          "అడవి",
+          "ఫారెస్ట్",
+          "Tigers live in the forest."
+        ],
+        [
+          "river",
+          "నది",
+          "రివర్",
+          "The Godavari is a big river."
+        ],
+        [
+          "sea",
+          "సముద్రం",
+          "సీ",
+          "We went to the sea at Vizag."
+        ],
+        [
+          "beach",
+          "సముద్ర తీరం",
+          "బీచ్",
+          "Let's walk on the beach."
+        ],
+        [
+          "mountain",
+          "పర్వతం",
+          "మౌంటెన్",
+          "Tirumala is on a mountain."
+        ],
+        [
+          "hill",
+          "కొండ",
+          "హిల్",
+          "There is a temple on the hill."
+        ],
+        [
+          "lake",
+          "సరస్సు",
+          "లేక్",
+          "Hussain Sagar is a famous lake."
+        ],
+        [
+          "sand",
+          "ఇసుక",
+          "సాండ్",
+          "Children are playing in the sand."
+        ],
+        [
+          "stone",
+          "రాయి",
+          "స్టోన్",
+          "Don't throw stones."
+        ],
+        [
+          "soil",
+          "మట్టి",
+          "సాయిల్",
+          "This soil is good for farming."
+        ],
+        [
+          "field",
+          "పొలం",
+          "ఫీల్డ్",
+          "Farmers work in the fields."
+        ],
+        [
+          "village",
+          "పల్లెటూరు / గ్రామం",
+          "విలేజ్",
+          "My grandparents live in a village."
+        ],
+        [
+          "environment",
+          "పర్యావరణం",
+          "ఎన్విరాన్‌మెంట్",
+          "Protect the environment."
+        ],
+        [
+          "pollution",
+          "కాలుష్యం",
+          "పొల్యూషన్",
+          "Air pollution is increasing."
+        ],
+        [
+          "earth",
+          "భూమి",
+          "ఎర్త్",
+          "The earth goes around the sun."
+        ],
+        [
+          "fire",
+          "నిప్పు / అగ్ని",
+          "ఫైర్",
+          "Keep children away from fire."
+        ]
+      ]
+    },
+    {
+      "id": "body",
+      "name": "Body Parts",
+      "nameTe": "శరీర భాగాలు",
+      "icon": "accessibility_new",
+      "words": [
+        [
+          "head",
+          "తల",
+          "హెడ్",
+          "He nodded his head."
+        ],
+        [
+          "hair",
+          "జుట్టు",
+          "హెయిర్",
+          "She has long black hair."
+        ],
+        [
+          "face",
+          "ముఖం",
+          "ఫేస్",
+          "Wash your face."
+        ],
+        [
+          "eye",
+          "కన్ను",
+          "ఐ",
+          "Something went into my eye."
+        ],
+        [
+          "ear",
+          "చెవి",
+          "ఇయర్",
+          "My ear is paining."
+        ],
+        [
+          "nose",
+          "ముక్కు",
+          "నోస్",
+          "My nose is blocked."
+        ],
+        [
+          "mouth",
+          "నోరు",
+          "మౌత్",
+          "Close your mouth while chewing."
+        ],
+        [
+          "lips",
+          "పెదవులు",
+          "లిప్స్",
+          "My lips are dry in winter."
+        ],
+        [
+          "tooth",
+          "పన్ను",
+          "టూత్",
+          "I have a broken tooth."
+        ],
+        [
+          "tongue",
+          "నాలుక",
+          "టంగ్",
+          "Show me your tongue."
+        ],
+        [
+          "neck",
+          "మెడ",
+          "నెక్",
+          "I have pain in my neck."
+        ],
+        [
+          "shoulder",
+          "భుజం",
+          "షోల్డర్",
+          "He carried the bag on his shoulder."
+        ],
+        [
+          "hand",
+          "చెయ్యి",
+          "హ్యాండ్",
+          "Raise your hand."
+        ],
+        [
+          "finger",
+          "వేలు",
+          "ఫింగర్",
+          "I cut my finger."
+        ],
+        [
+          "nail",
+          "గోరు",
+          "నెయిల్",
+          "Cut your nails every week."
+        ],
+        [
+          "arm",
+          "చేయి (భుజం నుండి మణికట్టు వరకు)",
+          "ఆర్మ్",
+          "He broke his arm."
+        ],
+        [
+          "elbow",
+          "మోచేయి",
+          "ఎల్బో",
+          "I hurt my elbow."
+        ],
+        [
+          "wrist",
+          "మణికట్టు",
+          "రిస్ట్",
+          "She wears a watch on her wrist."
+        ],
+        [
+          "chest",
+          "ఛాతీ",
+          "చెస్ట్",
+          "I have chest pain."
+        ],
+        [
+          "back",
+          "వీపు",
+          "బ్యాక్",
+          "My back is paining."
+        ],
+        [
+          "stomach",
+          "పొట్ట / కడుపు",
+          "స్టమక్",
+          "My stomach is full."
+        ],
+        [
+          "leg",
+          "కాలు",
+          "లెగ్",
+          "My leg is paining after the walk."
+        ],
+        [
+          "knee",
+          "మోకాలు",
+          "నీ",
+          "My knee hurts when I climb stairs."
+        ],
+        [
+          "foot",
+          "పాదం",
+          "ఫుట్",
+          "My foot is swollen."
+        ],
+        [
+          "toe",
+          "కాలి వేలు",
+          "టో",
+          "I hurt my toe."
+        ],
+        [
+          "heel",
+          "మడమ",
+          "హీల్",
+          "My heel is cracked."
+        ],
+        [
+          "skin",
+          "చర్మం",
+          "స్కిన్",
+          "Use sunscreen to protect your skin."
+        ],
+        [
+          "bone",
+          "ఎముక",
+          "బోన్",
+          "He has a broken bone."
+        ],
+        [
+          "heart",
+          "గుండె",
+          "హార్ట్",
+          "Exercise is good for your heart."
+        ],
+        [
+          "brain",
+          "మెదడు",
+          "బ్రెయిన్",
+          "The brain controls the body."
+        ],
+        [
+          "lungs",
+          "ఊపిరితిత్తులు",
+          "లంగ్స్",
+          "Smoking damages the lungs."
+        ],
+        [
+          "cheek",
+          "చెంప",
+          "చీక్",
+          "The baby has round cheeks."
+        ],
+        [
+          "forehead",
+          "నుదురు",
+          "ఫోర్‌హెడ్",
+          "She has a bindi on her forehead."
+        ],
+        [
+          "eyebrow",
+          "కనుబొమ్మ",
+          "ఐబ్రో",
+          "He raised his eyebrows."
+        ],
+        [
+          "throat",
+          "గొంతు",
+          "త్రోట్",
+          "I have a sore throat."
+        ],
+        [
+          "thumb",
+          "బొటనవేలు",
+          "థంబ్",
+          "Put your thumb impression here."
+        ],
+        [
+          "waist",
+          "నడుము",
+          "వెయిస్ట్",
+          "Tie the belt around your waist."
+        ],
+        [
+          "beard",
+          "గడ్డం",
+          "బియర్డ్",
+          "My father has a beard."
+        ]
+      ]
+    },
+    {
+      "id": "places",
+      "name": "Places in Town",
+      "nameTe": "ఊరిలో ప్రదేశాలు",
+      "icon": "location_city",
+      "words": [
+        [
+          "temple",
+          "గుడి / దేవాలయం",
+          "టెంపుల్",
+          "We visit the temple every Friday."
+        ],
+        [
+          "church",
+          "చర్చి",
+          "చర్చ్",
+          "The church is near the market."
+        ],
+        [
+          "mosque",
+          "మసీదు",
+          "మాస్క్",
+          "There is a mosque on this street."
+        ],
+        [
+          "post office",
+          "తపాలా కార్యాలయం",
+          "పోస్ట్ ఆఫీస్",
+          "Send the letter from the post office."
+        ],
+        [
+          "police station",
+          "పోలీస్ స్టేషన్ (ఠాణా)",
+          "పోలీస్ స్టేషన్",
+          "He went to the police station to complain."
+        ],
+        [
+          "park",
+          "ఉద్యానవనం (పార్క్)",
+          "పార్క్",
+          "Children play in the park."
+        ],
+        [
+          "cinema hall",
+          "సినిమా హాలు",
+          "సినిమా హాల్",
+          "Let's meet at the cinema hall."
+        ],
+        [
+          "restaurant",
+          "భోజనశాల (రెస్టారెంట్)",
+          "రెస్టారెంట్",
+          "This restaurant serves good biryani."
+        ],
+        [
+          "bakery",
+          "బేకరీ",
+          "బేకరీ",
+          "Buy bread from the bakery."
+        ],
+        [
+          "petrol bunk",
+          "పెట్రోల్ బంక్",
+          "పెట్రోల్ బంక్",
+          "Is there a petrol bunk nearby?"
+        ],
+        [
+          "bus stand",
+          "బస్ స్టాండ్ (బస్సు ప్రాంగణం)",
+          "బస్ స్టాండ్",
+          "The bus stand is very crowded."
+        ],
+        [
+          "vegetable market",
+          "కూరగాయల మార్కెట్",
+          "వెజిటబుల్ మార్కెట్",
+          "The vegetable market opens early."
+        ],
+        [
+          "municipal office",
+          "పురపాలక కార్యాలయం",
+          "మునిసిపల్ ఆఫీస్",
+          "Pay the house tax at the municipal office."
+        ],
+        [
+          "court",
+          "న్యాయస్థానం (కోర్టు)",
+          "కోర్ట్",
+          "The case is in court."
+        ],
+        [
+          "stadium",
+          "క్రీడా మైదానం (స్టేడియం)",
+          "స్టేడియం",
+          "The match is at the stadium."
+        ],
+        [
+          "playground",
+          "ఆట స్థలం",
+          "ప్లేగ్రౌండ్",
+          "The children are in the playground."
+        ],
+        [
+          "gym",
+          "వ్యాయామశాల (జిమ్)",
+          "జిమ్",
+          "I go to the gym every morning."
+        ],
+        [
+          "salon",
+          "క్షౌరశాల (సెలూన్)",
+          "సెలూన్",
+          "I need a haircut, let's go to the salon."
+        ],
+        [
+          "tailor shop",
+          "దర్జీ దుకాణం",
+          "టెయిలర్ షాప్",
+          "Give the cloth to the tailor shop."
+        ],
+        [
+          "street",
+          "వీధి",
+          "స్ట్రీట్",
+          "I live on this street."
+        ],
+        [
+          "lane",
+          "సందు",
+          "లేన్",
+          "Turn into the second lane."
+        ],
+        [
+          "corner",
+          "మూల",
+          "కార్నర్",
+          "The shop is at the corner."
+        ],
+        [
+          "junction",
+          "కూడలి",
+          "జంక్షన్",
+          "Wait at the junction."
+        ],
+        [
+          "traffic signal",
+          "ట్రాఫిక్ సిగ్నల్",
+          "ట్రాఫిక్ సిగ్నల్",
+          "Turn right at the traffic signal."
+        ],
+        [
+          "bridge",
+          "వంతెన",
+          "బ్రిడ్జ్",
+          "The bridge is over the river."
+        ],
+        [
+          "city",
+          "నగరం",
+          "సిటీ",
+          "Hyderabad is a big city."
+        ],
+        [
+          "town",
+          "పట్టణం",
+          "టౌన్",
+          "I grew up in a small town."
+        ],
+        [
+          "area",
+          "ప్రాంతం",
+          "ఏరియా",
+          "This area is very safe."
+        ],
+        [
+          "colony",
+          "కాలనీ",
+          "కాలనీ",
+          "We live in a new colony."
+        ],
+        [
+          "address",
+          "చిరునామా",
+          "అడ్రస్",
+          "What is your address?"
+        ],
+        [
+          "landmark",
+          "గుర్తు ప్రదేశం (ల్యాండ్‌మార్క్)",
+          "ల్యాండ్‌మార్క్",
+          "The clock tower is a famous landmark."
+        ],
+        [
+          "opposite",
+          "ఎదురుగా",
+          "ఆపోజిట్",
+          "The bank is opposite the school."
+        ],
+        [
+          "next to",
+          "పక్కనే",
+          "నెక్స్ట్ టు",
+          "The bakery is next to the post office."
+        ],
+        [
+          "behind",
+          "వెనుక",
+          "బిహైండ్",
+          "The parking is behind the building."
+        ],
+        [
+          "in front of",
+          "ముందు",
+          "ఇన్ ఫ్రంట్ ఆఫ్",
+          "Stop in front of the gate."
+        ],
+        [
+          "between",
+          "మధ్యలో",
+          "బిట్వీన్",
+          "The shop is between the bank and the temple."
+        ],
+        [
+          "building",
+          "భవనం",
+          "బిల్డింగ్",
+          "Our office is in a tall building."
+        ],
+        [
+          "parking",
+          "వాహనాల నిలుపుదల స్థలం (పార్కింగ్)",
+          "పార్కింగ్",
+          "Is there parking here?"
+        ],
+        [
+          "factory",
+          "కర్మాగారం",
+          "ఫ్యాక్టరీ",
+          "He works in a factory."
+        ],
+        [
+          "zoo",
+          "జంతు ప్రదర్శనశాల",
+          "జూ",
+          "We went to the zoo on Sunday."
+        ],
+        [
+          "museum",
+          "సంగ్రహాలయం (మ్యూజియం)",
+          "మ్యూజియం",
+          "Salar Jung Museum is in Hyderabad."
+        ]
+      ]
+    },
+    {
+      "id": "clothes",
+      "name": "Clothes",
+      "nameTe": "దుస్తులు",
+      "icon": "checkroom",
+      "words": [
+        [
+          "shirt",
+          "చొక్కా",
+          "షర్ట్",
+          "He is wearing a white shirt."
+        ],
+        [
+          "trousers",
+          "ప్యాంటు",
+          "ట్రౌజర్స్",
+          "These trousers are too long."
+        ],
+        [
+          "saree",
+          "చీర",
+          "శారీ",
+          "She wore a silk saree for the wedding."
+        ],
+        [
+          "dhoti",
+          "పంచె",
+          "ధోతీ",
+          "My grandfather wears a dhoti."
+        ],
+        [
+          "t-shirt",
+          "టీ-షర్ట్",
+          "టీ-షర్ట్",
+          "I wear a t-shirt at home."
+        ],
+        [
+          "jeans",
+          "జీన్స్",
+          "జీన్స్",
+          "He likes blue jeans."
+        ],
+        [
+          "dress",
+          "గౌను / దుస్తులు",
+          "డ్రెస్",
+          "She bought a new dress."
+        ],
+        [
+          "skirt",
+          "లంగా",
+          "స్కర్ట్",
+          "The girl is wearing a red skirt."
+        ],
+        [
+          "blouse",
+          "రవిక",
+          "బ్లౌజ్",
+          "The blouse matches the saree."
+        ],
+        [
+          "jacket",
+          "జాకెట్",
+          "జాకెట్",
+          "Wear a jacket, it's cold outside."
+        ],
+        [
+          "sweater",
+          "స్వెటర్",
+          "స్వెటర్",
+          "My grandmother knitted this sweater."
+        ],
+        [
+          "cap",
+          "టోపీ",
+          "క్యాప్",
+          "Wear a cap in the sun."
+        ],
+        [
+          "shoes",
+          "బూట్లు",
+          "షూస్",
+          "Remove your shoes outside."
+        ],
+        [
+          "slippers",
+          "చెప్పులు",
+          "స్లిప్పర్స్",
+          "Leave your slippers at the door."
+        ],
+        [
+          "socks",
+          "మేజోళ్ళు",
+          "సాక్స్",
+          "These socks are wet."
+        ],
+        [
+          "belt",
+          "బెల్టు",
+          "బెల్ట్",
+          "I need a new belt."
+        ],
+        [
+          "wristwatch",
+          "చేతి గడియారం",
+          "రిస్ట్‌వాచ్",
+          "My father gave me a wristwatch."
+        ],
+        [
+          "spectacles",
+          "కళ్ళద్దాలు",
+          "స్పెక్టకల్స్",
+          "I can't read without my spectacles."
+        ],
+        [
+          "handkerchief",
+          "చేతి రుమాలు",
+          "హ్యాండ్‌కర్చీఫ్",
+          "Keep a handkerchief in your pocket."
+        ],
+        [
+          "pocket",
+          "జేబు",
+          "పాకెట్",
+          "The money is in my pocket."
+        ],
+        [
+          "button",
+          "బొత్తాం",
+          "బటన్",
+          "A button is missing from my shirt."
+        ],
+        [
+          "cotton",
+          "నూలు / పత్తి",
+          "కాటన్",
+          "Cotton clothes are good for summer."
+        ],
+        [
+          "silk",
+          "పట్టు",
+          "సిల్క్",
+          "This is a pure silk saree."
+        ],
+        [
+          "raincoat",
+          "రెయిన్‌కోట్",
+          "రెయిన్‌కోట్",
+          "Take your raincoat, it's raining."
+        ],
+        [
+          "tailor",
+          "దర్జీ",
+          "టెయిలర్",
+          "The tailor will stitch my shirt."
+        ],
+        [
+          "stitch",
+          "కుట్టు",
+          "స్టిచ్",
+          "Can you stitch this button?"
+        ],
+        [
+          "iron",
+          "ఇస్త్రీ చేయు",
+          "ఐరన్",
+          "Iron your shirt before the interview."
+        ],
+        [
+          "jewellery",
+          "నగలు",
+          "జ్యువెలరీ",
+          "She wore gold jewellery."
+        ],
+        [
+          "ring",
+          "ఉంగరం",
+          "రింగ్",
+          "He gave her a gold ring."
+        ],
+        [
+          "bangles",
+          "గాజులు",
+          "బ్యాంగిల్స్",
+          "She bought glass bangles."
+        ]
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "Animals & Birds",
+      "nameTe": "జంతువులు & పక్షులు",
+      "icon": "pets",
+      "words": [
+        [
+          "dog",
+          "కుక్క",
+          "డాగ్",
+          "Our dog guards the house."
+        ],
+        [
+          "cat",
+          "పిల్లి",
+          "క్యాట్",
+          "The cat is drinking milk."
+        ],
+        [
+          "cow",
+          "ఆవు",
+          "కౌ",
+          "The cow gives milk."
+        ],
+        [
+          "buffalo",
+          "గేదె",
+          "బఫెలో",
+          "Buffalo milk is thick."
+        ],
+        [
+          "goat",
+          "మేక",
+          "గోట్",
+          "The goat is eating leaves."
+        ],
+        [
+          "sheep",
+          "గొర్రె",
+          "షీప్",
+          "The farmer has fifty sheep."
+        ],
+        [
+          "horse",
+          "గుర్రం",
+          "హార్స్",
+          "He rides a horse."
+        ],
+        [
+          "donkey",
+          "గాడిద",
+          "డాంకీ",
+          "The donkey carries heavy loads."
+        ],
+        [
+          "elephant",
+          "ఏనుగు",
+          "ఎలిఫెంట్",
+          "The elephant is very big."
+        ],
+        [
+          "lion",
+          "సింహం",
+          "లయన్",
+          "The lion is the king of the jungle."
+        ],
+        [
+          "tiger",
+          "పులి",
+          "టైగర్",
+          "The tiger is our national animal."
+        ],
+        [
+          "monkey",
+          "కోతి",
+          "మంకీ",
+          "A monkey took my banana."
+        ],
+        [
+          "snake",
+          "పాము",
+          "స్నేక్",
+          "Be careful, there is a snake!"
+        ],
+        [
+          "rat",
+          "ఎలుక",
+          "ర్యాట్",
+          "A rat is in the kitchen."
+        ],
+        [
+          "bear",
+          "ఎలుగుబంటి",
+          "బేర్",
+          "We saw a bear in the forest."
+        ],
+        [
+          "deer",
+          "జింక",
+          "డియర్",
+          "The deer runs very fast."
+        ],
+        [
+          "pig",
+          "పంది",
+          "పిగ్",
+          "The pig is in the mud."
+        ],
+        [
+          "camel",
+          "ఒంటె",
+          "క్యామెల్",
+          "Camels live in the desert."
+        ],
+        [
+          "frog",
+          "కప్ప",
+          "ఫ్రాగ్",
+          "Frogs croak in the rainy season."
+        ],
+        [
+          "bird",
+          "పక్షి",
+          "బర్డ్",
+          "A bird is sitting on the tree."
+        ],
+        [
+          "crow",
+          "కాకి",
+          "క్రో",
+          "A crow is on the wall."
+        ],
+        [
+          "parrot",
+          "చిలుక",
+          "ప్యారట్",
+          "The parrot can talk."
+        ],
+        [
+          "peacock",
+          "నెమలి",
+          "పీకాక్",
+          "The peacock is dancing."
+        ],
+        [
+          "hen",
+          "కోడి పెట్ట",
+          "హెన్",
+          "The hen laid an egg."
+        ],
+        [
+          "duck",
+          "బాతు",
+          "డక్",
+          "Ducks swim in the pond."
+        ],
+        [
+          "pigeon",
+          "పావురం",
+          "పిజన్",
+          "Pigeons sit on our balcony."
+        ],
+        [
+          "eagle",
+          "గ్రద్ద",
+          "ఈగిల్",
+          "The eagle flies very high."
+        ],
+        [
+          "ant",
+          "చీమ",
+          "యాంట్",
+          "Ants are on the sugar."
+        ],
+        [
+          "mosquito",
+          "దోమ",
+          "మస్కిటో",
+          "Close the window, mosquitoes are coming in."
+        ],
+        [
+          "butterfly",
+          "సీతాకోకచిలుక",
+          "బటర్‌ఫ్లై",
+          "A butterfly sat on the flower."
+        ],
+        [
+          "pet",
+          "పెంపుడు జంతువు",
+          "పెట్",
+          "Do you have a pet?"
+        ]
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Hobbies",
+      "nameTe": "ఆటలు & అభిరుచులు",
+      "icon": "sports_cricket",
+      "words": [
+        [
+          "cricket",
+          "క్రికెట్",
+          "క్రికెట్",
+          "We play cricket on Sundays."
+        ],
+        [
+          "football",
+          "ఫుట్‌బాల్",
+          "ఫుట్‌బాల్",
+          "He is a good football player."
+        ],
+        [
+          "kabaddi",
+          "కబడ్డీ",
+          "కబడ్డీ",
+          "Kabaddi is popular in villages."
+        ],
+        [
+          "badminton",
+          "బ్యాడ్మింటన్",
+          "బ్యాడ్మింటన్",
+          "I play badminton with my friends."
+        ],
+        [
+          "chess",
+          "చదరంగం",
+          "చెస్",
+          "Chess improves thinking."
+        ],
+        [
+          "game",
+          "ఆట",
+          "గేమ్",
+          "Let's play a game."
+        ],
+        [
+          "match",
+          "పోటీ (మ్యాచ్)",
+          "మ్యాచ్",
+          "Did you watch the match yesterday?"
+        ],
+        [
+          "player",
+          "ఆటగాడు",
+          "ప్లేయర్",
+          "He is the best player in our team."
+        ],
+        [
+          "win",
+          "గెలుచు",
+          "విన్",
+          "Our team won the match."
+        ],
+        [
+          "defeat",
+          "ఓటమి",
+          "డిఫీట్",
+          "We learned from our defeat."
+        ],
+        [
+          "score",
+          "స్కోరు (సాధించిన పాయింట్లు)",
+          "స్కోర్",
+          "What is the score?"
+        ],
+        [
+          "ball",
+          "బంతి",
+          "బాల్",
+          "Throw the ball to me."
+        ],
+        [
+          "bat",
+          "బ్యాట్",
+          "బ్యాట్",
+          "I bought a new cricket bat."
+        ],
+        [
+          "play",
+          "ఆడు",
+          "ప్లే",
+          "Children play in the evening."
+        ],
+        [
+          "swimming",
+          "ఈత",
+          "స్విమ్మింగ్",
+          "Swimming is good exercise."
+        ],
+        [
+          "running",
+          "పరుగు",
+          "రన్నింగ్",
+          "I go running every morning."
+        ],
+        [
+          "yoga",
+          "యోగా",
+          "యోగా",
+          "I do yoga daily."
+        ],
+        [
+          "cycling",
+          "సైకిల్ తొక్కడం",
+          "సైక్లింగ్",
+          "Cycling keeps you fit."
+        ],
+        [
+          "hobby",
+          "అభిరుచి",
+          "హాబీ",
+          "What is your hobby?"
+        ],
+        [
+          "music",
+          "సంగీతం",
+          "మ్యూజిక్",
+          "I love Telugu music."
+        ],
+        [
+          "song",
+          "పాట",
+          "సాంగ్",
+          "She sang a beautiful song."
+        ],
+        [
+          "sing",
+          "పాడు",
+          "సింగ్",
+          "My sister sings very well."
+        ],
+        [
+          "dance",
+          "నాట్యం / నృత్యం",
+          "డాన్స్",
+          "She learns Kuchipudi dance."
+        ],
+        [
+          "movie",
+          "సినిమా",
+          "మూవీ",
+          "Let's watch a movie tonight."
+        ],
+        [
+          "drawing",
+          "బొమ్మలు గీయడం",
+          "డ్రాయింగ్",
+          "My son is good at drawing."
+        ],
+        [
+          "painting",
+          "చిత్రలేఖనం",
+          "పెయింటింగ్",
+          "Painting relaxes me."
+        ],
+        [
+          "gardening",
+          "తోటపని",
+          "గార్డెనింగ్",
+          "My mother enjoys gardening."
+        ],
+        [
+          "photography",
+          "ఛాయాచిత్రకళ (ఫోటోగ్రఫీ)",
+          "ఫోటోగ్రఫీ",
+          "Photography is my hobby."
+        ],
+        [
+          "reading",
+          "చదవడం",
+          "రీడింగ్",
+          "Reading is my favourite hobby."
+        ],
+        [
+          "coach",
+          "శిక్షకుడు",
+          "కోచ్",
+          "Our coach is very strict."
+        ],
+        [
+          "tournament",
+          "పోటీలు (టోర్నమెంట్)",
+          "టోర్నమెంట్",
+          "Our college won the tournament."
+        ],
+        [
+          "medal",
+          "పతకం",
+          "మెడల్",
+          "She won a gold medal."
+        ]
+      ]
+    },
+    {
+      "id": "banking",
+      "name": "Banking & Money",
+      "nameTe": "బ్యాంకింగ్ & డబ్బు",
+      "icon": "account_balance",
+      "words": [
+        [
+          "bank",
+          "బ్యాంకు",
+          "బ్యాంక్",
+          "The bank opens at ten."
+        ],
+        [
+          "bank account",
+          "బ్యాంకు ఖాతా",
+          "బ్యాంక్ అకౌంట్",
+          "I want to open a bank account."
+        ],
+        [
+          "savings account",
+          "పొదుపు ఖాతా",
+          "సేవింగ్స్ అకౌంట్",
+          "I have a savings account in this bank."
+        ],
+        [
+          "deposit",
+          "జమ చేయు (డిపాజిట్)",
+          "డిపాజిట్",
+          "I want to deposit five thousand rupees."
+        ],
+        [
+          "withdraw",
+          "డబ్బు తీయు (విత్‌డ్రా)",
+          "విత్‌డ్రా",
+          "I need to withdraw some cash."
+        ],
+        [
+          "balance",
+          "ఖాతాలో నిల్వ (బ్యాలెన్స్)",
+          "బ్యాలెన్స్",
+          "Please check my account balance."
+        ],
+        [
+          "ATM",
+          "ఏటీఎం",
+          "ఏటీఎం",
+          "Is there an ATM near here?"
+        ],
+        [
+          "debit card",
+          "డెబిట్ కార్డ్",
+          "డెబిట్ కార్డ్",
+          "I lost my debit card."
+        ],
+        [
+          "credit card",
+          "క్రెడిట్ కార్డ్",
+          "క్రెడిట్ కార్డ్",
+          "Pay the credit card bill on time."
+        ],
+        [
+          "PIN",
+          "రహస్య సంఖ్య (పిన్)",
+          "పిన్",
+          "Never share your PIN."
+        ],
+        [
+          "cheque",
+          "చెక్కు",
+          "చెక్",
+          "I paid by cheque."
+        ],
+        [
+          "passbook",
+          "పాస్‌బుక్",
+          "పాస్‌బుక్",
+          "Update your passbook."
+        ],
+        [
+          "interest",
+          "వడ్డీ",
+          "ఇంట్రెస్ట్",
+          "The bank pays interest on savings."
+        ],
+        [
+          "EMI",
+          "నెలసరి వాయిదా (ఈఎంఐ)",
+          "ఈఎంఐ",
+          "My car EMI is eight thousand."
+        ],
+        [
+          "fixed deposit",
+          "స్థిర డిపాజిట్",
+          "ఫిక్స్‌డ్ డిపాజిట్",
+          "I opened a fixed deposit for one year."
+        ],
+        [
+          "branch",
+          "శాఖ (బ్రాంచ్)",
+          "బ్రాంచ్",
+          "Which branch is your account in?"
+        ],
+        [
+          "form",
+          "దరఖాస్తు పత్రం (ఫారం)",
+          "ఫామ్",
+          "Fill this form, please."
+        ],
+        [
+          "KYC",
+          "ఖాతాదారుని వివరాల ధృవీకరణ (కేవైసీ)",
+          "కేవైసీ",
+          "Please complete your KYC."
+        ],
+        [
+          "UPI",
+          "యూపీఐ",
+          "యూపీఐ",
+          "I paid the shopkeeper through UPI."
+        ],
+        [
+          "money transfer",
+          "నగదు బదిలీ",
+          "మనీ ట్రాన్స్‌ఫర్",
+          "The money transfer was successful."
+        ],
+        [
+          "savings",
+          "పొదుపు",
+          "సేవింగ్స్",
+          "Keep some savings for emergencies."
+        ],
+        [
+          "debt",
+          "అప్పు",
+          "డెట్",
+          "He has cleared all his debts."
+        ],
+        [
+          "insurance",
+          "బీమా",
+          "ఇన్సూరెన్స్",
+          "Take health insurance for your family."
+        ],
+        [
+          "nominee",
+          "నామినీ (హక్కుదారు)",
+          "నామినీ",
+          "Add your wife as the nominee."
+        ],
+        [
+          "coin",
+          "నాణెం",
+          "కాయిన్",
+          "I have only coins."
+        ],
+        [
+          "currency note",
+          "కరెన్సీ నోటు",
+          "కరెన్సీ నోట్",
+          "Do you have change for a five hundred rupee note?"
+        ],
+        [
+          "rupee",
+          "రూపాయి",
+          "రూపీ",
+          "One rupee is a hundred paise."
+        ]
+      ]
+    }
+  ]
+}

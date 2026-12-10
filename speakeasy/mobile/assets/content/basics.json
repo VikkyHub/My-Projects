@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "alphabet": [
+    ["A", "ఏ", "Apple", "యాపిల్"], ["B", "బీ", "Ball", "బాల్"], ["C", "సీ", "Cat", "క్యాట్"],
+    ["D", "డీ", "Dog", "డాగ్"], ["E", "ఈ", "Egg", "ఎగ్"], ["F", "ఎఫ్", "Fish", "ఫిష్"],
+    ["G", "జీ", "Goat", "గోట్"], ["H", "హెచ్", "Hat", "హ్యాట్"], ["I", "ఐ", "Ink", "ఇంక్"],
+    ["J", "జే", "Jug", "జగ్"], ["K", "కే", "Kite", "కైట్"], ["L", "ఎల్", "Lion", "లయన్"],
+    ["M", "ఎమ్", "Mango", "మ్యాంగో"], ["N", "ఎన్", "Nest", "నెస్ట్"], ["O", "ఓ", "Orange", "ఆరెంజ్"],
+    ["P", "పీ", "Pen", "పెన్"], ["Q", "క్యూ", "Queen", "క్వీన్"], ["R", "ఆర్", "Rat", "ర్యాట్"],
+    ["S", "ఎస్", "Sun", "సన్"], ["T", "టీ", "Tree", "ట్రీ"], ["U", "యూ", "Umbrella", "అంబ్రెల్లా"],
+    ["V", "వీ", "Van", "వ్యాన్"], ["W", "డబ్ల్యూ", "Watch", "వాచ్"], ["X", "ఎక్స్", "Xylophone", "జైలోఫోన్"],
+    ["Y", "వై", "Yak", "యాక్"], ["Z", "జెడ్", "Zebra", "జీబ్రా"]
+  ],
+  "lessons": [
+    {
+      "id": "basics-vowels",
+      "title": "Vowels and Consonants",
+      "titleTe": "అచ్చులు మరియు హల్లులు",
+      "intro": "ఇంగ్లీష్‌లో 26 అక్షరాలు ఉన్నాయి. వాటిలో A, E, I, O, U అనే 5 అచ్చులు (Vowels). మిగిలిన 21 అక్షరాలు హల్లులు (Consonants). 'a' / 'an' ఎప్పుడు వాడాలో తెలుసుకోవడానికి అచ్చులు ముఖ్యం: అచ్చు శబ్దంతో మొదలయ్యే పదం ముందు 'an' వాడాలి.",
+      "items": [
+        {"te": "ఒక ఆపిల్", "en": "an apple", "pron": "యాన్ యాపిల్", "usage": "Apple అచ్చు 'a' శబ్దంతో మొదలవుతుంది, అందుకే 'an'."},
+        {"te": "ఒక గుడ్డు", "en": "an egg", "pron": "యాన్ ఎగ్", "usage": "Egg అచ్చుతో మొదలవుతుంది."},
+        {"te": "ఒక గంట", "en": "an hour", "pron": "యాన్ అవర్", "usage": "Hour లో 'h' పలకదు, 'అ' శబ్దం వస్తుంది కాబట్టి 'an'."},
+        {"te": "ఒక పుస్తకం", "en": "a book", "pron": "అ బుక్", "usage": "Book హల్లుతో మొదలవుతుంది, అందుకే 'a'."},
+        {"te": "ఒక విశ్వవిద్యాలయం", "en": "a university", "pron": "అ యూనివర్సిటీ", "usage": "University 'యూ' శబ్దంతో మొదలవుతుంది కాబట్టి 'a'."}
+      ]
+    },
+    {
+      "id": "basics-words",
+      "title": "Basic Words",
+      "titleTe": "ప్రాథమిక పదాలు",
+      "intro": "రోజూ ఎక్కువగా వాడే చిన్న పదాలు. ఇవి నేర్చుకుంటే చిన్న వాక్యాలు చెప్పగలరు.",
+      "items": [
+        {"te": "అవును", "en": "Yes", "pron": "యెస్"},
+        {"te": "కాదు / లేదు", "en": "No", "pron": "నో"},
+        {"te": "దయచేసి", "en": "Please", "pron": "ప్లీజ్"},
+        {"te": "ధన్యవాదాలు", "en": "Thank you", "pron": "థ్యాంక్ యూ"},
+        {"te": "క్షమించండి", "en": "Sorry", "pron": "సారీ"},
+        {"te": "ఇక్కడ", "en": "Here", "pron": "హియర్"},
+        {"te": "అక్కడ", "en": "There", "pron": "దేర్"},
+        {"te": "ఏమిటి", "en": "What", "pron": "వాట్"},
+        {"te": "ఎక్కడ", "en": "Where", "pron": "వేర్"},
+        {"te": "ఎప్పుడు", "en": "When", "pron": "వెన్"},
+        {"te": "ఎందుకు", "en": "Why", "pron": "వై"},
+        {"te": "ఎలా", "en": "How", "pron": "హౌ"},
+        {"te": "ఎవరు", "en": "Who", "pron": "హూ"},
+        {"te": "ఇప్పుడు", "en": "Now", "pron": "నౌ"},
+        {"te": "తర్వాత", "en": "Later", "pron": "లేటర్"}
+      ]
+    },
+    {
+      "id": "basics-greetings",
+      "title": "Greetings",
+      "titleTe": "పలకరింపులు",
+      "intro": "ఎవరినైనా కలిసినప్పుడు, వీడ్కోలు చెప్పేటప్పుడు వాడే మాటలు. సమయాన్ని బట్టి Good morning / afternoon / evening వాడండి. 'Good night' రాత్రి వెళ్ళేటప్పుడు లేదా నిద్రపోయే ముందు మాత్రమే.",
+      "items": [
+        {"te": "నమస్కారం", "en": "Hello", "pron": "హలో", "alt": ["Hi"]},
+        {"te": "శుభోదయం", "en": "Good morning", "pron": "గుడ్ మార్నింగ్", "usage": "మధ్యాహ్నం 12 లోపు"},
+        {"te": "శుభ మధ్యాహ్నం", "en": "Good afternoon", "pron": "గుడ్ ఆఫ్టర్‌నూన్", "usage": "12 నుండి 4 వరకు"},
+        {"te": "శుభ సాయంత్రం", "en": "Good evening", "pron": "గుడ్ ఈవ్నింగ్", "usage": "సాయంత్రం కలిసినప్పుడు"},
+        {"te": "శుభ రాత్రి", "en": "Good night", "pron": "గుడ్ నైట్", "usage": "వీడ్కోలు / నిద్రకు ముందు"},
+        {"te": "మీరు ఎలా ఉన్నారు?", "en": "How are you?", "pron": "హౌ ఆర్ యూ?"},
+        {"te": "నేను బాగున్నాను, ధన్యవాదాలు.", "en": "I am fine, thank you.", "pron": "ఐ యామ్ ఫైన్, థ్యాంక్ యూ.", "alt": ["I'm fine, thanks.", "I am good, thank you."]},
+        {"te": "మిమ్మల్ని కలవడం ఆనందంగా ఉంది.", "en": "Nice to meet you.", "pron": "నైస్ టు మీట్ యూ.", "alt": ["Pleased to meet you.", "Glad to meet you."]},
+        {"te": "మళ్ళీ కలుద్దాం.", "en": "See you again.", "pron": "సీ యూ అగైన్.", "alt": ["See you later.", "See you soon."]},
+        {"te": "వెళ్ళొస్తాను.", "en": "Goodbye.", "pron": "గుడ్‌బై.", "alt": ["Bye."]}
+      ]
+    },
+    {
+      "id": "basics-introduce",
+      "title": "Introducing Yourself",
+      "titleTe": "మిమ్మల్ని మీరు పరిచయం చేసుకోవడం",
+      "intro": "ఇంటర్వ్యూ, ఆఫీస్, కొత్త స్నేహితులు — అన్ని చోట్ల ఉపయోగపడుతుంది. పేరు, ఊరు, చదువు, ఉద్యోగం, అభిరుచులు ఈ క్రమంలో చెప్పండి.",
+      "items": [
+        {"te": "నా పేరు రవి.", "en": "My name is Ravi.", "pron": "మై నేమ్ ఈజ్ రవి.", "alt": ["I am Ravi.", "I'm Ravi."]},
+        {"te": "నేను గుంటూరు నుండి వచ్చాను.", "en": "I am from Guntur.", "pron": "ఐ యామ్ ఫ్రమ్ గుంటూర్.", "alt": ["I come from Guntur.", "I'm from Guntur."]},
+        {"te": "నేను హైదరాబాద్‌లో ఉంటాను.", "en": "I live in Hyderabad.", "pron": "ఐ లివ్ ఇన్ హైదరాబాద్."},
+        {"te": "నేను డిగ్రీ పూర్తి చేశాను.", "en": "I have completed my degree.", "pron": "ఐ హావ్ కంప్లీటెడ్ మై డిగ్రీ.", "alt": ["I completed my degree."]},
+        {"te": "నేను సాఫ్ట్‌వేర్ ఇంజనీర్‌గా పనిచేస్తున్నాను.", "en": "I am working as a software engineer.", "pron": "ఐ యామ్ వర్కింగ్ యాజ్ అ సాఫ్ట్‌వేర్ ఇంజనీర్.", "alt": ["I work as a software engineer.", "I am a software engineer."]},
+        {"te": "నా అభిరుచి పుస్తకాలు చదవడం.", "en": "My hobby is reading books.", "pron": "మై హాబీ ఈజ్ రీడింగ్ బుక్స్.", "alt": ["I like reading books."]},
+        {"te": "మా కుటుంబంలో నలుగురు ఉన్నారు.", "en": "There are four members in my family.", "pron": "దేర్ ఆర్ ఫోర్ మెంబర్స్ ఇన్ మై ఫ్యామిలీ.", "alt": ["We are four in my family.", "My family has four members."]}
+      ]
+    },
+    {
+      "id": "basics-expressions",
+      "title": "Common Daily Expressions",
+      "titleTe": "రోజువారీ మాటలు",
+      "intro": "ఇంగ్లీష్ మాట్లాడేవాళ్ళు రోజూ వాడే చిన్న, సహజమైన మాటలు.",
+      "items": [
+        {"te": "ఒక్క నిమిషం.", "en": "Just a minute.", "pron": "జస్ట్ అ మినిట్.", "alt": ["One minute.", "Wait a minute."]},
+        {"te": "పరవాలేదు.", "en": "It's okay.", "pron": "ఇట్స్ ఓకే.", "alt": ["No problem.", "It is okay."]},
+        {"te": "నాకు అర్థం కాలేదు.", "en": "I didn't understand.", "pron": "ఐ డిడ్‌న్ట్ అండర్‌స్టాండ్.", "alt": ["I did not understand.", "I don't understand."]},
+        {"te": "మళ్ళీ చెప్పగలరా?", "en": "Can you repeat that?", "pron": "క్యాన్ యూ రిపీట్ దట్?", "alt": ["Could you say that again?", "Please repeat."]},
+        {"te": "నెమ్మదిగా మాట్లాడండి.", "en": "Please speak slowly.", "pron": "ప్లీజ్ స్పీక్ స్లోలీ.", "alt": ["Speak slowly, please."]},
+        {"te": "నాకు తెలియదు.", "en": "I don't know.", "pron": "ఐ డోన్ట్ నో.", "alt": ["I do not know."]},
+        {"te": "జాగ్రత్త.", "en": "Take care.", "pron": "టేక్ కేర్."},
+        {"te": "అభినందనలు!", "en": "Congratulations!", "pron": "కంగ్రాచ్యులేషన్స్!"},
+        {"te": "ఆల్ ది బెస్ట్.", "en": "All the best.", "pron": "ఆల్ ద బెస్ట్.", "alt": ["Good luck."]},
+        {"te": "నిజంగానా?", "en": "Really?", "pron": "రియల్లీ?"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.env
+**/bin/
+**/obj/
+backend/**/*.user
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins*
+mobile/android/app/google-services.json
+mobile/android/key.properties
+*.jks
+firebase-service-account*.json

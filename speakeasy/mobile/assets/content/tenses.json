@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "tenses": [
+    {
+      "id": "simple_present", "name": "Simple Present", "nameTe": "సాధారణ వర్తమాన కాలం", "group": "present",
+      "useTe": "అలవాట్లు, రోజూ జరిగే పనులు, నిజాలు చెప్పడానికి. He / She / It తో క్రియకు s / es చేర్చాలి.",
+      "structure": {"positive": "Subject + V1 (s/es)", "negative": "Subject + do/does + not + V1", "question": "Do/Does + Subject + V1 ?"},
+      "positive": [["I drink tea every morning.", "నేను ప్రతి ఉదయం టీ తాగుతాను."], ["She works in a bank.", "ఆమె బ్యాంకులో పనిచేస్తుంది."]],
+      "negative": [["I do not eat meat.", "నేను మాంసం తినను."], ["He doesn't play cricket.", "అతను క్రికెట్ ఆడడు."]],
+      "question": [["Do you speak English?", "మీరు ఇంగ్లీష్ మాట్లాడతారా?"], ["Does she live here?", "ఆమె ఇక్కడ ఉంటుందా?"]],
+      "conversation": [["A", "What do you do?", "మీరు ఏం చేస్తారు?"], ["B", "I work in a software company.", "నేను సాఫ్ట్‌వేర్ కంపెనీలో పనిచేస్తాను."]],
+      "quiz": [
+        {"q": "She ___ to school every day.", "options": ["go", "goes", "going", "gone"], "answer": 1, "explainTe": "She తో simple present లో క్రియకు 'es' చేరుతుంది: goes."},
+        {"q": "___ you like coffee?", "options": ["Does", "Are", "Do", "Is"], "answer": 2, "explainTe": "You తో ప్రశ్న 'Do' తో మొదలవుతుంది."},
+        {"q": "He ___ not eat fish.", "options": ["do", "does", "is", "did"], "answer": 1, "explainTe": "He తో negative కి 'does not' వాడాలి."}
+      ]
+    },
+    {
+      "id": "present_continuous", "name": "Present Continuous", "nameTe": "వర్తమాన అసంపూర్ణ కాలం", "group": "present",
+      "useTe": "ఇప్పుడు ఈ క్షణంలో జరుగుతున్న పనులకు. తెలుగులో '...తున్నాను / ...తున్నారు' అనే అర్థం.",
+      "structure": {"positive": "Subject + am/is/are + V1+ing", "negative": "Subject + am/is/are + not + V1+ing", "question": "Am/Is/Are + Subject + V1+ing ?"},
+      "positive": [["I am reading a book.", "నేను పుస్తకం చదువుతున్నాను."], ["They are playing outside.", "వాళ్ళు బయట ఆడుకుంటున్నారు."]],
+      "negative": [["I am not watching TV.", "నేను టీవీ చూడటం లేదు."], ["She isn't sleeping.", "ఆమె నిద్రపోవడం లేదు."]],
+      "question": [["Are you coming?", "నువ్వు వస్తున్నావా?"], ["What is he doing?", "అతను ఏం చేస్తున్నాడు?"]],
+      "conversation": [["A", "Where are you going?", "ఎక్కడికి వెళ్తున్నావు?"], ["B", "I am going to the office.", "నేను ఆఫీసుకి వెళ్తున్నాను."]],
+      "quiz": [
+        {"q": "Look! It ___ raining.", "options": ["is", "are", "am", "be"], "answer": 0, "explainTe": "It తో 'is' వాడాలి: It is raining."},
+        {"q": "We ___ dinner now.", "options": ["have", "are having", "has", "had"], "answer": 1, "explainTe": "'now' అంటే ఇప్పుడు జరుగుతోంది — are having."},
+        {"q": "___ you listening to me?", "options": ["Do", "Is", "Are", "Am"], "answer": 2, "explainTe": "You తో continuous ప్రశ్నకు 'Are'."}
+      ]
+    },
+    {
+      "id": "present_perfect", "name": "Present Perfect", "nameTe": "వర్తమాన పూర్ణ కాలం", "group": "present",
+      "useTe": "ఇప్పుడే పూర్తయిన పని, లేదా గతంలో జరిగి ఫలితం ఇప్పటికీ ఉన్న పని. సమయం (yesterday వంటివి) చెప్పకూడదు.",
+      "structure": {"positive": "Subject + have/has + V3", "negative": "Subject + have/has + not + V3", "question": "Have/Has + Subject + V3 ?"},
+      "positive": [["I have finished my work.", "నేను నా పని పూర్తి చేశాను."], ["She has visited Delhi.", "ఆమె ఢిల్లీ చూసింది."]],
+      "negative": [["I haven't eaten yet.", "నేను ఇంకా తినలేదు."], ["He has not called me.", "అతను నాకు ఫోన్ చేయలేదు."]],
+      "question": [["Have you seen this movie?", "నువ్వు ఈ సినిమా చూశావా?"], ["Has the bus left?", "బస్ వెళ్ళిపోయిందా?"]],
+      "conversation": [["A", "Have you had lunch?", "భోజనం చేశావా?"], ["B", "Yes, I have just had it.", "అవును, ఇప్పుడే చేశాను."]],
+      "quiz": [
+        {"q": "I ___ my keys. I can't open the door.", "options": ["lose", "have lost", "losing", "am lose"], "answer": 1, "explainTe": "ఫలితం ఇప్పటికీ ఉంది (తలుపు తెరవలేను) — have lost."},
+        {"q": "She ___ already left.", "options": ["have", "has", "is", "did"], "answer": 1, "explainTe": "She తో 'has' వాడాలి."},
+        {"q": "Which is WRONG?", "options": ["I have seen him.", "I have seen him yesterday.", "I saw him yesterday.", "I have never seen him."], "answer": 1, "explainTe": "'yesterday' వంటి గడిచిన సమయంతో present perfect వాడకూడదు; simple past వాడాలి."}
+      ]
+    },
+    {
+      "id": "present_perfect_continuous", "name": "Present Perfect Continuous", "nameTe": "వర్తమాన పూర్ణ అసంపూర్ణ కాలం", "group": "present",
+      "useTe": "గతంలో మొదలై ఇప్పటికీ కొనసాగుతున్న పనులకు. 'for' (ఎంత కాలం) మరియు 'since' (ఎప్పటి నుంచి) తో వాడతాం.",
+      "structure": {"positive": "Subject + have/has + been + V1+ing", "negative": "Subject + have/has + not + been + V1+ing", "question": "Have/Has + Subject + been + V1+ing ?"},
+      "positive": [["I have been studying for two hours.", "నేను రెండు గంటలుగా చదువుతున్నాను."], ["It has been raining since morning.", "ఉదయం నుంచి వర్షం పడుతోంది."]],
+      "negative": [["I haven't been sleeping well.", "నాకు సరిగా నిద్ర పట్టడం లేదు."], ["She has not been working since May.", "మే నుండి ఆమె పని చేయడం లేదు."]],
+      "question": [["How long have you been waiting?", "ఎంత సేపటి నుంచి ఎదురుచూస్తున్నావు?"], ["Has he been working here long?", "అతను ఇక్కడ చాలా కాలంగా పనిచేస్తున్నాడా?"]],
+      "conversation": [["A", "How long have you been learning English?", "ఎంత కాలంగా ఇంగ్లీష్ నేర్చుకుంటున్నావు?"], ["B", "I have been learning it for six months.", "ఆరు నెలలుగా నేర్చుకుంటున్నాను."]],
+      "quiz": [
+        {"q": "I have been living here ___ 2019.", "options": ["for", "since", "from", "at"], "answer": 1, "explainTe": "ఒక నిర్దిష్ట సమయం నుంచి — since."},
+        {"q": "They have been playing ___ three hours.", "options": ["since", "from", "for", "by"], "answer": 2, "explainTe": "కాల వ్యవధి — for."},
+        {"q": "She ___ been working all day.", "options": ["have", "has", "is", "was"], "answer": 1, "explainTe": "She తో 'has been'."}
+      ]
+    },
+    {
+      "id": "simple_past", "name": "Simple Past", "nameTe": "సాధారణ భూతకాలం", "group": "past",
+      "useTe": "గతంలో జరిగి పూర్తయిపోయిన పనులకు. yesterday, last week, ago వంటి పదాలు వస్తే simple past వాడండి. negative / question లో 'did' తర్వాత V1 మాత్రమే.",
+      "structure": {"positive": "Subject + V2", "negative": "Subject + did not + V1", "question": "Did + Subject + V1 ?"},
+      "positive": [["I watched a movie yesterday.", "నేను నిన్న సినిమా చూశాను."], ["We went to Tirupati last month.", "మేము గత నెల తిరుపతి వెళ్ళాము."]],
+      "negative": [["I didn't go to school.", "నేను బడికి వెళ్ళలేదు."], ["She did not call me.", "ఆమె నాకు ఫోన్ చేయలేదు."]],
+      "question": [["Did you eat?", "నువ్వు తిన్నావా?"], ["Where did you go yesterday?", "నిన్న ఎక్కడికి వెళ్ళావు?"]],
+      "conversation": [["A", "What did you do on Sunday?", "ఆదివారం ఏం చేశావు?"], ["B", "I visited my grandparents.", "నేను మా తాతయ్య అమ్మమ్మలను చూడ్డానికి వెళ్ళాను."]],
+      "quiz": [
+        {"q": "I ___ a movie yesterday.", "options": ["watch", "am watching", "watched", "have watched"], "answer": 2, "explainTe": "yesterday — గడిచిపోయిన సమయం, simple past: watched."},
+        {"q": "Did you ___ the news?", "options": ["heard", "hear", "hears", "hearing"], "answer": 1, "explainTe": "'Did' తర్వాత ఎప్పుడూ V1 వస్తుంది: hear."},
+        {"q": "She ___ to Hyderabad last week.", "options": ["go", "goes", "went", "gone"], "answer": 2, "explainTe": "last week — past: go → went."}
+      ]
+    },
+    {
+      "id": "past_continuous", "name": "Past Continuous", "nameTe": "భూత అసంపూర్ణ కాలం", "group": "past",
+      "useTe": "గతంలో ఒక సమయంలో జరుగుతూ ఉన్న పని. ఎక్కువగా 'while' / 'when' తో వస్తుంది. తెలుగులో '...తూ ఉన్నాను / ...తుంటే'.",
+      "structure": {"positive": "Subject + was/were + V1+ing", "negative": "Subject + was/were + not + V1+ing", "question": "Was/Were + Subject + V1+ing ?"},
+      "positive": [["I was cooking when you called.", "నువ్వు ఫోన్ చేసినప్పుడు నేను వంట చేస్తున్నాను."], ["They were playing at 5 p.m.", "సాయంత్రం 5 కి వాళ్ళు ఆడుకుంటున్నారు."]],
+      "negative": [["I wasn't sleeping.", "నేను నిద్రపోవడం లేదు (అప్పుడు)."], ["We were not talking about you.", "మేము నీ గురించి మాట్లాడుకోవడం లేదు."]],
+      "question": [["What were you doing last night?", "నిన్న రాత్రి ఏం చేస్తున్నావు?"], ["Was it raining?", "వర్షం పడుతోందా (అప్పుడు)?"]],
+      "conversation": [["A", "Why didn't you answer my call?", "నా ఫోన్ ఎందుకు ఎత్తలేదు?"], ["B", "Sorry, I was driving.", "సారీ, నేను డ్రైవ్ చేస్తున్నాను."]],
+      "quiz": [
+        {"q": "I ___ TV when the power went off.", "options": ["watched", "was watching", "am watching", "watch"], "answer": 1, "explainTe": "కరెంట్ పోయే సమయానికి జరుగుతున్న పని — was watching."},
+        {"q": "They ___ playing cricket.", "options": ["was", "were", "is", "be"], "answer": 1, "explainTe": "They తో 'were'."},
+        {"q": "___ she sleeping at that time?", "options": ["Were", "Did", "Was", "Is"], "answer": 2, "explainTe": "She తో past continuous ప్రశ్న — Was."}
+      ]
+    },
+    {
+      "id": "past_perfect", "name": "Past Perfect", "nameTe": "భూత పూర్ణ కాలం", "group": "past",
+      "useTe": "గతంలో రెండు పనులు జరిగితే, ముందు జరిగిన పనికి past perfect (had + V3), తర్వాత జరిగిన పనికి simple past.",
+      "structure": {"positive": "Subject + had + V3", "negative": "Subject + had not + V3", "question": "Had + Subject + V3 ?"},
+      "positive": [["The train had left before I reached the station.", "నేను స్టేషన్ చేరేలోపే రైలు వెళ్ళిపోయింది."], ["She had finished her work.", "ఆమె తన పని అప్పటికే పూర్తి చేసింది."]],
+      "negative": [["I had not seen him before.", "నేను అతన్ని అంతకు ముందు చూడలేదు."], ["They hadn't eaten anything.", "వాళ్ళు అప్పటికి ఏమీ తినలేదు."]],
+      "question": [["Had you met her before?", "నువ్వు ఆమెను అంతకు ముందు కలిశావా?"], ["Had the movie started?", "సినిమా అప్పటికే మొదలైందా?"]],
+      "conversation": [["A", "Did you catch the bus?", "బస్ అందిందా?"], ["B", "No, it had already gone.", "లేదు, అది అప్పటికే వెళ్ళిపోయింది."]],
+      "quiz": [
+        {"q": "When I arrived, the meeting ___.", "options": ["already started", "had already started", "has started", "starts"], "answer": 1, "explainTe": "నేను రాకముందే మీటింగ్ మొదలైంది — had already started."},
+        {"q": "She ___ never flown before that trip.", "options": ["has", "had", "have", "was"], "answer": 1, "explainTe": "గతంలో ఒక సమయం కంటే ముందు — had."},
+        {"q": "Past perfect structure is:", "options": ["had + V3", "has + V3", "did + V1", "was + V3"], "answer": 0, "explainTe": "Past perfect = had + V3."}
+      ]
+    },
+    {
+      "id": "past_perfect_continuous", "name": "Past Perfect Continuous", "nameTe": "భూత పూర్ణ అసంపూర్ణ కాలం", "group": "past",
+      "useTe": "గతంలో ఒక సమయానికి ముందు నుంచి కొంత కాలం కొనసాగిన పనికి.",
+      "structure": {"positive": "Subject + had been + V1+ing", "negative": "Subject + had not been + V1+ing", "question": "Had + Subject + been + V1+ing ?"},
+      "positive": [["I had been waiting for an hour when the bus came.", "బస్ వచ్చేసరికి నేను గంట నుంచి ఎదురుచూస్తున్నాను."], ["She had been working there for five years.", "ఆమె అక్కడ ఐదేళ్ళుగా పనిచేస్తూ ఉంది."]],
+      "negative": [["He had not been feeling well.", "అతనికి కొంత కాలంగా ఒంట్లో బాగాలేదు."], ["We hadn't been talking for long.", "మేము ఎక్కువ సేపు మాట్లాడుకోలేదు."]],
+      "question": [["How long had you been living there?", "అక్కడ ఎంత కాలంగా ఉంటున్నావు (అప్పటికి)?"], ["Had it been raining?", "అప్పటికి వర్షం పడుతూ ఉందా?"]],
+      "conversation": [["A", "Why were your eyes red?", "నీ కళ్ళు ఎందుకు ఎర్రగా ఉన్నాయి?"], ["B", "I had been working on the computer all night.", "రాత్రంతా కంప్యూటర్ మీద పనిచేస్తూ ఉన్నాను."]],
+      "quiz": [
+        {"q": "They ___ playing for two hours before it rained.", "options": ["have been", "had been", "were been", "has been"], "answer": 1, "explainTe": "వర్షం (గతం) కంటే ముందు నుంచి కొనసాగిన పని — had been."},
+        {"q": "Choose the correct one:", "options": ["I had been study.", "I had been studied.", "I had been studying.", "I had studying."], "answer": 2, "explainTe": "had been + V1+ing."},
+        {"q": "She was tired because she ___ all day.", "options": ["had been running", "has run", "runs", "is running"], "answer": 0, "explainTe": "అలసటకు కారణమైన కొనసాగిన పని — had been running."}
+      ]
+    },
+    {
+      "id": "simple_future", "name": "Simple Future", "nameTe": "సాధారణ భవిష్యత్ కాలం", "group": "future",
+      "useTe": "భవిష్యత్తులో జరిగే పనులకు, మాట ఇవ్వడానికి, వెంటనే తీసుకునే నిర్ణయాలకు. tomorrow, next week వంటి పదాలతో వస్తుంది.",
+      "structure": {"positive": "Subject + will + V1", "negative": "Subject + will not (won't) + V1", "question": "Will + Subject + V1 ?"},
+      "positive": [["I will call you tomorrow.", "నేను రేపు నీకు ఫోన్ చేస్తాను."], ["She will pass the exam.", "ఆమె పరీక్షలో పాస్ అవుతుంది."]],
+      "negative": [["I won't be late.", "నేను ఆలస్యం చేయను."], ["They will not come today.", "వాళ్ళు ఈ రోజు రారు."]],
+      "question": [["Will you help me?", "నువ్వు నాకు సహాయం చేస్తావా?"], ["When will he come?", "అతను ఎప్పుడు వస్తాడు?"]],
+      "conversation": [["A", "The bag is heavy.", "బ్యాగ్ బరువుగా ఉంది."], ["B", "Don't worry, I will carry it.", "ఫర్వాలేదు, నేను మోస్తాను."]],
+      "quiz": [
+        {"q": "I ___ meet you tomorrow.", "options": ["will", "was", "did", "am"], "answer": 0, "explainTe": "tomorrow — భవిష్యత్తు: will meet."},
+        {"q": "He will ___ the work.", "options": ["finished", "finishes", "finish", "finishing"], "answer": 2, "explainTe": "'will' తర్వాత V1: finish."},
+        {"q": "won't = ?", "options": ["will not", "would not", "want not", "was not"], "answer": 0, "explainTe": "won't అంటే will not."}
+      ]
+    },
+    {
+      "id": "future_continuous", "name": "Future Continuous", "nameTe": "భవిష్యత్ అసంపూర్ణ కాలం", "group": "future",
+      "useTe": "భవిష్యత్తులో ఒక సమయంలో జరుగుతూ ఉండే పనికి.",
+      "structure": {"positive": "Subject + will be + V1+ing", "negative": "Subject + will not be + V1+ing", "question": "Will + Subject + be + V1+ing ?"},
+      "positive": [["I will be travelling at this time tomorrow.", "రేపు ఈ సమయానికి నేను ప్రయాణం చేస్తూ ఉంటాను."], ["They will be waiting for us.", "వాళ్ళు మన కోసం ఎదురుచూస్తూ ఉంటారు."]],
+      "negative": [["I won't be working on Sunday.", "ఆదివారం నేను పనిచేయను (పనిలో ఉండను)."], ["She will not be sleeping at 10.", "పది గంటలకి ఆమె నిద్రపోతూ ఉండదు."]],
+      "question": [["Will you be using the car tonight?", "ఈ రాత్రి నువ్వు కారు వాడుతూ ఉంటావా?"], ["What will you be doing at 8?", "8 గంటలకి నువ్వు ఏం చేస్తూ ఉంటావు?"]],
+      "conversation": [["A", "Can I call you at 7?", "7 కి ఫోన్ చేయనా?"], ["B", "No, I will be driving then.", "వద్దు, అప్పుడు నేను డ్రైవ్ చేస్తూ ఉంటాను."]],
+      "quiz": [
+        {"q": "This time next week, I ___ on the beach.", "options": ["will relax", "will be relaxing", "relaxed", "am relax"], "answer": 1, "explainTe": "భవిష్యత్తులో ఆ సమయంలో జరుగుతూ ఉంటుంది — will be relaxing."},
+        {"q": "Will you ___ working tomorrow?", "options": ["been", "being", "be", "are"], "answer": 2, "explainTe": "Will + subject + be + ing."},
+        {"q": "Choose the correct one:", "options": ["She will be come.", "She will be coming.", "She will coming.", "She be coming will."], "answer": 1, "explainTe": "will be + V1+ing."}
+      ]
+    },
+    {
+      "id": "future_perfect", "name": "Future Perfect", "nameTe": "భవిష్యత్ పూర్ణ కాలం", "group": "future",
+      "useTe": "భవిష్యత్తులో ఒక సమయానికి పూర్తయిపోయే పనికి. ఎక్కువగా 'by' (…లోగా) తో వస్తుంది.",
+      "structure": {"positive": "Subject + will have + V3", "negative": "Subject + will not have + V3", "question": "Will + Subject + have + V3 ?"},
+      "positive": [["I will have finished the work by 5 p.m.", "సాయంత్రం 5 లోగా నేను పని పూర్తి చేసి ఉంటాను."], ["She will have reached home by now.", "ఈ పాటికి ఆమె ఇంటికి చేరుకుని ఉంటుంది."]],
+      "negative": [["They won't have finished by Monday.", "సోమవారానికి వాళ్ళు పూర్తి చేసి ఉండరు."], ["I will not have left by then.", "అప్పటికి నేను వెళ్ళిపోయి ఉండను."]],
+      "question": [["Will you have completed it by tomorrow?", "రేపటిలోగా పూర్తి చేసి ఉంటావా?"], ["Will he have arrived by noon?", "మధ్యాహ్నానికి అతను వచ్చి ఉంటాడా?"]],
+      "conversation": [["A", "Can you send the file tomorrow morning?", "రేపు ఉదయం ఫైల్ పంపగలవా?"], ["B", "Yes, I will have finished it by tonight.", "అవును, ఈ రాత్రిలోగా పూర్తి చేసి ఉంటాను."]],
+      "quiz": [
+        {"q": "By next year, I ___ my degree.", "options": ["will complete", "will have completed", "completed", "have completed"], "answer": 1, "explainTe": "'By next year' — ఆ సమయానికి పూర్తయి ఉంటుంది: will have completed."},
+        {"q": "Future perfect structure:", "options": ["will + V1", "will be + ing", "will have + V3", "had + V3"], "answer": 2, "explainTe": "will have + V3."},
+        {"q": "She will have ___ by 9.", "options": ["leave", "left", "leaving", "leaves"], "answer": 1, "explainTe": "have తర్వాత V3: left."}
+      ]
+    },
+    {
+      "id": "future_perfect_continuous", "name": "Future Perfect Continuous", "nameTe": "భవిష్యత్ పూర్ణ అసంపూర్ణ కాలం", "group": "future",
+      "useTe": "భవిష్యత్తులో ఒక సమయానికి ఒక పని ఎంత కాలంగా కొనసాగుతూ ఉంటుందో చెప్పడానికి.",
+      "structure": {"positive": "Subject + will have been + V1+ing", "negative": "Subject + will not have been + V1+ing", "question": "Will + Subject + have been + V1+ing ?"},
+      "positive": [["By June, I will have been working here for ten years.", "జూన్ నాటికి నేను ఇక్కడ పదేళ్ళుగా పనిచేస్తూ ఉంటాను."], ["She will have been studying for three hours by then.", "అప్పటికి ఆమె మూడు గంటలుగా చదువుతూ ఉంటుంది."]],
+      "negative": [["He won't have been waiting long.", "అతను ఎక్కువ సేపు ఎదురుచూస్తూ ఉండడు."], ["We will not have been living here for a year by May.", "మే నాటికి మేము ఇక్కడ ఏడాదిగా ఉండము."]],
+      "question": [["How long will you have been teaching by next year?", "వచ్చే ఏడాదికి ఎంత కాలంగా బోధిస్తూ ఉంటారు?"], ["Will they have been travelling all day?", "వాళ్ళు రోజంతా ప్రయాణం చేస్తూ ఉంటారా?"]],
+      "conversation": [["A", "You must be tired by the end of the trip.", "ప్రయాణం చివరికి నువ్వు అలసిపోతావు."], ["B", "Yes, I will have been driving for twelve hours.", "అవును, అప్పటికి పన్నెండు గంటలుగా డ్రైవ్ చేస్తూ ఉంటాను."]],
+      "quiz": [
+        {"q": "By 2030, she ___ for 20 years.", "options": ["will teach", "will have been teaching", "has taught", "teaches"], "answer": 1, "explainTe": "2030 నాటికి కొనసాగుతూ ఉండే కాలం — will have been teaching."},
+        {"q": "Choose the correct structure:", "options": ["will have been + ing", "will been + ing", "have will been + ing", "will be have + ing"], "answer": 0, "explainTe": "will have been + V1+ing."},
+        {"q": "This tense is used with:", "options": ["only yesterday", "duration up to a future time", "habits", "orders"], "answer": 1, "explainTe": "భవిష్యత్తు సమయం వరకు ఎంత కాలం — అదే ఈ కాలం."}
+      ]
+    }
+  ]
+}
